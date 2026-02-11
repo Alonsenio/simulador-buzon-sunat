@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0063AE"/>
+      <stop offset="100%" style="stop-color:#004488"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo del logo -->
+  <rect x="0" y="5" width="50" height="40" rx="3" fill="url(#blueGrad)"/>
+  <!-- S estilizada -->
+  <path d="M15 15 Q25 10, 35 15 Q40 20, 35 25 Q25 30, 15 25 Q10 30, 15 35 Q25 40, 35 35" 
+        stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Texto SUNAT -->
+  <text x="60" y="35" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0063AE">SUNAT</text>
+  <!-- Línea decorativa -->
+  <rect x="60" y="40" width="80" height="2" fill="#C41E3A"/>
+</svg>

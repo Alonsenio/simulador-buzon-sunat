@@ -1,0 +1,483 @@
+/**
+ * DERECHOHABIENTES - Estilos CSS
+ * Módulo de Registro de Derechohabientes
+ * Simulador SUNAT - Usa los mismos estilos de t-registro.css
+ */
+
+.seccion-header {
+    background-color: #b1c1e6 !important;
+}
+
+.modulo-titulo {
+    margin-bottom: 1rem;
+}
+
+/* ========== INFO TITULAR EN ALTA ========== */
+.info-titular-alta {
+    background: #fff;
+    padding: 8px 15px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.info-titular-alta .formulario-nro {
+    color: #666;
+}
+
+/* ========== TEXTO INSTRUCCIÓN ========== */
+.texto-instruccion-dh {
+    font-size: 12px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* ========== TABLA FORMULARIO ESTILO SUNAT ========== */
+.tabla-formulario-dh {
+    font-size: 12px;
+    border-collapse: collapse;
+}
+
+.tabla-formulario-dh td {
+    padding: 5px 10px 5px 0;
+    vertical-align: middle;
+}
+
+.tabla-formulario-dh .label-td {
+    font-weight: normal;
+    color: #333;
+    white-space: nowrap;
+    padding-right: 10px;
+}
+
+.tabla-formulario-dh .label-td-bold {
+    font-weight: 700;
+    color: #000;
+    white-space: nowrap;
+    padding-right: 10px;
+}
+
+.tabla-formulario-dh .label-td-small {
+    font-size: 10px;
+    color: #666;
+    text-align: center;
+}
+
+.tabla-formulario-dh span {
+    color: #000;
+}
+
+.tabla-contacto {
+    margin-top: 15px;
+}
+
+/* ========== CAMPOS FORMULARIO ========== */
+.campo-select {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    background: #fff;
+    min-width: 180px;
+}
+
+.campo-select-largo {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    background: #fff;
+    min-width: 280px;
+}
+
+.campo-select-sm {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    background: #fff;
+    width: 60px;
+}
+
+.campo-input {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    width: 180px;
+}
+
+.campo-input-sm {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    width: 50px;
+}
+
+.campo-input-largo {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    width: 280px;
+}
+
+.campo-input-full {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    width: 100%;
+}
+
+.campo-fecha {
+    padding: 4px 6px;
+    border: 1px solid #7f9db9;
+    font-size: 12px;
+    width: 120px;
+}
+
+/* ========== BOTONES ESTILO SUNAT ========== */
+.btn-estandar {
+    padding: 3px 10px;
+    background: linear-gradient(to bottom, #f7f7f7, #e3e3e3);
+    border: 1px solid #999;
+    color: #000;
+    font-size: 12px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-estandar:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+}
+
+.btn-estandar:active {
+    background: #ccc;
+}
+
+.botones-accion {
+    margin-top: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+/* ========== CHECKBOX FILTRO ========== */
+.checkbox-filtro {
+    margin-bottom: 10px;
+}
+
+.checkbox-filtro label {
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ========== FILAS POR PÁGINA ========== */
+.filas-pagina-dh {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+/* ========== TABLA DERECHOHABIENTES ========== */
+.tabla-dh-container {
+    overflow-x: auto;
+    margin-bottom: 10px;
+}
+
+.tabla-dh {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-dh th {
+    background: #4aa2c2;
+    color: #fff;
+    padding: 8px 10px;
+    font-weight: 600;
+    border: 1px solid #4a7fa3;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.tabla-dh td {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    background: #fff;
+    text-align: center;
+}
+
+.tabla-dh tbody tr:hover td {
+    background: #e8f4fc;
+}
+
+.tabla-dh tbody tr.selected td {
+    background: #cce5ff;
+}
+
+.tabla-dh tbody tr.baja td {
+    background: #f5f5f5;
+    color: #999;
+}
+
+/* ========== SEPARADOR ========== */
+.separador-linea {
+    border-top: 1px solid #ccc;
+    margin: 15px 0;
+}
+
+/* ========== TABLA VÍA DOMICILIO ========== */
+.tabla-via-dh {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.tabla-via-dh th {
+    background: none;
+    color: #666;
+    font-weight: normal;
+    padding: 3px 5px;
+    text-align: center;
+    font-size: 10px;
+}
+
+.tabla-via-dh td {
+    padding: 3px 5px;
+}
+
+.tabla-via-dh input,
+.tabla-via-dh select {
+    width: 100%;
+}
+
+/* ========== LINK DETALLE ========== */
+.link-detalle {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.link-detalle:hover {
+    text-decoration: underline;
+}
+
+/* ========== BÚSQUEDA DE PERSONAS ========== */
+.busqueda-persona-titulo {
+    background: #4aa2c2 !important;
+}
+
+.busqueda-persona-titulo h1 {
+    color: #fff !important;
+}
+
+.contenido-busqueda-persona {
+    padding: 20px;
+    background: #fff;
+}
+
+/* ========== CONSTANCIA - VERSIÓN PANTALLA ========== */
+.constancia-pantalla {
+    background: #fff;
+}
+
+.constancia-titulo-azul {
+    background: linear-gradient(to bottom, #4aa2c2, #3a8aaa) !important;
+    text-align: center;
+    padding: 15px 20px;
+}
+
+.constancia-titulo-azul h1 {
+    color: #fff !important;
+    font-size: 16px;
+    margin: 0;
+}
+
+.constancia-titulo-azul p {
+    color: #fff;
+    font-size: 14px;
+    margin: 5px 0 0;
+    font-weight: 600;
+}
+
+.constancia-contenido-pantalla {
+    padding: 20px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.constancia-contenido-pantalla p {
+    margin: 3px 0;
+}
+
+.constancia-dato-pantalla {
+    padding-left: 15px;
+    white-space: pre-line;
+}
+
+.constancia-subtit-pantalla {
+    font-weight: 600;
+    text-decoration: underline;
+    margin-top: 12px !important;
+}
+
+.constancia-importante-pantalla {
+    border: 1px solid #333;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* ========== CONSTANCIA - VERSIÓN IMPRESIÓN ========== */
+.solo-print {
+    display: none;
+}
+
+.constancia-impresion {
+    background: #fff;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.constancia-header-print {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 11px;
+    color: #666;
+}
+
+.constancia-header-titulo {
+    text-align: center;
+}
+
+.constancia-titulo-principal {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.constancia-subtitulo-form {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 5px;
+}
+
+.constancia-subtitulo-comprobante {
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: underline;
+    margin: 0 0 15px;
+}
+
+.constancia-nro-orden {
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.constancia-intro {
+    margin-bottom: 20px;
+}
+
+.constancia-bloque-texto {
+    margin-bottom: 15px;
+}
+
+.constancia-bloque-texto p {
+    margin: 2px 0;
+}
+
+.constancia-subtit {
+    font-weight: 600;
+    text-decoration: underline;
+    margin-top: 10px !important;
+}
+
+.constancia-indent {
+    padding-left: 20px;
+}
+
+.constancia-importante-print {
+    border: 1px solid #000;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.constancia-importante-print p {
+    margin: 3px 0;
+}
+
+.constancia-footer-print {
+    margin-top: 30px;
+    font-size: 10px;
+    color: #666;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .solo-print {
+        display: block !important;
+    }
+    
+    .constancia-pantalla {
+        display: none !important;
+    }
+    
+    .main-container {
+        display: block !important;
+    }
+    
+    .sidebar {
+        display: none !important;
+    }
+    
+    .main-content {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+    }
+    
+    .constancia-impresion {
+        padding: 20px;
+        box-shadow: none;
+    }
+    
+    body {
+        background: #fff;
+    }
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .tabla-formulario-dh td {
+        display: block;
+        padding: 3px 0;
+    }
+    
+    .tabla-formulario-dh .label-td {
+        margin-top: 10px;
+    }
+    
+    .campo-input-largo,
+    .campo-input {
+        width: 100%;
+    }
+    
+    .info-titular-alta {
+        flex-direction: column;
+        gap: 5px;
+    }
+}

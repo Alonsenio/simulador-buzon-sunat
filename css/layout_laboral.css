@@ -1,0 +1,202 @@
+/* ========== DATOS LABORALES (NUEVO LAYOUT) ========== */
+.layout-datos-laborales {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+
+/* Columna Izquierda */
+.columna-izq-laborales {
+    flex: 0 0 60%;
+    /* Aprox 60% ancho */
+    width: 60%;
+}
+
+.fila-dato-lab {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.label-lab {
+    width: 140px;
+    /* Ancho fijo etiquetas izq */
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    margin-right: 10px;
+    text-align: right;
+    /* Alineadas a derecha según parece? No, izquierda standard. SUNAT suele ser izquierda. En img 2: "Tipo de trabajador" está alineado izq. */
+    text-align: left;
+}
+
+/* Tabla Periodo */
+.tabla-periodo-container {
+    flex: 1;
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 2px;
+}
+
+.tabla-periodo {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-periodo th {
+    background: #fdf5e6;
+    /* Beige claro típico SUNAT */
+    border: 1px solid #ccc;
+    padding: 2px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.tabla-periodo td {
+    border: 1px solid #ccc;
+    padding: 2px;
+    text-align: center;
+}
+
+.tabla-periodo input[type="text"],
+.tabla-periodo select {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 11px;
+}
+
+/* Inputs y Selects */
+.input-sunat.largo {
+    width: 100%;
+    max-width: 400px;
+}
+
+.input-sunat.medio {
+    width: 150px;
+}
+
+.input-sunat.mini {
+    width: 50px;
+}
+
+.input-sunat.fecha {
+    width: 80px;
+}
+
+.bg-gray {
+    background-color: #f0f0f0;
+}
+
+/* Sub-fila fechas */
+.sub-fila {
+    margin-left: 150px;
+    /* Indentar bajo el label anterior */
+}
+
+.grupo-fechas-tipo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: #fdf5e6;
+    /* Fondo beige suave */
+    padding: 2px 5px;
+    border: 1px solid #ddd;
+}
+
+.label-sub {
+    font-size: 10px;
+    color: #666;
+}
+
+/* Ocupación */
+.grupo-ocupacion {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex: 1;
+}
+
+.label-inline {
+    font-size: 10px;
+    color: #333;
+}
+
+/* Columna Derecha */
+.columna-der-laborales {
+    flex: 0 0 38%;
+    /* Resto */
+    width: 38%;
+}
+
+.panel-establecimiento {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: #fff;
+    height: 100%;
+    /* Llenar altura */
+}
+
+.fila-dato-der {
+    display: flex;
+    margin-bottom: 8px;
+    font-size: 11px;
+    align-items: center;
+}
+
+.fila-dato-der.top-align {
+    align-items: flex-start;
+}
+
+.label-der {
+    width: 130px;
+    color: #333;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Grupos Derecha */
+.grupo-cod-local {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-left: 135px;
+    /* Alinear con inputs */
+}
+
+.sub-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-grupo.grow {
+    flex: 1;
+}
+
+.lista-checks {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.radios-inline {
+    display: flex;
+    gap: 10px;
+}
+
+.texto-activo {
+    color: green;
+    font-weight: bold;
+}
+
+.input-sunat {
+    border: 1px solid #abadb3;
+    padding: 2px;
+    font-size: 11px;
+    height: 20px;
+}
+
+.campo-select-largo {
+    width: 100%;
+}

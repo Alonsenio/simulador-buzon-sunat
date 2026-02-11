@@ -1,0 +1,4766 @@
+/**
+ * SIMULADOR SUNAT - Estilos Principales
+ * Formulario 621 - IGV Renta Mensual
+ * Diseño 99% idéntico a SUNAT
+ */
+
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 12px;
+    background-color: #f5f5f5;
+    color: #666;
+    min-height: 100vh;
+}
+/* Campo período clickeable */
+.form-group-box:first-child .input-with-icon {
+    cursor: pointer;
+}
+
+/* Estilo para select deshabilitado */
+select:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+/* ========== HEADER PRINCIPAL ========== */
+.main-header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-sunat svg {
+    height: 40px;
+    width: auto;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.header-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 12px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: #c41e3a;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    position: relative;
+}
+
+.header-btn:hover {
+    background-color: #f0f0f0;
+    border-radius: 4px;
+}
+
+.header-btn.bandeja {
+    background-color: #c41e3a;
+    color: white;
+    border-radius: 4px;
+}
+
+.header-btn.bandeja:hover {
+    background-color: #a01830;
+}
+
+.header-btn .badge {
+    position: absolute;
+    top: 0;
+    left: 5px;
+    background: #fff;
+    color: #1c1c1c;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* ========== BARRA DE USUARIO ========== */
+.user-bar {
+    background-color: #0064b0;
+    color: white;
+    padding: 6px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+}
+
+.user-bar-left {
+    display: flex;
+    align-items: center;
+}
+
+.user-bar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.welcome-text {
+    flex: 1;
+    text-align: right;
+    padding-right: 20px;
+}
+
+.welcome-text strong {
+    color: #fff;
+}
+
+.domicilio {
+ 
+    padding: 4px 10px;
+    border-radius: 3px;
+}
+.domicilio span{
+    font-weight: 700;
+}
+.btn-salir {
+    background-color: #00a7cc;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+    font-family: inherit;
+    font-weight:600;
+}
+
+.btn-salir:hover {
+    background-color: #a01830;
+}
+
+/* ========== LAYOUT PRINCIPAL ========== */
+.main-container {
+    display: flex;
+    min-height: calc(100vh - 85px);
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+    width: 200px;
+    background-color: #fff;
+    border-right: 1px solid #ddd;
+    flex-shrink: 0;
+    font-size: 11px;
+}
+
+.sidebar-header {
+    background-color: #f8f9fa;
+    color: #c41e3a;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.sidebar-header:hover {
+    background-color: #2d3748;
+}
+
+.menu-title {
+    background-color: #f8f9fa;
+    padding: 10px;
+    font-weight: 700;
+    color: #0064b0;
+    font-size: 11px;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-subtitle {
+    padding: 8px 10px;
+    color: #666;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.menu-subtitle:hover {
+    background-color: #f9f9f9;
+}
+
+.menu-subtitle.collapsed {
+    color: #666;
+}
+
+.menu-subtitle-inner {
+    padding: 8px 10px 8px 20px;
+    color: #666;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.submenu-items {
+    background-color: #fafafa;
+}
+
+.menu-item {
+    padding: 8px 10px 8px 30px;
+    color: #00a7cc;
+    font-weight: 600;
+    font-size: 11px;
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.menu-item:hover {
+     background-color:  #d1cfcf42;
+}
+
+.menu-item.active {
+    background-color:  #d1cfcf42;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-item.active i {
+    color: #00a7cc;
+    font-weight: 600;
+}
+
+/* ========== CONTENIDO PRINCIPAL ========== */
+.main-content {
+    flex: 1;
+    background-color: #FFF;
+}
+
+/* ========== PASOS / TABS DE NAVEGACIÓN ========== */
+.steps-nav {
+    background-color: #fff;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.steps-container {
+    display: flex;
+}
+
+.step-tab {
+    position: relative;
+    padding: 10px 25px 10px 35px;
+    background-color: #e9ecef;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: #666;
+    margin-right: 8px;
+    font-family: inherit;
+    display: inline-block;
+}
+
+/* Punta derecha (flecha saliente) */
+.step-tab::after {
+    content: '';
+    position: absolute;
+    right: -15px;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 18px solid transparent;
+    border-bottom: 18px solid transparent;
+    border-left: 15px solid #e9ecef;
+    z-index: 2;
+}
+
+/* Corte izquierdo (flecha entrante) */
+.step-tab::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    border-top: 18px solid transparent;
+    border-bottom: 18px solid transparent;
+    border-left: 15px solid white;
+    z-index: 1;
+}
+
+/* Primera pestaña - sin corte izquierdo */
+.step-tab:first-child {
+    padding-left: 20px;
+    border-radius: 4px 0 0 4px;
+}
+
+.step-tab:first-child::before {
+    display: none;
+}
+
+/* Estado ACTIVO */
+.step-tab.active {
+    background-color: #00a7cc;
+    color: white;
+}
+
+.step-tab.active::after {
+    border-left-color: #00a7cc;
+}
+
+/* Estado COMPLETADO */
+.step-tab.completed {
+    background-color: #00a7cc;
+    color: white;
+}
+
+.step-tab.completed::after {
+    border-left-color: #00a7cc;
+}
+
+.steps-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 11px;
+}
+
+.importe-total strong {
+    font-size: 13px;
+}
+
+.help-icon {
+    color: #666;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.btn-ayuda {
+    background-color: #c41e3a;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+    font-family: inherit;
+}
+
+.btn-ayuda:hover {
+    background-color: #c41e3a;
+}
+
+/* ========== CONTENIDO DEL PASO ========== */
+.step-content {
+    padding: 15px 20px;
+}
+
+.step-content.hidden {
+    display: none;
+}
+
+.step-instruction {
+    background-color: #fff;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.step-instruction p {
+    font-size: 12px;
+}
+
+.step-instruction strong {
+    color: #666;
+}
+
+.instruction-buttons {
+    display: flex;
+   
+}
+
+.btn-action {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 12px;
+    border: 1px solid #0064b0;
+    background-color: #00a7cc;
+    cursor: pointer;
+    font-size: 11px;
+    color: #FFF;
+    font-family: inherit;
+    
+}
+
+.btn-action:hover {
+    background-color: #0064b0;
+        color: white;
+}
+
+.btn-action.green {
+    background-color: #0064b0;
+    color: white;
+    border-color: #0064b0;
+}
+
+.btn-action.green:hover {
+    background-color: #0064b0;
+      color: white;
+}
+
+.btn-action i {
+    color: inherit;
+}
+
+/* ========== MENSAJE CONTRIBUYENTE ========== */
+.mensaje-contribuyente {
+    background-color: #fff8e6;
+    border: 1px solid #ffc107;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #856404;
+    font-weight: 600;
+}
+
+.mensaje-contribuyente span{
+    margin: auto;
+}
+
+.mensaje-contribuyente i:first-child {
+    color: #ffc107;
+}
+
+.mensaje-contribuyente i:last-child {
+    color: #ffc107;
+    margin-left: auto;
+}
+
+/* ========== PANEL DEL FORMULARIO ========== */
+.form-panel {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.panel-header {
+    background-color: #808080;
+    color: white;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.tabs-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+        border-bottom: 1px solid #ddd;
+}
+.panel-title i {
+    color: #fff;
+}
+
+.panel-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.panel-actions i {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.panel-actions i:hover {
+    opacity: 1;
+}
+
+/* ========== TABS DEL FORMULARIO ========== */
+.form-tabs {
+    display: flex;
+
+    background-color: #f9f9f9;
+}
+
+.tabs-header .panel-actions {
+    padding: 0 15px;
+}
+
+.form-tab {
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 11px;
+    color: #666;
+    border: none;
+    background: none;
+    border-bottom: 3px solid transparent;
+    font-family: inherit;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.form-tab:hover {
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+.form-tab.active {
+    color: #333;
+    font-weight: 600;
+    border-bottom-color: #0066cc;
+    background-color: #fff;
+}
+
+/* ========== TAB CONTENT ========== */
+.tab-content {
+    display: none;
+    padding: 15px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ========== FORMULARIO - INFO GENERAL ========== */
+.form-section {
+    margin-bottom: 20px;
+}
+
+.section-row {
+    display: flex;
+    gap: 20px;
+}
+
+.section-row.three-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.section-row.two-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.form-group-box {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #eee;
+}
+
+.section-label {
+    display: block;
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.section-label-main {
+    display: block;
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 15px;
+    font-weight: 600;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+.subsection-label {
+    font-size: 11px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.input-with-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-with-icon label {
+    font-size: 11px;
+    min-width: 60px;
+    font-weight: 900;
+}
+
+.form-input, .form-select {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 12px;
+    font-family: inherit;
+}
+
+.form-input:focus, .form-select:focus {
+    outline: none;
+    border-color: #0066cc;
+}
+
+.info-icon {
+    color: #0066cc;
+    cursor: pointer;
+}
+
+/* ========== RADIO BUTTONS ========== */
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.radio-group.vertical {
+    gap: 6px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.radio-item input[type="radio"] {
+    margin: 0;
+}
+
+.radio-inline {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-inline label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* ========== SUB-TABS ========== */
+.sub-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid #ddd;
+  
+}
+
+.sub-tab {
+    padding: 8px 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    color: #666;
+    font-family: inherit;
+    border-bottom: 2px solid transparent;
+}
+
+.sub-tab.active {
+    color: #333;
+    font-weight: 600;
+    border-bottom-color: #0066cc;
+}
+
+.sub-tab:hover {
+    color: #333;
+}
+
+.subtab-content {
+    display: none;
+}
+
+.subtab-content.active {
+    display: block;
+}
+
+/* ========== SUB-SUB-TABS ========== */
+.sub-sub-tabs {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    background-color: #e8e8e8;
+    
+}
+
+.sub-sub-tab {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 11px;
+   
+    font-family: inherit;
+    padding: 10px;
+    border-bottom: 2px solid transparent;
+}
+
+.sub-sub-tab.active {
+    font-weight: 600;
+    border-bottom-color: #0066cc;
+}
+
+.subsubtab-content {
+    display: none;
+}
+
+.subsubtab-content.active {
+    display: block;
+}
+
+/* ========== CASILLAS ========== */
+.casillas-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.casilla-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.casilla-row.total-row {
+    background-color: #e8e8e8;
+    margin-top: 10px;
+}
+
+.casilla-label {
+    flex: 1;
+    font-size: 11px;
+}
+
+.casilla-label.total-label {
+    font-weight: 700;
+    text-align: right;
+}
+
+.btn-ver {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 10px;
+    font-family: inherit;
+}
+
+.btn-ver:hover {
+    background-color: #0052a3;
+}
+
+.casilla-input-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 280px;
+    justify-content: center;
+}
+
+.casilla-num {
+    background-color: #e8e8e8;
+    padding: 6px 8px;
+    font-size: 10px;
+    color: #333;
+    border: 1px solid #999;
+    min-width: 35px;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 2px;
+}
+
+.casilla-input {
+    width: 190px;
+    padding: 6px 8px;
+    border: 1px solid #999;
+    font-size: 11px;
+    text-align: right;
+    font-family: inherit;
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+.casilla-input:focus {
+    outline: none;
+    border-color: #0066cc;
+    box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.casilla-input.calculated {
+    background-color: #d7eaf5;
+    border:1px solid #0064b0;
+}
+
+.casilla-input.editable-yellow {
+    background-color: #fff9c4;
+    border: 1px solid #f9a825;
+}
+
+.casilla-input.total-input{
+      background-color: #e0e0e0;
+    border: 1px solid #666;
+    font-weight: 700;
+}
+.casilla-input.total-input {
+    font-weight: 700;
+}
+
+/* ========== RENTA ========== */
+.renta-questions {
+    margin-bottom: 20px;
+}
+
+.question-row {
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.question-text {
+    flex: 1;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.link-blue {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.renta-casillas {
+    margin-top: 20px;
+}
+
+.renta-casillas .calculated{
+          background-color: #cccccc;
+    border: 1px solid #454545;
+}
+
+.mensaje-info {
+    background-color: #fff8e6;
+    border: 1px solid #ffc107;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #856404;
+    font-weight: 600;
+}
+
+.mensaje-info i {
+    color: #ffc107;
+}
+
+.btn-close-msg {
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #ffc107;
+    margin-left: auto;
+}
+
+/* ========== DETERMINACIÓN DE DEUDA ========== */
+.determinacion-section {
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+.section-header {
+    background-color: #f0f0f0;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.section-header:hover {
+    background-color: #e8e8e8;
+}
+
+.determinacion-grid {
+    padding: 15px;
+}
+
+.grid-header {
+    display: grid;
+    grid-template-columns: 1fr 300px 300px;
+    gap: 10px;
+    padding: 10px;
+    background-color: #f5f5f5;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.header-igv, .header-renta {
+    text-align: center;
+}
+
+.casilla-row-det {
+    display: grid;
+    grid-template-columns: 1fr 300px 300px;
+    gap: 10px;
+    padding: 8px 10px;
+    border-bottom: 1px solid #f0f0f0;
+    align-items: center;
+}
+
+.casilla-row-det .casilla-label {
+    font-size: 11px;
+}
+
+.casilla-row-det.subtotal-row {
+    background-color: #f9f9f9;
+    font-weight: 600;
+}
+
+.casilla-row-det.total-row {
+    background-color: #e8e8e8;
+    font-weight: 700;
+}
+
+.casilla-row-det.importe-row {
+    background-color: #fff3cd;
+}
+
+/* ========== BOTONES DE NAVEGACIÓN ========== */
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+.btn-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 12px;
+    font-family: inherit;
+    border-radius: 3px;
+}
+
+.btn-nav:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-nav.primary {
+    background-color: #0066cc;
+    color: white;
+    border-color: #0066cc;
+}
+
+.btn-nav.primary:hover {
+    background-color: #0052a3;
+}
+
+.btn-nav.success {
+    background-color: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+.btn-nav.success:hover {
+    background-color: #218838;
+}
+
+/* ========== PASO 3 - PAGO ========== */
+.mensaje-advertencia {
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #856404;
+}
+
+.mensaje-advertencia i:first-child {
+    color: #ffc107;
+}
+
+.mensaje-advertencia i:last-child {
+    color: #856404;
+    margin-left: auto;
+}
+
+.pago-section {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.pago-header {
+    background-color: #f0f0f0;
+    padding: 12px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.pago-header:hover {
+    background-color: #e8e8e8;
+}
+
+.pago-header.active {
+    background-color: #e0e0e0;
+}
+
+.pago-body {
+    padding: 20px;
+}
+
+.bancos-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.banco-option{
+        display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.banco-logo:hover {
+    border-color: #999;
+}
+
+
+
+.nota-banco {
+    font-size: 11px;
+    color: #666;
+    font-style: italic;
+}
+
+.importe-total-box {
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+   
+}
+
+.importe-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+.importe-valor {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0066cc;
+}
+
+.btn-presentar {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-presentar:hover {
+    background-color: #0052a3;
+}
+
+/* ========== PASO 4 - CONSTANCIA ========== */
+.constancia-container {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.constancia-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.constancia-success {
+    width: 80px;
+    height: 80px;
+    background-color: #28a745;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.constancia-success i {
+    font-size: 40px;
+    color: white;
+}
+
+.constancia-header h2 {
+    color: #28a745;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.constancia-header p {
+    color: #666;
+}
+
+.constancia-datos {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.dato-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.dato-row:last-child {
+    border-bottom: none;
+}
+
+.dato-row.total {
+    background-color: #d4edda;
+    margin: 10px -20px -20px;
+    padding: 15px 20px;
+}
+
+.dato-label {
+    font-weight: 600;
+    color: #666;
+}
+
+.dato-value {
+    font-weight: 600;
+}
+
+.dato-row.total .dato-value {
+    color: #28a745;
+    font-size: 18px;
+}
+
+.constancia-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-constancia {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    background-color: #0066cc;
+    color: white;
+}
+
+.btn-constancia:hover {
+    background-color: #0052a3;
+}
+
+.btn-constancia.secondary {
+    background-color: #6c757d;
+}
+
+.btn-constancia.secondary:hover {
+    background-color: #545b62;
+}
+
+/* ========== MODAL ========== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+    background-color: #fff;
+    border-radius: 5px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background-color: #0066cc;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-body {
+    padding: 20px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.modal-footer {
+    padding: 15px 20px;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-modal {
+    padding: 8px 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 12px;
+    font-family: inherit;
+    border-radius: 3px;
+}
+
+.btn-modal:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-modal.primary {
+    background-color: #0066cc;
+    color: white;
+    border-color: #0066cc;
+}
+
+.btn-modal.primary:hover {
+    background-color: #0052a3;
+}
+
+/* ========== EMPTY STATE ========== */
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+.empty-state i {
+    font-size: 48px;
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+/* ========== SELECCIÓN FORMULARIO ========== */
+.seleccion-formulario {
+    padding: 20px;
+}
+
+.seleccion-formulario h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.formulario-option {
+    border: 2px solid #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.formulario-option.selected {
+    border-color: #0066cc;
+    background-color: #e8f4fc;
+}
+
+.formulario-info strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.formulario-info p {
+    font-size: 12px;
+    color: #666;
+}
+/* ========== BANDEJA DROPDOWN ========== */
+.bandeja-container {
+    position: relative;
+}
+
+.bandeja-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 380px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 1000;
+    margin-top: 5px;
+}
+
+.bandeja-dropdown.active {
+    display: block;
+}
+
+.bandeja-header {
+    background: #f5f5f5;
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+.bandeja-items-count {
+    color: #666;
+    font-weight: normal;
+}
+
+.bandeja-body {
+    max-height: 280px;
+    overflow-y: auto;
+    background: #fff;
+}
+
+.bandeja-empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: #999;
+}
+
+.bandeja-empty i {
+    font-size: 48px;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.bandeja-empty p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.bandeja-item {
+    padding: 10px 15px;
+    border-bottom: 1px solid #e5e5e5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+    background: #fff;
+}
+
+.bandeja-item:hover {
+    background: #f9f9f9;
+}
+
+.bandeja-item-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bandeja-item-checkbox {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #0064b0;
+}
+
+.bandeja-item-info {
+    flex: 1;
+}
+
+.bandeja-item-title {
+    font-weight: 500;
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.bandeja-item-details {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.4;
+}
+
+.bandeja-item-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bandeja-item-monto {
+    font-weight: 600;
+    color: #333;
+    font-size: 12px;
+    min-width: 70px;
+    text-align: right;
+}
+
+.bandeja-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-bandeja-editar,
+.btn-bandeja-eliminar {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 4px 6px;
+    transition: color 0.2s;
+    border-radius: 3px;
+}
+
+.btn-bandeja-editar {
+    color: #0064b0;
+}
+
+.btn-bandeja-editar:hover {
+    color: #004a8c;
+    background: #e8f4fc;
+}
+
+.btn-bandeja-eliminar {
+    color: #999;
+}
+
+.btn-bandeja-eliminar:hover {
+    color: #dc3545;
+    background: #fce8e8;
+}
+
+.bandeja-footer {
+    padding: 12px 15px;
+    border-top: 1px solid #ddd;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.btn-bandeja-presentar {
+    width: auto;
+    padding: 8px 25px;
+    background: #0064b0;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-bandeja-presentar:hover:not(:disabled) {
+    background: #004a8c;
+}
+
+.btn-bandeja-presentar:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+input[name="regimenRenta"] {
+    accent-color: green;
+}
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1024px) {
+    .section-row.three-cols {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .bancos-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+    
+    .section-row.three-cols,
+    .section-row.two-cols {
+        grid-template-columns: 1fr;
+    }
+    
+    .casilla-row-det {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-header {
+        display: none;
+    }
+    
+    .bancos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .header-buttons {
+        display: none;
+    }
+}
+
+@media print {
+    .sidebar, .steps-nav, .nav-buttons, .header-buttons, .btn-salir, .instruction-buttons {
+        display: none !important;
+    }
+    
+    .main-content {
+        padding: 0;
+    }
+}
+
+/* ========== PASO 3 - NUEVO DISEÑO ========== */
+.paso3-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.paso3-opciones {
+    flex: 1;
+}
+
+.paso3-importe {
+    width: 280px;
+    flex-shrink: 0;
+}
+
+.pago-section {
+    margin-bottom: 0;
+    border: 1px solid #ddd;
+    border-bottom: none;
+}
+
+.pago-section:last-of-type {
+    border-bottom: 1px solid #ddd;
+}
+
+.pago-header {
+    background: #fff;
+    padding: 12px 15px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    color: #333;
+}
+
+.pago-header:hover {
+    background: #f8f9fa;
+}
+
+.pago-header i {
+    color: #666;
+}
+
+.pago-body {
+    display: none;
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+.bancos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 40px;
+    margin-bottom: 15px;
+    padding: 10px 0;
+}
+
+
+
+.banco-logo {
+       display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 3px;
+    width: 110px;
+}
+
+.banco-logo img {
+    
+    object-fit: cover;
+    width: 100%;
+}
+.banco-logo svg {
+    max-height: 25px;
+    max-width: 80px;
+    object-fit: cover;
+}
+
+
+
+
+/* Tarjetas */
+.tarjetas-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tarjetas-logos {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+
+
+/* NPS */
+.nps-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.nps-logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 20px;
+    border: 2px solid #17a2b8;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.nps-logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #17a2b8;
+    font-style: italic;
+    padding: 8px 25px;
+    border: 2px solid #17a2b8;
+    border-radius: 6px;
+}
+
+.nps-tooltip {
+    margin-top: 8px;
+    padding: 6px 10px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 10px;
+    text-align: center;
+}
+
+.nota-banco {
+    font-size: 11px;
+    color: #666;
+    margin: 0;
+    padding-top: 10px;
+}
+
+/* Importe Total Box - Paso 3 */
+.paso3-importe .importe-total-box {
+    position: sticky;
+    top: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+}
+
+.importe-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.importe-label i {
+    margin-right: 8px;
+}
+
+.importe-valor {
+    font-size: 32px;
+    font-weight: bold;
+    color: #00a7cc;
+    margin-bottom: 12px;
+}
+
+.btn-presentar {
+   width: 100%;
+    padding: 12px 20px;
+    background: #00a7cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-presentar:hover {
+    background: #0055aa;
+}
+
+.footer-mensaje {
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+.mensaje-advertencia {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #856404;
+    justify-content: center;
+}
+
+.advertencia-check {
+    margin-left: auto;
+    color: #28a745;
+}
+
+/* ========== MODAL CONFIRMACIÓN NPS ========== */
+.modal-confirmacion-nps {
+    max-width: 450px;
+    padding: 0;
+    position: relative;
+}
+
+.modal-close-x {
+   
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+}
+
+.modal-body-nps {
+    padding: 30px 25px 20px;
+    text-align: center;
+}
+
+.modal-footer-nps {
+    padding: 15px 25px 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-modal-nps {
+    padding: 8px 25px;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-modal-nps.primary {
+    background: #c41e3a;
+    color: #fff;
+    border-color: #c41e3a;
+}
+
+/* ========== PASO 4 - CONSTANCIA TABS ========== */
+.constancia-actions-top {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-action-top {
+    padding: 8px 15px;
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.btn-action-top:hover {
+    background: #0055aa;
+}
+
+.constancia-tabs {
+    display: flex;
+    margin-bottom: 0;
+}
+
+.constancia-tab {
+    padding: 10px 20px;
+    background: #e9ecef;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    cursor: pointer;
+    font-size: 13px;
+    color: #666;
+    margin-right: -1px;
+}
+
+.constancia-tab.active {
+    background: #0064b0;
+    color: #fff;
+    border-color: #0064b0;
+}
+
+.constancia-tab-content {
+    display: none;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.constancia-tab-content.active {
+    display: block;
+}
+
+.constancia-nps-header {
+    background: #808080;
+    color: #fff;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+.nps-info-box {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.nps-numero {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.nps-instruccion {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.nps-dias-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.nps-dias-table th,
+.nps-dias-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.nps-dias-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+.nps-dias-table td:first-child {
+    text-align: left;
+    background: #f8f9fa;
+}
+
+.nps-bancos {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.nps-importante {
+    font-size: 12px;
+    color: #c41e3a;
+}
+
+.nps-tributos-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.nps-tributos-table th,
+.nps-tributos-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.nps-tributos-table thead {
+    background: #f0f0f0;
+}
+
+.nps-tributos-table .subheader th {
+    background: #e9ecef;
+    font-weight: normal;
+}
+
+.nps-tributos-table tfoot {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+/* Resumen de Transacciones */
+.datos-generales-fieldset {
+    border: 1px solid #ddd;
+    margin: 20px;
+    padding: 15px;
+}
+
+.datos-generales-fieldset legend {
+    padding: 0 10px;
+    font-weight: 600;
+    color: #555;
+}
+
+.datos-generales-fieldset p {
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+.resumen-table {
+    width: calc(100% - 40px);
+    margin: 0 20px 20px;
+    border-collapse: collapse;
+}
+
+.resumen-table th,
+.resumen-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 12px;
+    text-align: left;
+}
+
+.resumen-table thead {
+    background: #f0f0f0;
+}
+
+.resumen-table tfoot {
+    background: #f8f9fa;
+}
+
+.acciones-cell {
+    white-space: nowrap;
+}
+
+.link-accion {
+       font-weight: 800;
+    color: #0066cc;
+ 
+    font-size: 12px;
+    font-style: italic;
+    margin-right: 10px;
+}
+
+.link-accion:hover {
+    text-decoration: underline;
+}
+
+.ver-todas-constancias {
+    text-align: right;
+    padding: 10px 20px;
+}
+
+.ver-todas-constancias a {
+    color: #0066cc;
+    font-size: 12px;
+}
+
+/* Modal Detalle */
+.modal-detalle {
+    max-width: 600px;
+    padding: 0;
+}
+
+.modal-header-detalle {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+    justify-content: space-between;
+}
+
+.btn-action-modal {
+    padding: 6px 12px;
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.datos-declaracion-fieldset,
+.detalle-tributos-fieldset {
+    border: 1px solid #ddd;
+    margin: 15px;
+    padding: 15px;
+}
+
+.datos-declaracion-fieldset legend,
+.detalle-tributos-fieldset legend {
+    padding: 0 10px;
+    font-weight: 600;
+    color: #555;
+}
+
+.datos-declaracion-fieldset p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.detalle-tributos-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.detalle-tributos-table th,
+.detalle-tributos-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.detalle-tributos-table thead {
+    background: #f0f0f0;
+}
+
+.detalle-tributos-table tfoot {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+.constancia-footer-msg {
+    text-align: center;
+    padding: 15px;
+    background: #2c3e50;
+    color: #fff;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.constancia-buttons {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.btn-constancia.secondary {
+    background: #6c757d;
+}
+
+/* Responsive Paso 3 */
+@media (max-width: 900px) {
+    .paso3-layout {
+        flex-direction: column;
+    }
+    
+    .paso3-importe {
+        width: 100%;
+    }
+    
+    .bancos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .bancos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ========== MODAL ERROR ========== */
+.modal-error {
+    max-width: 400px;
+    padding: 0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.modal-header-error {
+    background: #dc3545;
+    color: #fff;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-header-error i {
+    font-size: 18px;
+}
+
+.modal-header-error span {
+    flex: 1;
+    font-weight: 600;
+}
+
+.modal-header-error .modal-close-x {
+    color: #fff;
+    font-size: 20px;
+}
+
+.modal-body-error {
+    padding: 20px;
+    text-align: center;
+}
+
+.modal-body-error p {
+    margin: 0;
+    color: #333;
+    white-space: pre-line;
+}
+
+.modal-footer-error {
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+.btn-modal-error {
+    padding: 8px 30px;
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-modal-error:hover {
+    background: #c82333;
+}
+
+/* ========== MODAL ÉXITO ========== */
+.modal-exito {
+    max-width: 400px;
+    padding: 0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.modal-header-exito {
+    background: #28a745;
+    color: #fff;
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-header-exito i {
+    font-size: 18px;
+}
+
+.modal-header-exito span {
+    flex: 1;
+    font-weight: 600;
+}
+
+.modal-header-exito .modal-close-x {
+    color: #fff;
+    font-size: 20px;
+}
+
+.modal-body-exito {
+    padding: 20px;
+    text-align: center;
+}
+
+.modal-body-exito p {
+    margin: 0;
+    color: #333;
+    white-space: pre-line;
+}
+
+.modal-footer-exito {
+    padding: 15px;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+.btn-modal-exito {
+    padding: 8px 30px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-modal-exito:hover {
+    background: #218838;
+}
+
+/* ========== TABS DESHABILITADOS ========== */
+.step-tab:not(.active):not(.completed) {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.step-tab.completed {
+    cursor: pointer;
+}
+/* ========== PASO 2 - NUEVAS OPCIONES ========== */
+
+/* Declaración sin movimiento */
+.sin-movimiento-row {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.form-group-inline {
+       display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 20px;
+}
+
+.form-group-inline > label {
+    font-size: 12px;
+    color: #333;
+}
+
+.radio-group-inline {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-item-inline {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.radio-item-inline input[type="radio"] {
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+}
+
+.radio-item-inline span {
+    color: #333;
+}
+
+/* Mensaje tributos amarillo */
+.mensaje-tributos {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    padding: 10px 15px;
+    margin: 15px 0;
+    text-align: center;
+    font-size: 12px;
+    color: #856404;
+}
+
+/* Checkbox group para IGV */
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    cursor: pointer;
+    accent-color: #0066cc;
+}
+
+.checkbox-item span {
+    color: #333;
+}
+
+.checkbox-item.sub-item {
+    margin-left: 20px;
+}
+
+.checkbox-item.sub-item span {
+    font-size: 11px;
+}
+
+/* Botón siguiente centrado */
+.nav-buttons-center {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.btn-siguiente {
+    min-width: 120px;
+}
+
+/* Sección tributos deshabilitada */
+#seccionTributos.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+#seccionTributos.disabled .checkbox-item,
+#seccionTributos.disabled .radio-item {
+    cursor: not-allowed;
+}
+
+/* ========== MODALES ESTILO SUNAT ========== */
+.modal-info-sunat {
+    max-width: 550px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.modal-header-info {
+   
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.modal-header-info .modal-close-x {
+    background: none;
+    border: none;
+    color: #ccc;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-body-info {
+    padding: 25px 20px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.modal-footer-info {
+    padding: 15px 20px;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-modal-aceptar {
+    padding: 8px 30px;
+    background-color: #337ab7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.btn-modal-aceptar:hover {
+    background-color: #286090;
+}
+
+/* Modal Loading */
+.modal-loading {
+    max-width: 400px;
+}
+
+.modal-body-loading {
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+}
+
+.modal-body-loading i {
+    font-size: 32px;
+    color: #337ab7;
+    margin-bottom: 15px;
+}
+
+/* Modal Bandeja */
+.modal-bandeja {
+    max-width: 600px;
+}
+
+.modal-body-bandeja {
+    padding: 20px;
+}
+
+.modal-body-bandeja p {
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.modal-buttons-bandeja {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-ver-preliminar {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.btn-ver-preliminar:hover {
+    background-color: #f5f5f5;
+}
+
+.btn-otro-formulario {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.btn-otro-formulario:hover {
+    background-color: #f5f5f5;
+}
+
+.btn-presentar-pagar {
+    padding: 10px 20px;
+    background-color: #286090;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: inherit;
+}
+
+.btn-presentar-pagar:hover {
+    background-color: #449d44;
+}
+
+.notificacion-bandeja {
+    background-color: #dff0d8;
+    border-top: 1px solid #d6e9c6;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #3c763d;
+}
+
+.notificacion-bandeja i {
+    font-size: 20px;
+    color: #3c763d;
+}
+
+/* Modal Confirmación de Pago */
+.modal-confirmacion-pago {
+    max-width: 600px;
+}
+
+.modal-footer-confirmacion {
+    padding: 15px 20px;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-modal-si {
+    padding: 8px 30px;
+    background-color: #337ab7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.btn-modal-si:hover {
+    background-color: #286090;
+}
+
+.btn-modal-no {
+    padding: 8px 30px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.btn-modal-no:hover {
+    background-color: #f5f5f5;
+}
+/* ========== ESTILOS ADICIONALES - DECLARACIÓN SIN MOVIMIENTO ========== */
+
+/* Campos deshabilitados por declaración sin movimiento */
+.casilla-input.disabled-sin-movimiento,
+.casilla-input:disabled {
+    background-color: #e9ecef !important;
+    color: #6c757d !important;
+    cursor: not-allowed !important;
+    border-color: #ced4da !important;
+}
+
+/* Mensaje visual de sin movimiento activo */
+.sin-movimiento-activo {
+    background-color: #fff3cd;
+    border: 2px solid #ffc107;
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: 600;
+    color: #856404;
+}
+
+/* Radio buttons sin movimiento cuando está activo */
+.radio-item-inline input[type="radio"]:checked + span {
+    font-weight: 600;
+}
+
+/* ========== MODAL VISTA PRELIMINAR ========== */
+.modal-preliminar {
+    max-width: 600px;
+    padding: 0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.modal-header-preliminar {
+    background: #0064b0;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.modal-header-preliminar .modal-close-x {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-body-preliminar {
+    padding: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.modal-body-preliminar h4 {
+    color: #0064b0;
+    margin: 15px 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.modal-body-preliminar h4:first-child {
+    margin-top: 0;
+}
+
+.modal-body-preliminar p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #333;
+}
+
+.tabla-preliminar {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.tabla-preliminar th,
+.tabla-preliminar td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+.tabla-preliminar th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+    color: #333;
+}
+
+.tabla-preliminar tr.total-row {
+    background-color: #e8f4f8;
+}
+
+.tabla-preliminar tr.total-row td {
+    font-weight: 600;
+    color: #0064b0;
+}
+
+/* ========== MEJORAS EN DETERMINACIÓN DE DEUDA ========== */
+
+/* Filas de saldo a favor (negativo) */
+.casilla-input.saldo-favor {
+    color: #28a745 !important;
+    font-weight: 600;
+}
+
+/* Filas de deuda (positivo) */
+.casilla-input.tiene-deuda {
+    color: #dc3545 !important;
+    font-weight: 600;
+}
+
+/* Destacar totales */
+.casilla-row-det.total-row .casilla-input,
+.casilla-row.total-row .casilla-input {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+/* Casilla 301 independiente - destacar que es editable */
+#cas301 {
+    border: 2px solid #ffc107 !important;
+    background-color: #fffbeb !important;
+}
+
+#cas301:focus {
+    border-color: #0064b0 !important;
+    box-shadow: 0 0 0 2px rgba(0, 100, 176, 0.25);
+}
+
+/* Indicador visual para casillas editables importantes */
+.casilla-input.editable-yellow {
+    background-color: #fffbeb !important;
+    border-color: #ffc107 !important;
+}
+
+.casilla-input.editable-yellow:focus {
+    border-color: #0064b0 !important;
+    box-shadow: 0 0 0 2px rgba(0, 100, 176, 0.25);
+}
+
+/* ========== TOOLTIPS INFORMATIVOS ========== */
+.tooltip-cas301 {
+    position: relative;
+}
+
+.tooltip-cas301::after {
+    content: "Ingrese los ingresos netos manualmente";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+}
+
+.tooltip-cas301:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* ========== ANIMACIONES SUAVES ========== */
+.casilla-input {
+    transition: all 0.2s ease;
+}
+
+.casilla-input:focus {
+    transform: scale(1.02);
+}
+
+/* ========== ESTADOS DE VALIDACIÓN ========== */
+.casilla-input.valid {
+    border-color: #28a745;
+}
+
+.casilla-input.invalid {
+    border-color: #dc3545;
+}
+
+/* ========== RESPONSIVE MEJORAS ========== */
+@media (max-width: 768px) {
+    .modal-preliminar {
+        max-width: 95%;
+        margin: 10px;
+    }
+    
+    .modal-body-preliminar {
+        padding: 15px;
+    }
+    
+    .tabla-preliminar {
+        font-size: 11px;
+    }
+    
+    .tabla-preliminar th,
+    .tabla-preliminar td {
+        padding: 6px 8px;
+    }
+}
+
+/* ========== SECCIÓN DE TIPO DE DECLARACIÓN MEJORADA ========== */
+.form-select {
+    transition: all 0.2s ease;
+}
+
+.form-select:focus {
+    border-color: #0064b0;
+    box-shadow: 0 0 0 2px rgba(0, 100, 176, 0.25);
+}
+
+/* Destacar cuando está seleccionado Original por defecto */
+#tipoDeclaracion option[value="original"] {
+    font-weight: 600;
+}
+
+/* ========== BADGE BANDEJA ANIMADO ========== */
+.header-btn .badge {
+    transition: all 0.3s ease;
+}
+
+.header-btn .badge.pulse {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+/* ========== ESTILOS PARA CAMPO PERIODO CLICKEABLE ========== */
+.form-group-box:first-child .input-with-icon {
+    cursor: pointer;
+}
+
+.form-group-box:first-child .input-with-icon:hover {
+    background-color: #f8f9fa;
+}
+
+/* Estilo para select deshabilitado */
+select:disabled {
+    background-color: #e9ecef;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* ========== ESTILOS PARA BOTONES DE CONSTANCIA ========== */
+.btn-action-top, .btn-action-modal {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-action-top:hover, .btn-action-modal:hover {
+    opacity: 0.9;
+}
+/* ========== MODAL CONSTANCIA NPS - PREVISUALIZACIÓN ========== */
+.modal-constancia-nps {
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 0;
+}
+
+.modal-header-constancia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #0d6ebd, #0a4a7c);
+    color: white;
+    padding: 12px 20px;
+}
+
+.modal-header-constancia h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.modal-header-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.modal-header-actions .btn-action-modal {
+    background: #1a5276;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 11px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.modal-header-actions .btn-action-modal:hover {
+    background: #154360;
+}
+
+.modal-header-actions .modal-close-x {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.modal-body-constancia {
+    padding: 20px;
+}
+
+.constancia-fecha-header {
+    text-align: right;
+    font-size: 12px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.constancia-nps-box {
+    border: 1px solid #333;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.nps-numero-modal {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.nps-instruccion-modal {
+    margin-bottom: 15px;
+    font-size: 12px;
+}
+
+.modal-nps-dias-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+.modal-nps-dias-table th,
+.modal-nps-dias-table td {
+    border: 1px solid #333;
+    padding: 8px 12px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.modal-nps-dias-table th {
+    background: #5ba4d4;
+    color: white;
+}
+
+.modal-nps-dias-table td:first-child {
+    text-align: left;
+    background: #f5f5f5;
+}
+
+.constancia-bancos-box {
+    border: 1px solid #333;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 11px;
+}
+
+.importante-modal {
+    margin-top: 10px;
+}
+
+.modal-nps-tributos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.modal-nps-tributos-table th,
+.modal-nps-tributos-table td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.modal-nps-tributos-table th {
+    background: #5ba4d4;
+    color: white;
+}
+
+.modal-nps-tributos-table .subheader-modal th {
+    background: #7ec8f0;
+    color: #333;
+    font-size: 10px;
+}
+
+.modal-nps-tributos-table tfoot td {
+    font-weight: bold;
+    background: #f5f5f5;
+}
+
+.constancia-vigencia-box {
+    border: 1px solid #333;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 10px;
+}
+
+.constancia-vigencia-box p {
+    margin: 3px 0;
+}
+
+.constancia-contribuyente-box {
+    border: 1px solid #333;
+    padding: 12px;
+    font-size: 11px;
+}
+
+.constancia-contribuyente-box p {
+    margin: 4px 0;
+}
+/* ========== MODAL VER DETALLE (Simplificado SUNAT) ========== */
+.modal-detalle-sunat {
+    width: 500px;
+    max-width: 95%;
+    background: white;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.modal-header-detalle-sunat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.modal-btns-sunat {
+    display: flex;
+    gap: 5px;
+}
+
+.btn-modal-sunat {
+    background: #337ab7;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-modal-sunat:hover {
+    background: #286090;
+}
+
+.modal-body-detalle-sunat {
+    padding: 20px;
+}
+
+.fieldset-detalle-sunat {
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    margin: 0;
+}
+
+.fieldset-detalle-sunat legend {
+    font-size: 14px;
+    color: #333;
+    padding: 0 10px;
+    font-weight: normal;
+}
+
+.fieldset-detalle-sunat p {
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+.fieldset-detalle-sunat p strong {
+    color: #333;
+}
+
+/* ========== MODAL VER CONSTANCIA (Completo SUNAT) ========== */
+.modal-constancia-sunat {
+    width: 900px;
+    max-width: 95%;
+    max-height: 90vh;
+    background: white;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header-constancia-sunat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.modal-body-constancia-sunat {
+    padding: 20px;
+    overflow-y: auto;
+    max-height: calc(90vh - 60px);
+}
+
+/* Encabezado del formulario */
+.constancia-header-box {
+    display: flex;
+    border: 2px solid #333;
+    margin-bottom: 20px;
+}
+
+.constancia-logo-section {
+    width: 120px;
+    padding: 10px;
+    border-right: 1px solid #333;
+    text-align: center;
+}
+
+.sunat-title {
+    font-size: 24px;
+    font-weight: bold;
+   
+}
+
+.sunat-subtitle {
+    font-size: 10px;
+    color: #666;
+}
+
+.sunat-form-number {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.constancia-title-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-right: 1px solid #333;
+}
+
+.constancia-title-section h2 {
+    margin: 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+.constancia-copia-section {
+    width: 150px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.constancia-copia-section p {
+    font-size: 11px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Tabla datos contribuyente */
+.constancia-datos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.constancia-datos-table td {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+}
+
+.constancia-datos-table .label-cell {
+    background: #f5f5f5;
+    font-weight: bold;
+    width: 15%;
+}
+
+.constancia-datos-table .value-cell {
+    width: 35%;
+}
+
+/* Secciones de casillas */
+.constancia-seccion {
+    margin-bottom: 20px;
+}
+
+.constancia-seccion h3 {
+    font-size: 13px;
+    margin: 0 0 10px 0;
+    padding: 5px 10px;
+    background: #f0f0f0;
+    border-left: 3px solid #333;
+}
+
+/* Tabla de casillas */
+.constancia-casillas-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.constancia-casillas-table th,
+.constancia-casillas-table td {
+    padding: 4px 6px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.constancia-casillas-table thead th {
+    background: #f5f5f5;
+    font-weight: bold;
+    text-align: center;
+}
+
+.constancia-casillas-table .header-grupo {
+    background: #e0e0e0;
+}
+
+.constancia-casillas-table .cas-num {
+    width: 40px;
+    text-align: center;
+    background: #f9f9f9;
+    font-weight: bold;
+}
+
+.constancia-casillas-table .cas-valor {
+    width: 80px;
+    text-align: right;
+}
+
+.constancia-casillas-table .fila-total {
+    background: #f5f5f5;
+}
+
+.constancia-casillas-table .fila-subtotal {
+    background: #e8f4fd;
+}
+
+.constancia-casillas-table .fila-total-deuda {
+    background: #fff3cd;
+}
+
+/* Tabla determinación */
+.determinacion-table th,
+.determinacion-table td {
+    text-align: center;
+}
+
+.determinacion-table td:first-child {
+    text-align: left;
+}
+
+/* Responsive */
+@media print {
+    .modal-header-detalle-sunat,
+    .modal-header-constancia-sunat {
+        display: none;
+    }
+    
+    .modal-constancia-sunat {
+        max-height: none;
+        box-shadow: none;
+    }
+    
+    .modal-body-constancia-sunat {
+        max-height: none;
+        overflow: visible;
+    }
+}
+/* ========== MODAL VER DETALLE (Completo SUNAT) ========== */
+.modal-detalle-completo {
+    width: 950px;
+    max-width: 95%;
+    max-height: 90vh;
+    background: white;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-body-detalle-completo {
+    padding: 20px;
+    overflow-y: auto;
+    max-height: calc(90vh - 60px);
+}
+
+/* Encabezado del formulario detalle */
+.detalle-header-box {
+    display: flex;
+    border: 2px solid #333;
+    margin-bottom: 20px;
+}
+
+.detalle-logo-section {
+    width: 120px;
+    padding: 10px;
+    border-right: 1px solid #333;
+    text-align: center;
+}
+
+.detalle-title-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-right: 1px solid #333;
+}
+
+.detalle-title-section h2 {
+    margin: 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+.detalle-copia-section {
+    width: 150px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detalle-copia-section p {
+    font-size: 11px;
+    text-align: center;
+    margin: 0;
+}
+
+/* Tabla datos contribuyente detalle */
+.detalle-datos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.detalle-datos-table td {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+}
+
+.detalle-datos-table .label-cell {
+    background: #f5f5f5;
+    font-weight: bold;
+    width: 15%;
+}
+
+.detalle-datos-table .value-cell {
+    width: 35%;
+}
+
+/* Secciones de casillas detalle */
+.detalle-seccion {
+    margin-bottom: 20px;
+}
+
+.detalle-seccion h3 {
+    font-size: 13px;
+    margin: 0 0 10px 0;
+    padding: 5px 10px;
+    background: #f0f0f0;
+    border-left: 3px solid #333;
+}
+
+/* Tabla de casillas detalle */
+.detalle-casillas-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.detalle-casillas-table th,
+.detalle-casillas-table td {
+    padding: 4px 6px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.detalle-casillas-table thead th {
+    background: #f5f5f5;
+    font-weight: bold;
+    text-align: center;
+}
+
+.detalle-casillas-table .header-grupo {
+    background: #e0e0e0;
+}
+
+.detalle-casillas-table .grupo-label {
+    background: #f9f9f9;
+    font-weight: bold;
+    text-align: center;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 10px;
+    width: 25px;
+}
+
+/* ========== MODAL VER CONSTANCIA (Simplificado) ========== */
+.modal-constancia-simple {
+    width: 600px;
+    max-width: 95%;
+    background: white;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.modal-body-constancia-simple {
+    padding: 20px;
+}
+
+.fieldset-constancia-sunat {
+    border: 1px solid #ccc;
+    padding: 15px 20px;
+    margin: 0 0 15px 0;
+}
+
+.fieldset-constancia-sunat legend {
+    font-size: 14px;
+    color: #333;
+    padding: 0 10px;
+    font-weight: 600;
+}
+
+.fieldset-constancia-sunat p {
+    margin: 8px 0;
+    font-size: 13px;
+}
+
+.tabla-tributos-constancia {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.tabla-tributos-constancia th,
+.tabla-tributos-constancia td {
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tabla-tributos-constancia thead th {
+    background: #f5f5f5;
+}
+
+.tabla-tributos-constancia tfoot td {
+    background: #fff3cd;
+    font-weight: bold;
+}
+
+.tabla-resumen-constancia {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.tabla-resumen-constancia th,
+.tabla-resumen-constancia td {
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+}
+
+.tabla-resumen-constancia thead th {
+    background: #e9ecef;
+}
+
+.constancia-info-adicional {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* Tabla determinación con IVAP */
+.determinacion-table th,
+.determinacion-table td {
+    text-align: center;
+    font-size: 10px;
+}
+
+.determinacion-table td:first-child {
+    text-align: left;
+    font-size: 11px;
+}
+
+@media print {
+    .modal-header-detalle-sunat {
+        display: none;
+    }
+    
+    .modal-detalle-completo,
+    .modal-constancia-simple {
+        max-height: none;
+        box-shadow: none;
+        width: 100%;
+    }
+    
+    .modal-body-detalle-completo,
+    .modal-body-constancia-simple {
+        max-height: none;
+        overflow: visible;
+    }
+}
+
+/* ========== MODAL ASISTENTE CASILLA 171 ========== */
+.modal-asistente-171 {
+    max-width: 550px;
+    width: 95%;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.modal-header-asistente {
+    background:#a8a8a8;
+    color: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.modal-header-asistente .modal-close-x {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 5px;
+}
+
+.modal-header-asistente .modal-close-x:hover {
+    color: #ffd700;
+}
+
+.modal-body-asistente {
+    padding: 20px;
+    background: #f8f9fa;
+}
+
+.tabla-asistente-171 {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.tabla-asistente-171 th {
+    background: #fff;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+       border: 1px solid #eee;
+}
+
+.tabla-asistente-171 th:first-child {
+    text-align: left;
+    width: 55%;
+}
+
+.tabla-asistente-171 td {
+    padding: 12px 15px;
+    border: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.label-asistente {
+    font-size: 12px;
+    color: #333;
+    text-align: left;
+}
+
+.casilla-asistente {
+    text-align: center;
+    font-weight: 600;
+    color: #0064b0;
+    font-size: 12px;
+}
+
+.input-asistente {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: right;
+    background: #fff;
+}
+
+.input-asistente:focus {
+    border-color: #0064b0;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 100, 176, 0.1);
+}
+
+.input-685 {
+    background-color: #d4e7c5;
+}
+
+.input-685:focus {
+    background-color: #c5ddb6;
+}
+
+.modal-footer-asistente {
+    padding: 15px 20px;
+    background: #f5f5f5;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-asistente-salir {
+    padding: 8px 25px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    color: #333;
+    font-family: inherit;
+}
+
+.btn-asistente-salir:hover {
+    background: #e9ecef;
+}
+
+.btn-asistente-aceptar {
+    padding: 8px 25px;
+    background: #337ab7;
+   
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-asistente-aceptar:hover {
+        background: #337ab7;
+}
+
+/* Casilla 171 clickeable */
+.casilla-clickeable {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.casilla-clickeable:hover {
+    background-color: #e8f4fc;
+    border-radius: 4px;
+}
+
+.casilla-clickeable:hover .casilla-input {
+    border-color: #0064b0;
+}
+
+.casilla-modal-trigger {
+    cursor: pointer !important;
+}
+
+.casilla-modal-trigger:focus {
+    border-color: #0064b0 !important;
+    box-shadow: 0 0 0 2px rgba(0, 100, 176, 0.2);
+}
+
+/* ========== MODAL IMPORTACIÓN PERCEPCIONES ========== */
+.modal-importacion-percepciones {
+    max-width: 700px;
+    width: 95%;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.modal-body-importacion {
+    padding: 20px;
+    background: #f8f9fa;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.mensaje-importacion {
+    background: #fff8e0;
+    border: 1px solid #ffc107;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.mensaje-importacion p {
+    font-size: 12px;
+    color: #856404;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.mensaje-importacion .nota-casillas {
+    color: #856404;
+    font-weight: 600;
+}
+
+.check-importacion {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #28a745;
+    font-size: 20px;
+}
+
+.fieldset-importacion {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #fff;
+}
+
+.fieldset-importacion legend {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    padding: 0 10px;
+}
+
+.radio-importacion {
+    padding: 8px 0;
+}
+
+.radio-importacion label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.radio-importacion input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.input-archivo-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.input-archivo-row label {
+    font-size: 12px;
+    color: #333;
+    white-space: nowrap;
+}
+
+.input-ruta {
+    flex: 1;
+    min-width: 200px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    background: #f8f9fa;
+}
+
+.btn-examinar {
+    padding: 8px 15px;
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-examinar:hover {
+    background: #e9ecef;
+}
+
+.btn-importar-archivo {
+    padding: 8px 12px;
+    background: #0064b0;
+    border: 1px solid #0054a0;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-importar-archivo:hover {
+    background: #0054a0;
+}
+
+.resultado-importacion {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+.resultado-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.numero-resultado {
+    font-weight: 700;
+    color: #0064b0;
+    background: #e8f4fc;
+    padding: 2px 10px;
+    border-radius: 4px;
+}
+
+.tabla-rechazados-container {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.tabla-rechazados-header {
+    background: #e9ecef;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+.tabla-rechazados {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-rechazados th,
+.tabla-rechazados td {
+    padding: 10px 15px;
+    text-align: left;
+    font-size: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.tabla-rechazados th {
+    background: #f5f5f5;
+    font-weight: 600;
+}
+
+.tabla-rechazados tbody tr:hover {
+    background: #f8f9fa;
+}
+
+/* ========== BOTON IMPORTAR EN MODAL 171 ========== */
+.btn-importar-171 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    background: #0064b0;
+    color: white;
+    border: 1px solid #0054a0;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-family: inherit;
+}
+
+.btn-importar-171:hover {
+    background: #0054a0;
+}
+
+.btn-importar-171 i {
+    font-size: 14px;
+}
+
+/* ========== CASILLA 685 IMPORTABLE ========== */
+.casilla-685-container {
+    position: relative;
+}
+
+.casilla-importar {
+    cursor: pointer !important;
+    background-color: #d4e7c5 !important;
+    padding-right: 35px !important;
+}
+
+.casilla-importar:hover {
+    background-color: #c5ddb6 !important;
+    border-color: #5a8a2d !important;
+}
+
+.icono-importar-685 {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #5a8a2d;
+    font-size: 14px;
+    pointer-events: none;
+}
+
+.casilla-685-container:hover .icono-importar-685 {
+    color: #3d5f1f;
+}
+/* ========== MODAL COEFICIENTE 173 ========== */
+.modal-coeficiente-173 {
+    width: 90%;
+    max-width: 950px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.modal-body-coeficiente {
+    padding: 20px;
+}
+
+.instrucciones-coeficiente {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2196f3;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.tabla-coeficiente-173 {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.tabla-coeficiente-173 thead th {
+    background: #0064b0;
+    color: white;
+    padding: 12px 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.tabla-coeficiente-173 tbody td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.tabla-coeficiente-173 tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tabla-coeficiente-173 tbody tr:hover {
+    background: #f0f7ff;
+}
+
+.input-coef-173 {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    text-align: right;
+    font-size: 12px;
+    font-family: 'Courier New', monospace;
+}
+
+.input-coef-173:focus {
+    outline: none;
+    border-color: #0064b0;
+    background: #fffbeb;
+}
+
+.tabla-coeficiente-173 tfoot {
+    background: #e8f4f8;
+}
+
+.tabla-coeficiente-173 tfoot td {
+    padding: 15px 10px;
+    border: 1px solid #ddd;
+    font-weight: bold;
+}
+
+.total-row-coef {
+    background: #d4e9f7 !important;
+}
+
+.input-coeficiente-resultado {
+    width: 150px;
+    padding: 8px 12px;
+    border: 2px solid #0064b0;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    background: #fff;
+    color: #0064b0;
+}
+
+/* Estilo para la casilla 173 en compras */
+#casilla173-row {
+    background: #fffbeb;
+    border-top: 2px solid #ffc107;
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+#cas173 {
+    background-color: #fffbeb !important;
+    border: 2px solid #ffc107 !important;
+    font-weight: bold;
+}
+
+#cas173:focus {
+    border-color: #0064b0 !important;
+}
+/* ========== MARCA DE AGUA - SIMULADOR NO VÁLIDO (TONOS GRISES) ========== */
+/* Marca de agua para constancias, detalles y documentos de impresión */
+
+/* Contenedores que necesitan posición relativa para la marca de agua */
+.modal-body-constancia-simple,
+.modal-body-constancia,
+.modal-body-detalle-completo,
+.modal-content.modal-constancia-nps .modal-body-constancia,
+.modal-content.modal-constancia-simple,
+.modal-content.modal-detalle-completo {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Marca de agua diagonal principal - CONSTANCIAS */
+.modal-body-constancia-simple::before,
+.modal-body-constancia::before,
+.modal-content.modal-constancia-nps .modal-body-constancia::before,
+.constancia-box::before {
+    content: "SIMULADOR - DOCUMENTO NO VÁLIDO";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-35deg);
+    font-size: 42px;
+    font-weight: bold;
+    color: rgba(100, 100, 100, 0.15);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 100;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* Marca de agua diagonal principal - DETALLE */
+.modal-body-detalle-completo::before {
+    content: "SIMULADOR - DOCUMENTO NO VÁLIDO";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-35deg);
+    font-size: 52px;
+    font-weight: bold;
+    color: rgba(80, 80, 80, 0.12);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 100;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* Marca de agua adicional en esquinas - CONSTANCIAS */
+.modal-body-constancia-simple::after,
+.modal-body-constancia::after {
+    content: "⚠ USO EDUCATIVO - NO TIENE VALIDEZ LEGAL ⚠";
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 9px;
+    font-weight: bold;
+    color: rgba(100, 100, 100, 0.5);
+    pointer-events: none;
+    z-index: 100;
+    padding: 4px 8px;
+    border: 1px dashed rgba(100, 100, 100, 0.4);
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* Marca de agua adicional en esquinas - DETALLE */
+.modal-body-detalle-completo::after {
+    content: "⚠ SIMULADOR SUNAT - SOLO USO EDUCATIVO - NO TIENE VALIDEZ LEGAL ⚠";
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    color: rgba(80, 80, 80, 0.6);
+    pointer-events: none;
+    z-index: 100;
+    padding: 6px 12px;
+    border: 2px dashed rgba(80, 80, 80, 0.4);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Marca de agua para impresión */
+@media print {
+    .modal-body-constancia-simple::before,
+    .modal-body-constancia::before,
+    .modal-body-detalle-completo::before,
+    .constancia-box::before {
+        content: "SIMULADOR - DOCUMENTO NO VÁLIDO";
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-35deg);
+        font-size: 60px;
+        font-weight: bold;
+        color: rgba(100, 100, 100, 0.18) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 9999;
+    }
+    
+    body::before {
+        content: "SIMULADOR SUNAT - DOCUMENTO SIN VALIDEZ LEGAL - SOLO USO EDUCATIVO";
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-35deg);
+        font-size: 48px;
+        font-weight: bold;
+        color: rgba(100, 100, 100, 0.12) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 9999;
+    }
+    
+    /* Pie de página en impresión */
+    @page {
+        @bottom-center {
+            content: "DOCUMENTO GENERADO POR SIMULADOR - NO VÁLIDO PARA FINES TRIBUTARIOS";
+        }
+    }
+}
+
+/* Aviso de simulador en header de constancias - TONOS GRISES */
+.constancia-header-warning {
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    border: 2px solid #666;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 11px;
+    color: #444;
+    font-weight: bold;
+}
+
+.constancia-header-warning i {
+    color: #666;
+}
+
+/* Borde de advertencia en documentos - TONOS GRISES */
+.fieldset-constancia-sunat {
+    position: relative;
+}
+
+.fieldset-constancia-sunat::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 35px 35px 0;
+    border-color: transparent rgba(100, 100, 100, 0.18) transparent transparent;
+}
+
+/* Indicador visual de simulador - TONOS GRISES */
+.simulador-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #f0f0f0;
+    color: #555;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: bold;
+    border: 1px solid #999;
+    margin-left: 10px;
+}
+
+.simulador-badge i {
+    font-size: 10px;
+}
+/* ========== CONSULTA DE DECLARACIONES Y PAGOS ========== */
+.vista-consulta {
+    flex: 1;
+    padding: 20px;
+    background: #f5f5f5;
+    overflow-y: auto;
+}
+
+.consulta-header-info {
+    margin-bottom: 15px;
+}
+
+.alerta-info-consulta {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-left: 4px solid #ffc107;
+    padding: 12px 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #856404;
+}
+
+.alerta-info-consulta i {
+    font-size: 18px;
+}
+
+.consulta-titulo {
+    background: linear-gradient(to right, #5a6268, #6c757d);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.consulta-titulo h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.consulta-filtros {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.filtro-row {
+    margin-bottom: 15px;
+}
+
+.filtro-row-3 {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.5fr;
+    gap: 20px;
+}
+
+.filtro-grupo label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.filtro-select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+    background: white;
+}
+
+.filtro-formulario {
+    min-width: 200px;
+}
+
+.filtro-fecha-rango,
+.filtro-periodo-rango {
+    display: flex;
+    gap: 15px;
+}
+
+.filtro-fecha,
+.filtro-periodo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.filtro-fecha span,
+.filtro-periodo span {
+    font-size: 11px;
+    color: #666;
+}
+
+.filtro-input-fecha {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.filtro-select-sm {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 12px;
+    min-width: 90px;
+}
+
+.filtro-periodo {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.filtro-botones {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-buscar-consulta {
+    background: linear-gradient(to bottom, #0066cc, #004499);
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.btn-buscar-consulta:hover {
+    background: linear-gradient(to bottom, #0055aa, #003388);
+}
+
+.btn-limpiar-consulta {
+    background: white;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 10px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+}
+
+.btn-limpiar-consulta:hover {
+    background: #f5f5f5;
+}
+
+/* Resultados */
+.consulta-resultados {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.resultados-acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-accion-resultado {
+    background: white;
+    color: #0066cc;
+    border: 1px solid #0066cc;
+    padding: 6px 15px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s;
+}
+
+.btn-accion-resultado:hover {
+    background: #0066cc;
+    color: white;
+}
+
+.fieldset-detalle-consulta {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #fafafa;
+}
+
+.fieldset-detalle-consulta legend {
+    font-weight: 600;
+    color: #333;
+    padding: 0 10px;
+    font-size: 14px;
+}
+
+.detalle-info-consulta p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #444;
+}
+
+.detalle-info-consulta strong {
+    color: #333;
+}
+
+.tabla-resultados-container {
+    overflow-x: auto;
+}
+
+.tabla-resultados-consulta {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.tabla-resultados-consulta th {
+    background: linear-gradient(to bottom, #e8e8e8, #d8d8d8);
+    padding: 10px 8px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border: 1px solid #ccc;
+    white-space: nowrap;
+}
+
+.tabla-resultados-consulta td {
+    padding: 10px 8px;
+    border: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+.tabla-resultados-consulta tbody tr:hover {
+    background: #f0f7ff;
+}
+
+.tabla-resultados-consulta tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.tabla-resultados-consulta tbody tr:nth-child(even):hover {
+    background: #f0f7ff;
+}
+
+.btn-accion-tabla {
+    background: none;
+    border: none;
+    color: #0066cc;
+    cursor: pointer;
+    padding: 5px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.btn-accion-tabla:hover {
+    color: #004499;
+}
+
+.sin-resultados {
+    text-align: center;
+    padding: 50px 20px;
+    color: #666;
+}
+
+.sin-resultados i {
+    font-size: 48px;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.sin-resultados p {
+    font-size: 14px;
+}
+
+.consulta-volver {
+    margin-top: 20px;
+}
+
+.btn-volver-formulario {
+    background: linear-gradient(to bottom, #6c757d, #5a6268);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.btn-volver-formulario:hover {
+    background: linear-gradient(to bottom, #5a6268, #495057);
+}
+
+/* Estilos para filas de declaración vs boleta */
+.fila-declaracion {
+    background: white;
+}
+
+.fila-boleta {
+    background: #f0fff0;
+}
+
+.importe-pagado {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.importe-cero {
+    color: #666;
+}
+/* ========== ESTILOS PARA ERRORES DE FILTROS ========== */
+.input-error {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5 !important;
+}
+
+.filtro-errores-container {
+    margin-bottom: 15px;
+}
+
+.alerta-error-filtro {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-left: 4px solid #dc3545;
+    padding: 12px 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    color: #721c24;
+}
+
+.alerta-error-filtro i {
+    font-size: 18px;
+    color: #dc3545;
+    margin-top: 2px;
+}
+
+.alerta-error-filtro p {
+    margin: 0 0 5px 0;
+}
+
+.alerta-error-filtro p:last-child {
+    margin-bottom: 0;
+}
+
+/* ========== MEJORAS DE MENÚ LATERAL ========== */
+.sidebar.collapsed {
+    width: 50px !important;
+    overflow: hidden;
+}
+
+.sidebar.collapsed .sidebar-header span,
+.sidebar.collapsed .menu-title,
+.sidebar.collapsed .menu-subtitle span,
+.sidebar.collapsed .menu-subtitle-inner span,
+.sidebar.collapsed .menu-item {
+    display: none !important;
+}
+
+.sidebar.collapsed .sidebar-header,
+.sidebar.collapsed .menu-subtitle,
+.sidebar.collapsed .menu-subtitle-inner {
+    justify-content: center;
+    padding: 10px 5px;
+}
+
+.sidebar-toggle {
+    position: absolute;
+    right: -12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    background: #0064b0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: white;
+    font-size: 10px;
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.sidebar-toggle:hover {
+    background: #004d8c;
+}
+
+.sidebar {
+    position: relative;
+}
+
+/* Animación suave para submenús */
+.submenu-items {
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+/* Cursor pointer para elementos de menú clickeables */
+.menu-subtitle,
+.menu-subtitle-inner {
+    cursor: pointer;
+    user-select: none;
+}
+
+.menu-subtitle:hover,
+.menu-subtitle-inner:hover {
+    background-color: #f0f0f0;
+}
+
+/* Rotación del icono del menú */
+.menu-subtitle i.fa-caret-down,
+.menu-subtitle-inner i.fa-caret-down {
+    transform: rotate(0deg);
+    transition: transform 0.2s ease;
+}
+
+.menu-subtitle.collapsed i.fa-caret-right,
+.menu-subtitle-inner.collapsed i.fa-caret-right {
+    transform: rotate(0deg);
+}
+
+/* Estilo para menu-item activo */
+.menu-item.active {
+    background-color: #e8f4fc !important;
+    border-left: 3px solid #0064b0;
+    font-weight: 700;
+}
+
+/* Hover más visible en menu-items */
+.menu-item:hover {
+    background-color: #f0f7ff;
+    color: #004d8c;
+}
+
+/* Modal activo */
+.modal-overlay.active {
+    display: flex !important;
+}

@@ -1,0 +1,1095 @@
+/**
+ * NOTA DE CRÉDITO ELECTRÓNICA - Estilos CSS
+ * Basado en la estructura de boleta-venta.css
+ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    background: #f5f5f5;
+    font-size: 12px;
+    color: #333;
+}
+#paso1DatosND{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#paso2ItemsND{
+    align-items: center;
+    justify-content: center;
+}
+
+#paso3PreliminarND{
+     align-items: center;
+    justify-content: center;
+}
+
+#paso4EmitidaND{
+      align-items: center;
+    justify-content: center;
+}
+.main-container {
+    display: flex;
+    min-height: calc(100vh - 180px);
+}
+
+.paso-contenido {
+    padding: 15px;
+    overflow-x: hidden;
+}
+
+/* ========== PASO 1: FORMULARIO NC ========== */
+#paso1DatosNC {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+}
+
+.nc-form-container {
+    background: #fff;
+    border: 1px solid #7ba0cd;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.nc-titulo {
+     background: #3399cc !important;
+    border-top: 3px solid #2e75b6;
+    color: #333;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.nc-tabla-form {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+
+.nc-tabla-form tr:hover {
+    background: #f8f9fa;
+}
+
+.nc-label {
+       padding: 10px 15px;
+    font-size: 11px;
+    color: #333;
+    width: 55%;
+    background: #b7c7ed;
+    border-right: 2px solid #fff;
+    font-weight: 600;
+    border-bottom: 2px solid #fff;
+    border-top: 2px solid #fff;
+}
+
+.nc-separador {
+    padding: 10px 5px;
+    width: 20px;
+    text-align: center;
+    
+    background: #b7c7ed;
+    border-right: 1px solid #fff;
+    font-weight: 600;
+    border-bottom: 2px solid #fff;
+    border-top: 2px solid #fff;
+}
+
+.nc-campo {
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nc-select {
+    padding: 5px 10px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    min-width: 280px;
+    background: #fff;
+}
+
+.nc-select-fecha {
+    padding: 5px 10px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    min-width: 120px;
+    background: #fff;
+}
+
+.nc-input {
+    padding: 5px 10px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    background: #fff;
+}
+
+.nc-input-serie {
+    width: 60px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.nc-input-numero {
+    width: 100px;
+}
+
+.nc-input-largo {
+    width: 500px;
+    text-transform: uppercase;
+}
+
+.nc-btn-ver {
+    padding: 5px 12px;
+    font-size: 11px;
+    background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nc-btn-ver:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d0d0d0);
+}
+
+.nc-botones-form {
+       display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #fff;
+    border-top: 1px solid #7ba0cd;
+}
+
+.nc-btn {
+    padding: 5px 15px;
+    font-size: 11px;
+    background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nc-btn:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d0d0d0);
+}
+
+.nc-btn-cancelar {
+    color: #c00;
+}
+
+.nc-mensaje-info {
+    padding: 15px;
+ 
+    border-top: 1px solid #7ba0cd;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.nc-mensaje-consulta {
+    margin-top: 10px;
+    color: #333;
+    
+}
+
+/* ========== PASO 2 y 3: RESUMEN/EMITIDA ========== */
+#paso2ResumenNC,
+#paso3EmitidaNC {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+}
+
+.nc-resumen-container,
+.nc-emitida-container {
+    background: #fff;
+    border: 2px solid #333;
+    width: 100%;
+    max-width: 850px;
+    padding: 15px;
+}
+
+/* Cabecera */
+.nc-cabecera {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 0;
+}
+
+.nc-emisor-info {
+    flex: 1;
+}
+
+.nc-emisor-nombre {
+    font-size: 12px;
+    font-weight: 700;
+    color: #333;
+}
+
+.nc-emisor-razon {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 2px;
+}
+
+.nc-emisor-direccion {
+    font-size: 10px;
+    color: #555;
+    margin-top: 3px;
+}
+
+.nc-emisor-ubigeo {
+    font-size: 10px;
+    color: #555;
+}
+
+.nc-recuadro {
+    border: 2px solid #333;
+    padding: 10px 15px;
+    text-align: center;
+    min-width: 180px;
+}
+
+.nc-recuadro-titulo {
+    font-size: 11px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+    line-height: 1.3;
+}
+
+.nc-recuadro-ruc {
+    font-size: 11px;
+    font-weight: 700;
+    color: #333;
+}
+
+.nc-recuadro-serie {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1565c0;
+    margin-top: 5px;
+}
+
+/* Tipo de NC destacado */
+.nc-tipo-destacado {
+    text-align: right;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #333;
+    
+}
+
+/* Datos del comprobante */
+.nc-datos-comprobante {
+    padding: 10px 15px;
+    border-bottom: 1px solid #333;
+}
+
+.nc-dato-fila {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 5px;
+    font-size: 11px;
+}
+
+.nc-dato-label {
+    min-width: 160px;
+    color: #333;
+    font-weight: 600;
+}
+
+.nc-dato-separador {
+    width: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.nc-dato-valor {
+    flex: 1;
+    color: #333;
+    font-weight: 700;
+}
+
+/* Tabla de items */
+.nc-tabla-container {
+    max-height: 200px;
+    overflow-y: auto;
+    border-bottom: 1px solid #333;
+}
+
+.nc-tabla-items {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.nc-tabla-items th {
+    background: #e8e8e8;
+    border: 1px solid #333;
+    padding: 6px 8px;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.nc-tabla-items td {
+    border: 1px solid #333;
+    padding: 5px 8px;
+    text-align: center;
+}
+
+.nc-tabla-items td:nth-child(4) {
+    text-align: left;
+}
+
+.nc-tabla-items td:nth-child(5),
+.nc-tabla-items td:nth-child(6) {
+    text-align: right;
+}
+
+/* Totales derecha */
+.nc-totales-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 1px solid #333;
+    margin-top: 15px;
+}
+#ncEmitidaMontoLetras{
+    font-weight: 700;
+}
+.nc-totales-derecha {
+    min-width: 220px;
+    padding: 8px 15px;
+    background: #fff;
+}
+
+.nc-total-fila {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.nc-total-fila span:first-child {
+    color: #333;
+}
+
+.nc-total-fila span:last-child {
+    color: #666;
+    min-width: 80px;
+    text-align: right;
+    background: #e7e6e8;
+    padding: 2px 5px;
+}
+
+.nc-total-fila.nc-total-destacado {
+    padding-top: 5px;
+    margin-top: 5px;
+ 
+}
+
+.nc-total-fila.nc-total-destacado span {
+    color: #333;
+    font-weight: 700;
+}
+
+/* Monto en letras */
+.nc-letras {
+    padding: 8px 15px;
+    font-size: 11px;
+    text-align: right;
+    
+}
+
+#ncMontoLetras{
+    font-weight: 700;
+}
+/* Sección inferior */
+.nc-inferior {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding: 10px 15px;
+}
+
+.nc-notas {
+    flex: 1;
+    font-size: 10px;
+    color: #666;
+}
+
+.nc-operaciones {
+    min-width: 220px;
+}
+
+.nc-op-fila {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    margin-bottom: 2px;
+}
+
+.nc-op-fila span:first-child {
+    color: #333;
+    min-width: 100px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.nc-op-fila span:last-child {
+    min-width: 80px;
+    text-align: right;
+    background: #e7e6e8;
+    padding: 1px 5px;
+}
+
+.nc-op-fila.nc-total-destacado span {
+    font-weight: 700;
+}
+
+/* Footer validación */
+.nc-footer-validacion {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #333;
+    font-size: 9px;
+    text-align: center;
+    line-height: 1.5;
+    background: #fff;
+}
+
+.nc-footer-validacion a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+/* Botones resumen */
+.nc-botones-resumen {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    padding: 15px 0;
+}
+
+.nc-btn-accion {
+    padding: 5px 12px;
+    font-size: 11px;
+    background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nc-btn-accion:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d0d0d0);
+}
+
+.nc-btn-emitir {
+    background: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+    border-color: #64b5f6;
+    color: #1565c0;
+}
+
+.nc-btn-cerrar {
+    color: #c00;
+}
+
+/* Botones NC emitida */
+.nc-emitida-botones {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 15px;
+    background: #f5f5f5;
+    margin-top: 10px;
+}
+
+.nc-btn-emitida {
+    padding: 6px 15px;
+    font-size: 11px;
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(to bottom, #f8f8f8, #e0e0e0);
+    color: #333;
+}
+
+.nc-btn-emitida:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d0d0d0);
+}
+
+.nc-btn-pdf {
+    background: linear-gradient(to bottom, #ffebee, #ffcdd2);
+    border-color: #e57373;
+    color: #c62828;
+}
+
+.nc-btn-xml {
+    background: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+    border-color: #64b5f6;
+    color: #1565c0;
+}
+
+.nc-btn-imprimir {
+    background: linear-gradient(to bottom, #e8f5e9, #c8e6c9);
+    border-color: #81c784;
+    color: #2e7d32;
+}
+
+.nc-btn-cerrar-final {
+    background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    border-color: #9e9e9e;
+    color: #616161;
+}
+
+/* ========== MODAL VER FACTURA ========== */
+.modal-ver-factura {
+    background: #fff;
+    border-radius: 0;
+    width: 90%;
+    max-width: 750px;
+    max-height: 85vh;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header-factura {
+    background: linear-gradient(to bottom, #5b7fa3, #3d5a80);
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.modal-body-factura {
+    padding: 15px;
+    max-height: calc(85vh - 50px);
+    overflow-y: auto;
+    background: #fff;
+}
+
+/* Preview de factura en modal */
+.modal-factura-preview {
+    border: 2px solid #333;
+    padding: 15px;
+    font-size: 11px;
+    background: #fff;
+}
+
+.modal-factura-cabecera {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.modal-factura-emisor {
+    flex: 1;
+    padding-right: 15px;
+}
+
+.modal-factura-emisor-nombre {
+    font-size: 12px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.modal-factura-emisor-razon {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.modal-factura-emisor-direccion {
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 1px;
+}
+
+.modal-factura-emisor-ubigeo {
+    font-size: 10px;
+    color: #555;
+}
+
+.modal-factura-recuadro {
+    border: 2px solid #1565c0;
+    padding: 10px 15px;
+    text-align: center;
+    min-width: 180px;
+    background: #fff;
+}
+
+.modal-factura-recuadro-titulo {
+    font-size: 12px;
+    font-weight: 700;
+    color: #c62828;
+    margin-bottom: 5px;
+}
+
+.modal-factura-recuadro-ruc {
+    font-size: 11px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.modal-factura-recuadro-serie {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1565c0;
+    padding: 3px 8px;
+    background: #e3f2fd;
+    display: inline-block;
+}
+
+/* Datos de la factura */
+.modal-factura-datos {
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #333;
+}
+
+.modal-factura-dato {
+    display: flex;
+    margin-bottom: 4px;
+    font-size: 11px;
+}
+
+.modal-factura-dato-label {
+    min-width: 140px;
+    font-weight: 600;
+    color: #333;
+}
+
+.modal-factura-dato-valor {
+    flex: 1;
+    color: #333;
+}
+
+/* Tabla de items en modal */
+.modal-factura-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10px;
+    margin-bottom: 12px;
+}
+
+.modal-factura-tabla th {
+    background: #e8e8e8;
+    border: 1px solid #333;
+    padding: 6px 8px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.modal-factura-tabla td {
+    border: 1px solid #333;
+    padding: 5px 8px;
+    text-align: center;
+}
+
+.modal-factura-tabla td:nth-child(2) {
+    text-align: left;
+}
+
+.modal-factura-tabla td:nth-child(3),
+.modal-factura-tabla td:nth-child(4),
+.modal-factura-tabla td:nth-child(5) {
+    text-align: right;
+}
+
+/* Totales en modal factura */
+.modal-factura-totales {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-factura-totales-box {
+    min-width: 200px;
+}
+
+.modal-factura-total-fila {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    margin-bottom: 3px;
+}
+
+.modal-factura-total-fila span:first-child {
+    color: #333;
+    font-weight: 600;
+}
+
+.modal-factura-total-fila span:last-child {
+    background: #e8e8e8;
+    padding: 2px 8px;
+    min-width: 90px;
+    text-align: right;
+}
+
+.modal-factura-total-fila.total-final {
+    margin-top: 5px;
+    padding-top: 5px;
+    border-top: 1px solid #333;
+}
+
+.modal-factura-total-fila.total-final span {
+    font-weight: 700;
+    color: #1565c0;
+}
+
+.modal-factura-total-fila.total-final span:last-child {
+    background: #e3f2fd;
+}
+
+/* ========== MODAL VER BOLETA ========== */
+.modal-ver-boleta {
+    background: #fff;
+    border-radius: 0;
+    width: 90%;
+    max-width: 700px;
+    max-height: 80vh;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header-boleta {
+    background: linear-gradient(to bottom, #5b7fa3, #3d5a80);
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.modal-body-boleta {
+    padding: 15px;
+    max-height: calc(80vh - 50px);
+    overflow-y: auto;
+}
+
+/* Contenido de boleta en modal */
+.modal-boleta-preview {
+    border: 2px solid #333;
+    padding: 15px;
+    font-size: 10px;
+}
+
+.modal-boleta-cabecera {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.modal-boleta-emisor {
+    flex: 1;
+}
+
+.modal-boleta-recuadro {
+    border: 2px solid #333;
+    padding: 8px 12px;
+    text-align: center;
+    min-width: 150px;
+}
+
+.modal-boleta-datos {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+.modal-boleta-dato {
+    display: flex;
+    margin-bottom: 3px;
+    font-size: 10px;
+}
+
+.modal-boleta-dato span:first-child {
+    min-width: 120px;
+    font-weight: 600;
+}
+
+.modal-boleta-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9px;
+    margin-bottom: 10px;
+}
+
+.modal-boleta-tabla th,
+.modal-boleta-tabla td {
+    border: 1px solid #333;
+    padding: 4px;
+    text-align: center;
+}
+
+.modal-boleta-tabla th {
+    background: #e8e8e8;
+}
+
+.modal-boleta-totales {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-boleta-totales-box {
+    min-width: 180px;
+}
+
+.modal-boleta-total-fila {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    margin-bottom: 2px;
+}
+
+.modal-boleta-total-fila span:last-child {
+    background: #e8e8e8;
+    padding: 1px 5px;
+    min-width: 70px;
+    text-align: right;
+}
+
+/* ========== MODAL CONFIRMAR ========== */
+.modal-confirmar {
+    background: #fff;
+    border-radius: 0;
+    width: 350px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header-confirmar {
+    background: linear-gradient(to bottom, #5b7fa3, #3d5a80);
+    color: #fff;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.modal-body-confirmar {
+    padding: 20px;
+    text-align: center;
+}
+
+.icono-pregunta {
+    font-size: 40px;
+    color: #5b7fa3;
+    margin-bottom: 15px;
+}
+
+.modal-body-confirmar p {
+    font-size: 12px;
+    color: #333;
+}
+
+.modal-footer-confirmar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #f5f5f5;
+    border-top: 1px solid #ddd;
+}
+
+.btn-modal {
+    padding: 5px 20px;
+    font-size: 11px;
+    background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+    border: 1px solid #a0a0a0;
+    cursor: pointer;
+}
+
+.btn-modal:hover {
+    background: linear-gradient(to bottom, #e8e8e8, #d0d0d0);
+}
+
+.btn-cerrar-modal {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* ========== MODAL OVERLAY ========== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Marca de agua */
+.marca-agua-print {
+    display: none;
+}
+
+/* ========== NOTIFICACIONES ========== */
+.notificacion {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 2000;
+    animation: slideIn 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.notificacion.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.notificacion.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.notificacion.warning {
+    background: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+}
+
+.notificacion.info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* ========== ESTILOS DE IMPRESIÓN ========== */
+@media print {
+    /* Ocultar elementos de navegación */
+    .main-header,
+    .user-bar,
+    .sidebar,
+    .nc-emitida-botones,
+    .nc-botones-resumen,
+    footer,
+    .notificacion,
+    .modal-overlay {
+        display: none !important;
+    }
+
+    /* Marca de agua visible en impresión */
+    .marca-agua-print {
+        display: block !important;
+        position: fixed !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) rotate(-45deg) !important;
+        font-size: 60px !important;
+        color: rgba(200, 200, 200, 0.25) !important;
+        font-weight: bold !important;
+        z-index: -1 !important;
+        pointer-events: none !important;
+        white-space: nowrap !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    body {
+        background: #fff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .main-container {
+        display: block !important;
+        min-height: auto !important;
+    }
+
+    .main-content {
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    #paso1DatosNC,
+    #paso2ResumenNC {
+        display: none !important;
+    }
+
+    #paso3EmitidaNC {
+        display: block !important;
+        padding: 10px !important;
+    }
+
+    .nc-emitida-container {
+        max-width: 100% !important;
+        border: 2px solid #000 !important;
+        box-shadow: none !important;
+    }
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+}
+
+/* ========== FORZAR MAYÚSCULAS ========== */
+#motivoNC,
+.nc-input-serie {
+    text-transform: uppercase;
+}

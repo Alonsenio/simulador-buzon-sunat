@@ -1,0 +1,3204 @@
+/**
+ * T-REGISTRO - Estilos CSS
+ * Módulo de Registro de Trabajadores
+ * Simulador SUNAT - Uso Académico
+ */
+
+/* ========== TÍTULO DEL MÓDULO (SUNAT REAL) ========== */
+.modulo-titulo {
+    background: linear-gradient(to bottom, #5b9bd5, #4a8bc7);
+    border-top: 3px solid #2e75b6;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.modulo-titulo h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    color: #000000;
+    font-weight: 700;
+}
+
+/* ========== VISTAS ========== */
+.vista-contenido {
+    padding: 15px 20px;
+}
+
+/* ========== BARRA DE BÚSQUEDA ========== */
+.barra-busqueda-trabajador {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.barra-busqueda-trabajador label {
+    font-size: 12px;
+    color: #333;
+    font-weight: 600;
+}
+
+.barra-busqueda-trabajador input[type="text"] {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 12px;
+    width: 200px;
+}
+
+.barra-busqueda-trabajador .radio-group {
+    display: flex;
+    gap: 15px;
+    margin-left: 20px;
+    flex-direction: row;
+}
+
+.barra-busqueda-trabajador .radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.btn-buscar {
+    padding: 6px 20px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    color: #000;
+
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-buscar:hover {
+    background: #ddd;
+}
+
+/* ========== ACCIONES LISTA ========== */
+.acciones-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.btn-nuevo {
+    padding: 6px 20px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    color: #000;
+
+
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-nuevo:hover {
+    background: #ddd;
+
+}
+
+.checkbox-historico {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ========== TABLA TRABAJADORES ========== */
+.tabla-trabajadores-container {
+    overflow-x: auto;
+    border: 1px solid #ddd;
+}
+
+.tabla-trabajadores {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-trabajadores th {
+    background: #dedede;
+    color: #000;
+    padding: 10px 8px;
+
+    font-weight: 600;
+    border: 1px solid #dedede;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.tabla-trabajadores td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.tabla-trabajadores tbody tr:hover {
+    background: #e8f4fc;
+}
+
+.tabla-trabajadores tbody tr.selected {
+    background: #cce5ff;
+}
+
+.link-categoria {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-categoria:hover {
+    text-decoration: underline;
+}
+
+.btn-modificar,
+.btn-eliminar {
+    color: #0066cc;
+    cursor: pointer;
+    padding: 3px 8px;
+}
+
+.btn-eliminar {
+    color: #c00;
+}
+
+.estado-activo {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.estado-inactivo {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* ========== PAGINACIÓN ========== */
+.paginacion-trabajadores {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 11px;
+    color: #666;
+}
+
+.paginacion-controles {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.paginacion-controles button {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    cursor: pointer;
+    color: #666;
+}
+
+.paginacion-controles button:hover {
+    background: #f0f0f0;
+}
+
+/* ========== SECCIÓN FORMULARIO (SUNAT REAL) ========== */
+.seccion-formulario {
+    margin-bottom: 15px;
+    background: #fff;
+    border: none;
+}
+
+.seccion-header {
+    background: #f0f0f0;
+    color: #000;
+    padding: 6px 15px;
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+}
+
+.seccion-header.colapsable-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.seccion-header.colapsable-header:hover {
+    background: #e5e5e5;
+}
+
+.seccion-contenido {
+    padding: 15px;
+    background: #fff;
+}
+
+/* ========== INSTRUCCIÓN BÚSQUEDA ========== */
+.instruccion-busqueda {
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.instruccion-busqueda a {
+    color: #0066cc;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+/* ========== GRID DATOS IDENTIFICACIÓN ========== */
+.datos-identificacion-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px 15px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.campo-grupo label {
+    font-size: 11px;
+    color: #666;
+}
+
+.campo-grupo span {
+    font-size: 12px;
+    color: #333;
+    font-weight: 600;
+}
+
+.campo-grupo .link-detalle {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.campo-grupo .link-detalle:hover {
+    text-decoration: underline;
+}
+
+/* ========== CAMPOS DE FORMULARIO ========== */
+.campo-select,
+.campo-input {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    background: #fff;
+}
+
+.campo-select-sm {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 80px;
+}
+
+.campo-select-largo {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    min-width: 250px;
+}
+
+.campo-input-largo {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 300px;
+}
+
+.campo-input-sm {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 60px;
+}
+
+.campo-fecha {
+    padding: 4px 6px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 120px;
+}
+
+.campo-codigo {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 70px;
+    background: #f5f5f5;
+}
+
+.campo-input-busqueda {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    width: 200px;
+}
+
+.telefono-grupo {
+    display: flex;
+    gap: 5px;
+}
+
+/* ========== CATEGORÍA TABS ========== */
+.categoria-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 0;
+}
+
+.tab-categoria {
+    padding: 8px 15px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    border-bottom: none;
+    cursor: pointer;
+    font-size: 11px;
+    color: #666;
+    border-radius: 4px 4px 0 0;
+    margin-bottom: -2px;
+}
+
+.tab-categoria.active {
+    background: #fff;
+    color: #333;
+    font-weight: 600;
+    border-bottom: 2px solid #fff;
+}
+
+.tab-categoria:hover:not(.active) {
+    background: #f0f0f0;
+}
+
+.tab-contenido {
+    display: none;
+}
+
+.tab-contenido.active {
+    display: block;
+}
+
+.tipos-trabajador {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.tipos-trabajador label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.nota-detalle {
+    font-size: 11px;
+    color: #666;
+    margin-top: 15px;
+}
+
+.nota-detalle a {
+    color: #0066cc;
+}
+
+/* ========== DATOS LABORALES GRID ========== */
+.datos-laborales-grid {
+    display: grid;
+    /* En el T-Registro real, la columna izquierda suele verse más ancha */
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 18px;
+}
+
+.columna-izquierda,
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fieldset-grupo {
+    border: 1px solid #ddd;
+    padding: 10px;
+    background: #fafafa;
+}
+
+.tabla-periodo {
+    width: 100%;
+    font-size: 11px;
+    border-collapse: collapse;
+}
+
+.tabla-periodo th {
+    background: none;
+    color: #333;
+    font-weight: normal;
+    padding: 5px;
+    text-align: center;
+    font-size: 10px;
+}
+
+.tabla-periodo td {
+    padding: 5px;
+}
+
+/* La 1ra columna ("Período laboral") no debe comerse espacio */
+.tabla-periodo td:first-child {
+    width: 140px;
+    white-space: nowrap;
+}
+
+.tabla-periodo input,
+.tabla-periodo select {
+    width: 100%;
+}
+
+.campo-linea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.campo-linea>label {
+    font-size: 11px;
+    color: #333;
+    /* Menos ancho del label = inputs más anchos */
+    min-width: 150px;
+}
+
+/* Hacer que los campos ganen ancho sin romper el layout */
+.campo-select-largo,
+.campo-input,
+.campo-input-busqueda {
+    width: 100%;
+    max-width: 300px;
+}
+
+.campo-select-sm {
+    min-width: 140px;
+}
+
+/* Establecimiento: Cód. Local + Local deben llenar el espacio */
+.campo-inline-grupo {
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.campo-inline-grupo .campo-inline:last-of-type .campo-input {
+    max-width: none;
+}
+
+.fecha-tipo-grupo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    color: #666;
+}
+
+.fecha-tipo-grupo span {
+    text-align: center;
+    line-height: 1.2;
+}
+
+.link-detalle {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+
+}
+
+.link-detalle:hover {
+    text-decoration: underline;
+}
+
+.ocupacion-grupo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    position: relative;
+}
+
+.ocupacion-grupo span {
+    color: #666;
+}
+
+.lista-autocompletar {
+    position: absolute;
+    top: 100%;
+    left: 70px;
+    width: 300px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ocupacion-item {
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 11px;
+    border-bottom: 1px solid #eee;
+}
+
+.ocupacion-item:hover {
+    background: #e8f4fc;
+}
+
+.ocupacion-item span {
+    color: #0066cc;
+    font-weight: 600;
+}
+
+.campo-inline-grupo {
+    display: grid;
+    grid-template-columns: 90px 1fr auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.campo-inline {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+/* Inputs del bloque "Cód. Local / Local" más parecidos a SUNAT */
+#codLocal {
+    width: 100%;
+    max-width: 110px;
+}
+
+#nombreLocal {
+    width: 100%;
+    max-width: 320px;
+}
+
+.campo-inline label {
+    font-size: 10px;
+    color: #666;
+}
+
+.checkboxes-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.checkboxes-grupo label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.radio-grupo {
+    display: flex;
+    gap: 15px;
+}
+
+.radio-grupo label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.valor-situacion {
+    font-size: 12px;
+    font-weight: 600;
+    color: #28a745;
+}
+
+/* ========== ACCIONES FORMULARIO ========== */
+.acciones-formulario {
+    padding: 15px;
+    text-align: center;
+}
+
+.btn-aceptar {
+    padding: 8px 30px;
+    background: linear-gradient(#fff, #e0e0e0);
+
+    color: #000;
+    border: 1px solid #999;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-aceptar:hover {
+    background: linear-gradient(to bottom, #5a6268, #495057);
+}
+
+.nota-ayuda {
+    font-size: 11px;
+    color: #666;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-top: 1px solid #ddd;
+}
+
+.nota-ayuda a {
+    color: #0066cc;
+}
+
+/* ========== MODALES ========== */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-busqueda,
+.modal-direccion {
+    background: #fff;
+    width: 90%;
+    max-width: 750px;
+    border-radius: 5px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.modal-header-busqueda {
+    background: #f0f0f0;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.modal-header-busqueda span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+
+.btn-cerrar-modal {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+    line-height: 1;
+}
+
+.btn-cerrar-modal:hover {
+    color: #333;
+}
+
+.modal-body-busqueda {
+    padding: 20px;
+}
+
+.modal-titulo-interno {
+    background: linear-gradient(to bottom, #3d5a80, #2c4a6e);
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    margin: -20px -20px 20px -20px;
+}
+
+.form-busqueda,
+.form-direccion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo-busqueda,
+.campo-direccion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo-busqueda label,
+.campo-direccion label {
+    font-size: 11px;
+    color: #333;
+    min-width: 150px;
+    text-align: right;
+}
+
+.campo-busqueda.inline {
+    flex-wrap: wrap;
+}
+
+.separador {
+    border-top: 1px solid #ddd;
+    margin: 10px 0;
+}
+
+.radio-grupo-modal {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-grupo-modal label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: auto;
+    text-align: left;
+    cursor: pointer;
+}
+
+.btn-buscar-modal {
+    padding: 6px 20px;
+    background: linear-gradient(to bottom, #6c757d, #5a6268);
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+    margin-left: 10px;
+}
+
+.btn-buscar-modal:hover {
+    background: linear-gradient(to bottom, #5a6268, #495057);
+}
+
+.modal-acciones-busqueda {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.btn-modal-accion {
+    padding: 6px 20px;
+    background: linear-gradient(to bottom, #e0e0e0, #ccc);
+    color: #333;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-modal-accion:hover {
+    background: linear-gradient(to bottom, #d0d0d0, #bbb);
+}
+
+.btn-modal-accion.primario {
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    color: #000;
+}
+
+.btn-modal-accion.primario:hover {
+    background: linear-gradient(to bottom, #5a6268, #495057);
+}
+
+/* ========== CAMPOS VIA GRID ========== */
+.campos-via-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.campo-via {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.campo-via label {
+    font-size: 10px;
+    color: #666;
+    min-width: auto;
+    text-align: left;
+}
+
+/* ========== MODAL INLINE FIELDS ========== */
+.campo-busqueda-inline {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: end;
+    margin-bottom: 12px;
+}
+
+.field-group-inline {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.field-group-inline label {
+    font-size: 10px;
+    color: #333;
+    font-weight: normal;
+}
+
+.campo-select-inline,
+.campo-input-inline {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 11px;
+    background: #fff;
+}
+
+.campo-select-inline {
+    min-width: 120px;
+}
+
+.campo-input-inline {
+    min-width: 140px;
+}
+
+/* ========== READONLY FIELDS ========== */
+input[readonly],
+select[disabled] {
+    background: #f5f5f5;
+    color: #666;
+    cursor: not-allowed;
+}
+
+/* ========== RESUMEN TAB ========== */
+.resumen-info {
+    padding: 10px 0;
+}
+
+.resumen-categorias {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.categoria-item label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* ========== CATEGORIA LISTA (CHECKBOXES) ========== */
+.categoria-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 0;
+}
+
+.categoria-lista label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.categoria-lista input[type="checkbox"] {
+    cursor: pointer;
+}
+
+
+/* ========== SIDEBAR SUBMENU ========== */
+.submenu-items-inner {
+    background: #f8f8f8;
+    padding-left: 10px;
+}
+
+.submenu-items-inner .menu-item {
+    padding-left: 40px;
+    font-size: 11px;
+}
+
+/* ========== NOTIFICACIONES ========== */
+.notificacion-tregistro {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    z-index: 99999;
+    font-size: 13px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.notificacion-tregistro.success {
+    background: #d4edda;
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.notificacion-tregistro.warning {
+    background: #fff3cd;
+    color: #856404;
+    border-left: 4px solid #ffc107;
+}
+
+.notificacion-tregistro.error {
+    background: #f8d7da;
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.notificacion-tregistro.info {
+    background: #cce5ff;
+    color: #004085;
+    border-left: 4px solid #0066cc;
+}
+
+.notificacion-tregistro button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+    opacity: 0.7;
+    margin-left: 10px;
+}
+
+.notificacion-tregistro button:hover {
+    opacity: 1;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1200px) {
+    .datos-laborales-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .datos-identificacion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .barra-busqueda-trabajador {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .barra-busqueda-trabajador .radio-group {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .datos-identificacion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campos-via-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .modal-busqueda,
+    .modal-direccion {
+        width: 95%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .campo-busqueda,
+    .campo-direccion {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .campo-busqueda label,
+    .campo-direccion label {
+        text-align: left;
+        min-width: auto;
+    }
+}
+
+/* ===== AJUSTE VISUAL INSTITUCIONAL ===== */
+.modulo-titulo {
+    background: #3399cc !important;
+}
+
+.seccion-header {
+    background: #0055a5 !important;
+}
+
+/* ===== BOTONES DE CATEGORÍA ===== */
+.botones-categoria {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* ===== MEJORAS VISUALES SUNAT ===== */
+.categoria-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 15px 0;
+}
+
+.categoria-lista label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+.categoria-lista label:hover {
+    background: #f5f5f5;
+}
+
+/* Tab activo mejorado */
+.tab-categoria.active {
+    background: #fff;
+    color: #003366;
+    font-weight: 600;
+    border-bottom: 2px solid #fff;
+    border-top: 2px solid #0055a5;
+}
+
+/* Campos de solo lectura (datos de identificación) */
+.datos-identificacion-grid .campo-grupo span {
+    font-size: 12px;
+    color: #000;
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+/* Estilos para lista resumen sin checkbox */
+.categoria-lista-resumen {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 0 10px 20px;
+}
+
+.categoria-lista-resumen span {
+    font-size: 11px;
+    color: #000;
+    margin-bottom: 3px;
+    font-weight: normal;
+}
+
+/* =========================================
+   ESTILOS MODAL BÚSQUEDA SUNAT RESTRUCTURADO
+   ========================================= */
+
+.modal-busqueda-sunat {
+    background: #fff;
+    width: 650px;
+    border-radius: 4px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    border: 1px solid #999;
+}
+
+.modal-header-sunat {
+    background: #e0e0e0;
+    /* Gris claro */
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+}
+
+.btn-cerrar-modal {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    color: #666;
+}
+
+.modal-body-sunat {
+    padding: 10px 15px;
+    background: #fff;
+}
+
+.titulo-interno-sunat {
+    background: linear-gradient(to bottom, #5b9bd5, #4a8bc7);
+    color: #000;
+    padding: 3px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    border: 1px solid #2e75b6;
+    text-align: center
+}
+
+.grid-busqueda {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: #fff;
+}
+
+.fila-dato {
+    display: flex;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.fila-dato label {
+    width: 170px;
+    /* Ancho fijo para etiquetas */
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+}
+
+.grupo-inputs-linea {
+    display: flex;
+    align-items: center;
+}
+
+.input-sunat {
+    height: 22px;
+    font-size: 11px;
+    padding: 0 4px;
+    border: 1px solid #aaa;
+    box-shadow: inset 1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.input-sunat.corto {
+    width: 100px;
+}
+
+.input-sunat.fecha {
+    width: 80px;
+}
+
+.input-sunat.largo {
+    width: 350px;
+}
+
+.input-sunat.disabled {
+    background: #e0e0e0;
+    color: #555;
+}
+
+.separador-fecha {
+    font-size: 11px;
+    margin: 0 5px 0 15px;
+    color: #333;
+}
+
+.btn-buscar-sunat {
+    margin-left: 5px;
+    padding: 2px 10px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-buscar-sunat:hover {
+    background: #d0d0d0;
+}
+
+.separador-horizontal {
+    height: 1px;
+    background: #ccc;
+    margin: 10px 0;
+}
+
+.radio-group-sunat {
+    display: flex;
+    gap: 15px;
+    font-size: 11px;
+}
+
+.modal-footer-sunat {
+    margin-top: 10px;
+    padding-top: 5px;
+    display: flex;
+    gap: 5px;
+    justify-content: flex-start;
+    /* Botones a la izquierda */
+}
+
+.btn-footer {
+    padding: 3px 12px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+    min-width: 60px;
+}
+
+.btn-footer.disabled {
+    color: #999;
+    cursor: default;
+}
+
+.btn-footer:not(.disabled):hover {
+    background: #d0d0d0;
+}
+
+/* =========================================
+   ESTILOS LAYOUT FILAS SUNAT (Datos Identificación)
+   ========================================= */
+
+.layout-filas-sunat {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 15px;
+    /* Espaciado interno */
+}
+
+.fila-sunat {
+    display: flex;
+    align-items: flex-start;
+    /* Alineación arriba para manejar labels multilínea si hay */
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.columna-sunat {
+    display: flex;
+    flex-direction: column;
+    padding-right: 20px;
+}
+
+.columna-sunat .label-sunat {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.columna-sunat .dato-sunat {
+    font-size: 11px;
+    color: #000;
+    min-height: 15px;
+    font-weight: normal;
+}
+
+.columna-sunat.ancho-medio {
+    flex: 0 0 45% !important;
+    /* Ancho fijo estricto */
+    width: 45% !important;
+    max-width: 45%;
+}
+
+.columna-sunat.ancho-corto {
+    flex: 0 0 25% !important;
+    width: 25% !important;
+    max-width: 25%;
+}
+
+.columna-sunat.ancho-full {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    margin-right: 0 !important;
+    /* El full width no debe tener margen derecho que lo desborde */
+}
+
+/* Inputs dentro del layout sunat */
+.input-sunat.mini {
+    width: 60px;
+}
+
+.input-sunat.medio {
+    width: 120px;
+}
+
+.input-sunat.largo {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Grupo teléfono */
+.grupo-telefono {
+    display: flex;
+    gap: 5px;
+}
+
+/* Ajuste botones categoría a la derecha */
+.botones-categoria {
+    display: flex;
+    justify-content: flex-end;
+    /* A la derecha */
+    gap: 5px;
+    margin-top: 20px;
+    padding-right: 20px;
+}
+
+.btn-modal-accion {
+    padding: 3px 15px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-modal-accion.primario {
+    background: linear-gradient(#fff, #e0e0e0);
+    font-weight: normal;
+    /* No negrita en imagen real */
+}
+
+/* =========================================
+   CORRECCIONES FINALES VISUALES Y LAYOUT
+   ========================================= */
+
+/* Forzar encabezado gris/beige como en SUNAT real */
+.seccion-header {
+    background: #e8e7da !important;
+    /* Gris claro */
+    color: #333 !important;
+    /* Texto oscuro */
+    border-bottom: 1px solid #ccc !important;
+    border-top: 1px solid #3366cc !important;
+    /* Línea azul superior sutil */
+    font-weight: bold;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 0 !important;
+    /* Quitar bordes redondeados si los hubiera */
+}
+
+/* Ajuste fino del layout de filas - MENOR GAP */
+.layout-filas-sunat {
+    gap: 8px;
+    /* Reducir espacio */
+    padding-left: 5px;
+}
+
+.columna-sunat .label-sunat {
+    color: #333;
+    font-weight: bold;
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.columna-sunat .dato-sunat {
+    color: #000;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+/* Forzar que los inputs (nacionalidad, etc) se comporten bien */
+.input-sunat {
+    border: 1px solid #ccc;
+    font-size: 11px;
+    padding: 2px;
+    background: #fff;
+    border-radius: 2px;
+    height: 22px;
+    /* Altura estándar SUNAT */
+}
+
+/* Arreglar posible padding excesivo en contenedores */
+
+/* =========================================
+   CORRECCIÓN ESTRUCTURAL CRÍTICA (FILAS REALES)
+   ========================================= */
+
+/* LABEL y DATO en la misma línea (Row) */
+.columna-sunat {
+    flex-direction: row !important;
+    /* IMPORTANTE: Fila, no columna */
+    align-items: center !important;
+    /* Alinear centrado verticalmente mejor */
+    margin-right: 40px !important;
+    /* ESPACIO ENTRE UNO Y OTRO GRUPO */
+}
+
+/* El último elemento de la fila no necesita margen derecho exagerado */
+.columna-sunat:last-child {
+    margin-right: 0 !important;
+}
+
+.columna-sunat .label-sunat {
+    width: 190px !important;
+    min-width: 150px;
+    margin-right: 10px !important;
+    margin-bottom: 0 !important;
+    padding-top: 0;
+    color: #333 !important;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.columna-sunat .dato-sunat {
+    flex: 1;
+    color: #000 !important;
+    display: inline-block;
+    white-space: nowrap;
+    /* Evitar que el dato se rompa si es corto */
+}
+
+/* Centrar botones de categoría */
+.botones-categoria {
+    justify-content: center !important;
+    /* Centrado */
+    margin-top: 30px;
+    padding-right: 0 !important;
+    gap: 15px;
+    /* Espacio entre botones */
+}
+
+/* Hack para asegurar que el modal de dirección no se muestre si no tiene 'active' */
+#modalRegistroDireccion {
+    display: none;
+}
+
+#modalRegistroDireccion.active {
+    display: flex;
+}
+
+/* Forzar ocultamiento de cualquier botón en el contenedor principal que no sea parte de la lista acciones o header */
+/* Selector específico para evitar borrar botones legítimos pero borrar el Aceptar suelto */
+body>button,
+.main-container>button,
+#vistaFormularioRegistro>button {
+    display: none !important;
+}
+
+/* Asegurar layout de inputs en fila */
+.grupo-telefono {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Enlace Detalle pegado y visible */
+.link-detalle {
+    display: inline-block !important;
+
+    color: #3366cc !important;
+    text-decoration: underline;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* =========================================
+   ESTILOS MODAL DIRECCIÓN (GRID COMPACTO)
+   ========================================= */
+
+/* Contenedor principal de filas de vía */
+.campos-via-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    align-items: flex-end;
+    /* Alinear inputs abajo */
+}
+
+/* Cada celda del grid de vía (Label arriba, Input abajo) */
+.campo-via {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-via label {
+    font-size: 10px !important;
+    margin-bottom: 2px;
+    color: #333;
+    font-weight: bold;
+}
+
+.campo-via select,
+.campo-via input {
+    font-size: 10px !important;
+    padding: 2px;
+    height: 20px;
+}
+
+/* Anchos específicos para imitar SUNAT */
+.campo-via:nth-child(1) {
+    width: 80px;
+}
+
+/* Tipo vía */
+.campo-via:nth-child(2) {
+    width: 140px;
+}
+
+/* Nombre vía */
+.campo-via:nth-child(3) {
+    width: 50px;
+}
+
+/* Numero */
+.campo-via:nth-child(4) {
+    width: 40px;
+}
+
+/* Dpto */
+.campo-via:nth-child(5) {
+    width: 40px;
+}
+
+/* Interior */
+.campo-via:nth-child(6) {
+    width: 40px;
+}
+
+/* Manzana */
+.campo-via:nth-child(7) {
+    width: 40px;
+}
+
+/* Lote */
+.campo-via:nth-child(8) {
+    width: 40px;
+}
+
+/* Km */
+.campo-via:nth-child(9) {
+    width: 40px;
+}
+
+/* Block */
+.campo-via:nth-child(10) {
+    width: 40px;
+}
+
+/* Etapa */
+
+/* Ajustes para Departamento/Provincia/Distrito en modal */
+#modalRegistroDireccion .campo-detalle-ubi {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+#modalRegistroDireccion .campo-detalle-ubi label {
+    width: 100px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+#modalRegistroDireccion .campo-detalle-ubi select {
+    width: 200px;
+    font-size: 11px;
+}
+
+/* Footer del modal dirección */
+.modal-acciones-busqueda {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    background: #f0f0f0;
+    /* Footer gris */
+}
+
+/* ========== DATOS LABORALES (NUEVO LAYOUT - IMPORTADO) ========== */
+/* Estilos mejorados para datos laborales T-Registro SUNAT */
+
+/* Layout principal de dos columnas */
+.datos-laborales-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+}
+
+.columna-izquierda,
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* ========== TABLA DE PERÍODO ========== */
+.fieldset-grupo {
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: #fff;
+    margin-bottom: 5px;
+}
+
+.tabla-periodo {
+    width: 100%;
+    font-size: 11px;
+    border-collapse: collapse;
+}
+
+.tabla-periodo th {
+
+    color: #333;
+    font-weight: normal;
+    padding: 4px;
+    text-align: center;
+    font-size: 10px;
+    width: 20%;
+
+}
+
+.tabla-periodo td {
+    padding: 4px;
+
+}
+
+.tabla-periodo td:first-child {
+    width: 110px;
+    white-space: nowrap;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* ========== TIPO DE TRABAJADOR CON FECHAS ========== */
+.campo-linea-tipo-trabajador {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: nowrap;
+
+    padding: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.campo-linea-tipo-trabajador-2 {
+
+
+    padding: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 5px;
+}
+
+.campo-principal-tipo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 80%;
+}
+
+.campo-principal-tipo label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 120px;
+}
+
+.campo-select-tipo {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.fecha-tipo-contenedor {
+    display: flex;
+    gap: 15px;
+    background: #fff;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    width: 50%;
+}
+
+.fecha-tipo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+}
+
+.fecha-label {
+    font-size: 10px;
+    color: #666;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 3px;
+}
+
+/* ========== CAMPOS DE LÍNEA ESTÁNDAR ========== */
+.campo-linea {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 0;
+}
+
+.campo-linea>label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 220px;
+}
+
+.campo-select-largo {
+    min-width: 300px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+/* ========== OCUPACIÓN CON CÓDIGO Y NOMBRE ========== */
+.campo-ocupacion-linea {
+    align-items: flex-start;
+}
+
+.ocupacion-contenedor {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.ocupacion-codigo-grupo,
+.ocupacion-nombre-grupo {
+    display: flex;
+    flex-direction: column;
+}
+
+.mini-label {
+    font-size: 10px;
+    color: #666;
+    margin-bottom: 2px;
+}
+
+.campo-codigo {
+    width: 70px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.campo-select-ocupacion {
+    min-width: 250px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+/* ========== TIPO DE PAGO Y PERIODICIDAD ========== */
+.pago-periodicidad-contenedor {
+    display: flex;
+    gap: 10px;
+}
+
+.campo-select-sm {
+    min-width: 145px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+/* ========== CAMPO BANCARIO ========== */
+.campo-bancario {
+    background: #f9f9f9;
+    padding: 8px;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+}
+
+.banco-cuenta-contenedor {
+    display: flex;
+    gap: 10px;
+}
+
+.campo-select-banco {
+    min-width: 250px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.campo-input-cuenta {
+    width: 180px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+/* ========== MONTO REMUNERACIÓN ========== */
+.campo-input-monto {
+    width: 150px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+    text-align: right;
+}
+
+/* ========== PANEL ESTABLECIMIENTO ========== */
+.panel-establecimiento {
+    border: 1px solid #ccc;
+    padding: 10px;
+    background: #fff;
+    margin-bottom: 10px;
+}
+
+.campo-establecimiento-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.campo-establecimiento-header label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 150px;
+}
+
+.campo-select-establecimiento {
+    flex: 1;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.establecimiento-datos-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 8px;
+    margin-left: 180px;
+}
+
+.campo-est-cod,
+.campo-est-local {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-est-local {
+    flex: 1;
+}
+
+.est-label {
+    font-size: 10px;
+    color: #666;
+    margin-bottom: 2px;
+}
+
+.campo-input-cod {
+    width: 60px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.campo-input-local {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+    background: #f5f5f5;
+}
+
+.campo-select-local {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 26px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.campo-select-local:focus {
+    border-color: #66afe9;
+    outline: none;
+    box-shadow: 0 0 3px rgba(102, 175, 233, 0.6);
+}
+
+.campo-tipo-establecimiento {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 305px;
+}
+
+.campo-input-tipo-est {
+    width: 150px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+    background: #f5f5f5;
+}
+
+/* ========== JORNADA LABORAL ========== */
+.campo-jornada {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.campo-jornada>label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 110px;
+}
+
+.checkboxes-jornada {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.checkbox-jornada {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.checkbox-jornada input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+}
+
+/* ========== CAMPOS COLUMNA DERECHA ========== */
+.campo-linea-der {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.campo-linea-der>label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 150px;
+}
+
+.radio-grupo-inline {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-grupo-inline label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.radio-grupo-inline input[type="radio"] {
+    width: 14px;
+    height: 14px;
+}
+
+/* ========== VALOR SITUACIÓN ========== */
+.valor-situacion-activo {
+    color: #28a745;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.valor-situacion-inactivo {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+/* ========== LINK DETALLE ========== */
+.link-detalle {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.link-detalle:hover {
+    text-decoration: underline;
+}
+
+/* ========== CAMPO FECHA ========== */
+.campo-fecha {
+    padding: 3px 5px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    width: 100%;
+    height: 22px;
+}
+
+/* ========== OPTGROUP STYLING ========== */
+select optgroup {
+    font-weight: bold;
+    color: #333;
+    background: #f0f0f0;
+}
+
+select option {
+    font-weight: normal;
+    padding-left: 10px;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 1200px) {
+    .datos-laborales-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-linea-tipo-trabajador {
+        flex-direction: column;
+    }
+
+    .fecha-tipo-contenedor {
+        margin-left: 0;
+    }
+}
+
+/* ========== AUTOCOMPLETADO OCUPACIÓN ========== */
+.autocomplete-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.campo-input-ocupacion {
+    width: 300px;
+    padding: 4px 8px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.campo-input-ocupacion::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+#listaOcupaciones,
+#listaOcupacionesFormacion {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 350px;
+    max-height: 250px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #666;
+    z-index: 9999;
+    display: none;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+#listaOcupaciones .item-ocupacion,
+#listaOcupacionesFormacion .item-ocupacion {
+    padding: 6px 10px;
+    cursor: pointer;
+    font-size: 11px;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+}
+
+#listaOcupaciones .item-ocupacion:hover,
+#listaOcupacionesFormacion .item-ocupacion:hover {
+    background: #316ac5;
+    color: #fff;
+}
+
+#listaOcupaciones .item-ocupacion.sin-resultado,
+#listaOcupacionesFormacion .item-ocupacion.sin-resultado {
+    color: #999;
+    font-style: italic;
+    cursor: default;
+}
+
+#listaOcupaciones .item-ocupacion.sin-resultado:hover,
+#listaOcupacionesFormacion .item-ocupacion.sin-resultado:hover {
+    background: #fff;
+    color: #999;
+}
+
+/* ========== SEGURIDAD SOCIAL - LAYOUT SUNAT ========== */
+.seguridad-social-layout {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    background: #fff;
+}
+
+.col-seguridad-izq {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.col-seguridad-der {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+/* Bloques de régimen */
+.bloque-regimen {
+    border: 1px solid #ccc;
+    padding: 8px;
+    background: #fff;
+}
+
+.bloque-titulo {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    background: #f5f5f5;
+    padding: 3px 6px;
+    border: 1px solid #ddd;
+}
+
+.fila-regimen,
+.fila-regimen-pension {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.lbl-regimen {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 120px;
+}
+
+.select-regimen {
+    flex: 1;
+    padding: 3px 5px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 22px;
+    max-width: 65%;
+}
+
+/* CUSPP */
+.fila-cuspp {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    margin-left: 125px;
+}
+
+.lbl-cuspp {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+}
+
+.input-cuspp {
+    width: 150px;
+    padding: 3px 5px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 22px;
+    text-transform: uppercase;
+}
+
+/* Fechas en régimen */
+.fila-fechas-regimen {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    margin-left: 125px;
+    width: 80%;
+}
+
+.grupo-fecha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+}
+
+.lbl-fecha {
+    font-size: 10px;
+    color: #666;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 3px;
+}
+
+.input-fecha-seg {
+    padding: 2px 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    width: 100%;
+    height: 20px;
+}
+
+.link-detalle-seg {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+    margin-left: auto;
+}
+
+.link-detalle-seg:hover {
+    text-decoration: underline;
+}
+
+.link-consulta-sbs {
+    color: #0066cc;
+    font-size: 11px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.link-consulta-sbs:hover {
+    text-decoration: underline;
+}
+
+/* Columna derecha - SCTR */
+.fila-sctr {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 5px 0;
+}
+
+.lbl-sctr {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+}
+
+.radios-sctr {
+    display: flex;
+    gap: 15px;
+}
+
+.radios-sctr label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* Coberturas */
+.fila-cobertura {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 3px 0;
+}
+
+.lbl-cobertura {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 110px;
+}
+
+.radios-cobertura {
+    display: flex;
+    gap: 15px;
+}
+
+.radios-cobertura label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* Fechas cobertura */
+.fila-fechas-cobertura {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.grupo-fecha-cob {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 35%;
+}
+
+.fila-detalle-cob {
+    text-align: right;
+    margin-top: 5px;
+}
+
+/* ========== SITUACIÓN EDUCATIVA ========== */
+.nota-educativa {
+
+
+    padding: 10px;
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.campo-educativo-principal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.campo-educativo-principal>label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 120px;
+}
+
+.campo-select-educativo {
+    min-width: 350px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.btn-ver-estudios,
+.btn-adicionar {
+    padding: 4px 12px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-ver-estudios:hover,
+.btn-adicionar:hover {
+    background: linear-gradient(#f0f0f0, #d0d0d0);
+}
+
+/* Tabla de estudios */
+.tabla-estudios-container {
+    margin-top: 15px;
+}
+
+.tabla-estudios-titulo {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.tabla-estudios {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-estudios th {
+    background: #47a3bf;
+    color: #fff;
+    padding: 8px 6px;
+    text-align: center;
+    font-weight: 600;
+    border: 1px solid #2c4a6e;
+    font-size: 10px;
+}
+
+.tabla-estudios td {
+    padding: 6px;
+    border: 1px solid #ddd;
+    background: #fff;
+    text-align: center;
+}
+
+.tabla-estudios tbody tr:hover {
+    background: #e8f4fc;
+}
+
+.tabla-estudios .btn-accion {
+    cursor: pointer;
+    color: #0066cc;
+}
+
+.tabla-estudios .btn-eliminar {
+    color: #c00;
+}
+
+/* ========== MODAL ESTUDIOS CONCLUIDOS ========== */
+.modal-estudios {
+    background: #fff;
+    width: 650px;
+    max-width: 95%;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header-estudios {
+    background: linear-gradient(to bottom, #5b9bd5, #4a8bc7);
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.modal-body-estudios {
+    padding: 15px;
+}
+
+.nota-modal-estudios {
+    background: #fdf5e6;
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 10px;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.campo-modal-est {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.campo-modal-est>label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 200px;
+}
+
+.campo-select-modal {
+    flex: 1;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.campo-input-modal {
+    flex: 1;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.campo-select-anio {
+    width: 100px;
+    padding: 4px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 24px;
+}
+
+.radio-grupo-modal {
+    display: flex;
+    gap: 20px;
+}
+
+.radio-grupo-modal label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.input-buscar-grupo {
+    display: flex;
+    gap: 5px;
+    flex: 1;
+}
+
+.btn-buscar-inst {
+    padding: 4px 12px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.btn-buscar-inst:hover {
+    background: linear-gradient(#f0f0f0, #d0d0d0);
+}
+
+.modal-footer-estudios {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.btn-modal-estudios {
+    padding: 5px 20px;
+    font-size: 11px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 2px;
+    min-width: 80px;
+}
+
+.btn-modal-estudios.primario {
+    background: linear-gradient(#e8f4fc, #cce5ff);
+}
+
+.btn-modal-estudios:hover {
+    background: linear-gradient(#f0f0f0, #d0d0d0);
+}
+
+/* ========== DATOS TRIBUTARIOS ========== */
+.datos-tributarios-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    background: #fff;
+    align-items: end;
+}
+
+.campo-tributario {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.lbl-tributario {
+    font-size: 11px;
+    color: #333;
+    min-width: 250px;
+    line-height: 1.4;
+}
+
+.radio-grupo-tributario {
+    display: flex;
+    gap: 30px;
+}
+
+.radio-grupo-tributario label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* Select para país del convenio */
+.select-tributario {
+    padding: 3px 5px;
+    border: 1px solid #abadb3;
+    font-size: 11px;
+    height: 22px;
+    min-width: 200px;
+}
+
+/* ========== PANTALLA RESUMEN CON CHECKS ========== */
+.pantalla-resumen-checks {
+    background: #fff;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.resumen-categorias {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.categoria-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: #333;
+}
+
+.check-verde {
+    color: #28a745;
+    font-size: 16px;
+}
+
+.botones-resumen {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.btn-grabar {
+    padding: 6px 25px;
+    font-size: 12px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-grabar:hover {
+    background: linear-gradient(#f0f0f0, #ccc);
+}
+
+.btn-retornar {
+    padding: 6px 25px;
+    font-size: 12px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #999;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-retornar:hover {
+    background: linear-gradient(#f0f0f0, #ccc);
+}
+
+/* ========== PANTALLA DE CONFIRMACIÓN DE GRABACIÓN ========== */
+.pantalla-confirmacion {
+    background: #fff;
+    padding: 0;
+    margin-top: 0;
+}
+
+.confirmacion-header {
+    background: linear-gradient(to bottom, #5b9bd5, #4a8bc7);
+    color: #fff;
+    padding: 12px 15px;
+}
+
+.confirmacion-header h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.confirmacion-body {
+    padding: 15px;
+}
+
+.confirmacion-seccion {
+    margin-bottom: 20px;
+}
+
+.confirmacion-seccion h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 10px 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ccc;
+}
+
+.confirmacion-mensaje {
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.confirmacion-datos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.dato-confirmacion {
+    display: flex;
+    gap: 10px;
+}
+
+.lbl-conf {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 180px;
+}
+
+.val-conf {
+    font-size: 11px;
+    color: #333;
+}
+
+.tabla-confirmacion {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-confirmacion th {
+    background: #f5f5f5;
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-weight: 600;
+}
+
+.tabla-confirmacion td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+.link-imprimir-cir {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.link-imprimir-cir:hover {
+    text-decoration: underline;
+}
+
+.confirmacion-footer {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    border-top: 1px solid #ddd;
+}
+
+/* ========== ESTILOS PARA BAJA DE TRABAJADOR ========== */
+.tabla-baja th {
+    background: #dc3545 !important;
+    color: #fff;
+}
+
+.tabla-baja td:nth-child(2) {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+#pantallaConfirmacionBaja .confirmacion-header h3 {
+    color: #333;
+}
+
+#pantallaConfirmacionBaja .tabla-confirmacion {
+    margin-top: 15px;
+}
+
+/* Estado de baja en la lista */
+.estado-baja {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.estado-activo {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Indicador de baja en resumen */
+.categoria-check .baja-indicador {
+    color: #dc3545;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Dropdown de motivo de baja */
+#motivoBaja option {
+    padding: 5px;
+}
+
+#motivoBaja:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, .25);
+}
+
+/* ========== ACORDEONES MEJORADOS ========== */
+/* Transición suave para el contenido colapsable */
+.seccion-formulario.colapsable .seccion-contenido {
+    transition: max-height 0.3s ease-out, opacity 0.2s ease-out;
+    overflow: hidden;
+}
+
+/* Estilo del header colapsable activo */
+.seccion-header.colapsable-header {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+}
+
+.seccion-header.colapsable-header:hover {
+    background: #e0e0e0;
+}
+
+/* Rotación del icono cuando está abierto */
+.seccion-header.colapsable-header i {
+    transition: transform 0.3s ease;
+}
+
+.seccion-header.colapsable-header i.fa-chevron-up {
+    transform: rotate(180deg);
+}
+
+/* Indicador visual de sección abierta */
+.seccion-formulario.colapsable .seccion-header.colapsable-header {
+    border-left: 3px solid transparent;
+}
+
+.seccion-formulario.colapsable.mostrar .seccion-header.colapsable-header {
+    border-left-color: #5b9bd5;
+    background: #e8f4fc;
+}
+
+/* ========== CAMPOS BANCARIOS ========== */
+.banco-cuenta-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.campo-select-banco {
+    width: 100%;
+    padding: 5px;
+    font-size: 11px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.campo-input-cuenta {
+    width: 100%;
+    padding: 5px;
+    font-size: 11px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+/* ========== LISTAS DE RESULTADOS CATÁLOGO SUNAT ========== */
+.lista-resultados-catalogo {
+    position: relative;
+    width: 100%;
+    margin-top: 2px;
+    border: 1px solid #3399cc;
+    background: #fff;
+    max-height: 180px;
+    overflow-y: auto;
+    z-index: 100;
+    margin-bottom: 20px;
+}
+
+.lista-resultados-header {
+    background: #3399cc;
+    color: #fff;
+    padding: 6px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.lista-resultados-items {
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.lista-resultado-item {
+    padding: 6px 10px;
+    font-size: 11px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    background: #fff;
+}
+
+.lista-resultado-item:hover {
+    background: #fffde0;
+}
+
+.lista-resultado-item:last-child {
+    border-bottom: none;
+}
+
+.lista-resultado-item.selected {
+    background: #e0f0ff;
+}
+
+.lista-resultado-item.sin-resultados {
+    color: #666;
+    font-style: italic;
+    cursor: default;
+}
+
+.lista-resultado-item.sin-resultados:hover {
+    background: #fff;
+}
+
+/* ========== ESTILOS PARA BÚSQUEDA DE INSTITUCIÓN/CARRERA ========== */
+
+/* El grupo de búsqueda es una COLUMNA: input+botón arriba, lista abajo */
+.campo-modal-est .input-buscar-grupo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Fila con input y botón */
+.campo-modal-est .input-buscar-fila {
+    display: flex;
+    gap: 5px;
+}
+
+.campo-modal-est .input-buscar-grupo .campo-input-modal {
+    flex: 1;
+}
+
+/* Lista de resultados - SIN position absolute, aparece DEBAJO */
+.campo-modal-est .lista-resultados-catalogo {
+    width: 100%;
+    margin-top: 3px;
+    position: static;
+}
+/* ========== MENÚ DESPLEGABLE DE EMPRESA ========== */
+.empresa-dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+
+.empresa-link {
+    cursor: pointer;
+    color: #fff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.empresa-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    text-decoration: underline;
+}
+
+.empresa-link i {
+    font-size: 10px;
+    transition: transform 0.2s;
+}
+
+.empresa-link.active i {
+    transform: rotate(180deg);
+}
+
+.empresa-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-width: 280px;
+    z-index: 9999;
+    margin-top: 8px;
+    text-align: start;
+}
+
+.empresa-dropdown-menu.show {
+    display: block;
+}
+
+/* Flecha superior del menú */
+.empresa-dropdown-menu::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #ccc;
+}
+
+.empresa-dropdown-menu::after {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-bottom: 6px solid #fff;
+}
+
+.empresa-dropdown-header {
+    padding: 15px;
+    border-bottom: none;
+    
+}
+
+.empresa-nombre {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.empresa-ruc,
+.empresa-usuario {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 3px;
+}
+
+.empresa-dropdown-btn-container {
+    padding: 10px 15px;
+    text-align: center;
+}
+
+.btn-ver-ficha {
+    background: #fff;
+    color: #0066cc;
+    border: 2px solid #0066cc;
+    padding: 8px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-ver-ficha:hover {
+    background: #0066cc;
+    color: #fff;
+}
+
+.empresa-dropdown-divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 5px 0;
+}
+
+.empresa-dropdown-title {
+    padding: 10px 15px 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+}
+
+.empresa-dropdown-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 10px 0;
+}
+
+.empresa-dropdown-list li {
+    padding: 8px 15px;
+    font-size: 13px;
+    color: #0066cc;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.empresa-dropdown-list li:hover {
+    background-color: #f5f5f5;
+    text-decoration: underline;
+}

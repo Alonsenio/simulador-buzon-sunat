@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constancia de Recepción del Registro de Ventas e Ingresos - SUNAT</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            color: #333;
+            background: white;
+            position: relative;
+            min-height: 100vh;
+        }
+        
+        .constancia-container {
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+        }
+        
+        /* Marca de agua diagonal */
+        .constancia-container::before {
+            content: "SIMULADOR - DOCUMENTO NO VÁLIDO";
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-35deg);
+            font-size: 48px;
+            font-weight: bold;
+            color: rgba(100, 100, 100, 0.12);
+            white-space: nowrap;
+            pointer-events: none;
+            z-index: 1000;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+        
+        /* Marca de agua adicional en esquinas */
+        .constancia-container::after {
+            content: "⚠ USO EDUCATIVO - NO TIENE VALIDEZ LEGAL ⚠";
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            font-size: 8px;
+            font-weight: bold;
+            color: rgba(100, 100, 100, 0.6);
+            pointer-events: none;
+            z-index: 1000;
+            padding: 4px 8px;
+            border: 1px dashed rgba(100, 100, 100, 0.5);
+            border-radius: 3px;
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        /* Header con logo */
+        .header-constancia {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #1a4f7a;
+            margin-bottom: 20px;
+        }
+        
+        .logo-sunat {
+            font-size: 28px;
+            font-weight: bold;
+            color: #c41e3a;
+        }
+        
+        .titulo-constancia {
+            font-size: 13px;
+            color: #333;
+            font-weight: 600;
+        }
+        
+        /* Aviso de simulador */
+        .aviso-simulador {
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+            border: 2px solid #f39c12;
+            border-radius: 5px;
+            padding: 10px 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #856404;
+            font-size: 10px;
+        }
+        
+        .aviso-simulador i {
+            margin-right: 8px;
+            color: #e67e22;
+        }
+        
+        /* Secciones */
+        .seccion {
+            margin-bottom: 15px;
+        }
+        
+        .seccion-titulo {
+            font-size: 12px;
+            color: #1a4f7a;
+            font-weight: 600;
+            margin-bottom: 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .dato-fila {
+            display: flex;
+            margin-bottom: 4px;
+            font-size: 11px;
+        }
+        
+        .dato-label {
+            width: 180px;
+            color: #666;
+        }
+        
+        .dato-valor {
+            font-weight: 500;
+            color: #333;
+        }
+        
+        /* Tabla de totales */
+        .tabla-totales {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 10px;
+        }
+        
+        .tabla-totales th {
+            background: #f0f0f0;
+            padding: 8px;
+            text-align: left;
+            border: 1px solid #ddd;
+            font-weight: 600;
+        }
+        
+        .tabla-totales td {
+            padding: 6px 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .tabla-totales td:last-child {
+            text-align: right;
+            font-family: 'Courier New', monospace;
+        }
+        
+        /* Mensaje final */
+        .mensaje-final {
+            text-align: center;
+            margin-top: 25px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            font-style: italic;
+            color: #666;
+            font-size: 11px;
+        }
+        
+        /* Footer */
+        .footer-constancia {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            font-size: 9px;
+            color: #888;
+        }
+        
+        @media print {
+            body {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            
+            .constancia-container::before,
+            .constancia-container::after {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="constancia-container">
+        <!-- Aviso de simulador -->
+        <div class="aviso-simulador">
+            ⚠ DOCUMENTO GENERADO POR SIMULADOR - NO TIENE VALIDEZ LEGAL - SOLO PARA FINES EDUCATIVOS ⚠
+        </div>
+        
+        <!-- Header -->
+        <div class="header-constancia">
+            <div class="logo-sunat">SUNAT</div>
+            <div class="titulo-constancia">Constancia de Recepción del Registro de Ventas e Ingresos</div>
+        </div>
+        
+        <!-- Transacción -->
+        <div class="seccion">
+            <div class="seccion-titulo">Transacción</div>
+            <div class="dato-fila">
+                <span class="dato-label">Nombre:</span>
+                <span class="dato-valor">Generación del RVIE</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Nro. de Operación:</span>
+                <span class="dato-valor">2025122000008278</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Fecha y hora:</span>
+                <span class="dato-valor">20/12/2025 11:26:20 a. m.</span>
+            </div>
+        </div>
+        
+        <!-- Datos del Contribuyente -->
+        <div class="seccion">
+            <div class="seccion-titulo">Datos del Contribuyente</div>
+            <div class="dato-fila">
+                <span class="dato-label">Número de RUC:</span>
+                <span class="dato-valor">20601234567</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Nombre o Razón Social:</span>
+                <span class="dato-valor">EMPRESA DEMO MYPE S.A.C.</span>
+            </div>
+        </div>
+        
+        <!-- Datos del Registro -->
+        <div class="seccion">
+            <div class="seccion-titulo">Datos del Registro</div>
+            <div class="dato-fila">
+                <span class="dato-label">Registro:</span>
+                <span class="dato-valor">RVIE</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Período:</span>
+                <span class="dato-valor">2025/12</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Anotación:</span>
+                <span class="dato-valor">Propuesta Aceptada</span>
+            </div>
+            <div class="dato-fila">
+                <span class="dato-label">Cantidad de registros:</span>
+                <span class="dato-valor">11</span>
+            </div>
+        </div>
+        
+        <!-- Datos Totales -->
+        <div class="seccion">
+            <div class="seccion-titulo">Datos Totales</div>
+            <table class="tabla-totales">
+                <thead>
+                    <tr>
+                        <th>Descripción</th>
+                        <th>Monto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monto Total facturado de la exportación</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total de la base imponible de la operación gravada</td>
+                        <td>235,000.00</td>
+                    </tr>
+                    <tr>
+                        <td>Sumatoria de descuentos de base imponible</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total del IGV y/o IPM</td>
+                        <td>42,300.00</td>
+                    </tr>
+                    <tr>
+                        <td>Sumatoria de descuentos de IGV</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total de la operación exonerada</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total de la operación inafecta</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total del ISC</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total de la base imponible del IVAP</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total del IVAP</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Sumatoria de Impuesto al Consumo Bolsas de Plástico</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Monto Total de otros tributos y cargos que no forman parte de la base imponible</td>
+                        <td>0.00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Monto Total del comprobante de pago</strong></td>
+                        <td><strong>277,300.00</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Mensaje final -->
+        <div class="mensaje-final">
+            Gracias por cumplir con sus obligaciones tributarias.
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer-constancia">
+            SUNAT - Sistema Integrado de Registros Electrónicos (SIRE)<br>
+            Documento generado el 20/12/2025 a las 11:26:48 a. m.
+        </div>
+    </div>
+</body>
+</html>

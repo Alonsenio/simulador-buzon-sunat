@@ -1,0 +1,1010 @@
+/* =====================================================
+   REMYPE - Estilos del Simulador
+   Registro Nacional de la Micro y Pequeña Empresa
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 13px;
+    color: #333;
+    background: #d6eaf8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =====================================================
+   HEADER TOP BAR (Azul oscuro) - CENTRADO
+   ===================================================== */
+
+
+
+.header-top-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: right;
+    padding: 6px 20px;
+    font-size: 11px;
+     background: #0a2240;
+}
+
+.header-top-content .header-link {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.header-top-content .header-link:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+.header-top-content .header-separator {
+    color: rgba(255,255,255,0.5);
+    margin: 0 10px;
+}
+
+/* =====================================================
+   HEADER REMYPE (Banner centrado)
+   ===================================================== */
+
+.header-remype {
+    background: #d6eaf8;
+   
+}
+
+.header-banner-container {
+    max-width: 1100px;
+    margin: 0 auto;
+   
+}
+
+.header-banner {
+    width: 100%;
+    height: 190px;
+    display: block;
+}
+
+/* =====================================================
+   PAGE WRAPPER (Centrado con márgenes)
+   ===================================================== */
+
+.page-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+    background: #d6eaf8;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1100px;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* =====================================================
+   BARRA DE BIENVENIDA
+   ===================================================== */
+
+.welcome-bar {
+    background: #fff;
+    padding: 15px 25px;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.welcome-text {
+    color: #333;
+}
+
+.welcome-text strong {
+    color: #c62828;
+}
+
+.razon-social {
+    color: #666;
+    font-size: 12px;
+}
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+   ===================================================== */
+
+.main-container {
+    display: flex;
+    background: #f5f5f5;
+}
+
+/* =====================================================
+   SIDEBAR
+   ===================================================== */
+
+.sidebar {
+    width: 180px;
+    background: #fff;
+    border-right: 1px solid #e0e0e0;
+    flex-shrink: 0;
+}
+
+.btn-navegacion {
+    width: 100%;
+    background: #c62828;
+    color: #fff;
+    border: none;
+    padding: 12px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    color: #333;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.nav-item:hover {
+    background: #f5f5f5;
+}
+
+.nav-item.active {
+    background: #e3f2fd;
+    color: #1565c0;
+    font-weight: 600;
+}
+
+.nav-item i {
+    font-size: 12px;
+    width: 16px;
+}
+
+.btn-solicitud {
+    width: calc(100% - 16px);
+    margin: 8px;
+    background: #fff;
+    color: #c62828;
+    border: 2px solid #c62828;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-solicitud:hover {
+    background: #c62828;
+    color: #fff;
+}
+
+/* =====================================================
+   CONTENIDO PRINCIPAL
+   ===================================================== */
+
+.content {
+    flex: 1;
+    padding: 20px 25px;
+    background: #f5f5f5;
+}
+
+/* =====================================================
+   HEADER DEL PASO
+   ===================================================== */
+
+.paso-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.paso-numero {
+    position: relative;
+}
+
+.paso-numero .numero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border: 4px solid #c62828;
+    border-radius: 50%;
+    font-size: 32px;
+    font-weight: 700;
+    color: #c62828;
+    background: #fff;
+}
+
+.paso-titulo {
+    display: flex;
+    flex-direction: column;
+}
+
+.paso-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #c62828;
+    line-height: 1;
+}
+
+.registro-text {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1565c0;
+    line-height: 1.2;
+}
+
+/* =====================================================
+   SECCIONES
+   ===================================================== */
+
+.section {
+    background: #fff;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.section-header {
+    background: #c62828;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.section-header.representante {
+    background: #c62828;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    text-transform: none;
+}
+
+.section-header.representante i {
+    font-size: 16px;
+}
+
+.section-header.adicionales {
+    background: #c62828;
+    font-size: 10px;
+    text-transform: none;
+}
+
+.section-header.sunarp {
+    background: #c62828;
+    font-size: 10px;
+    text-transform: none;
+    line-height: 1.4;
+}
+
+.section-content {
+    padding: 15px 20px;
+}
+
+/* =====================================================
+   FORMULARIOS
+   ===================================================== */
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.form-row label {
+    width: 200px;
+    flex-shrink: 0;
+    font-weight: 400;
+    color: #333;
+    text-align: left;
+    font-size: 12px;
+}
+
+.input-display {
+    background: #f5f5dc;
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    min-width: 180px;
+    font-size: 12px;
+    color: #333;
+}
+
+.input-display.large {
+    min-width: 350px;
+}
+
+.input-display.ruc-display {
+    background: #ffe0b2;
+    color: #e65100;
+    font-weight: 600;
+    min-width: 120px;
+}
+
+.input-display.tipo-contribuyente {
+    background: #e8e8e8;
+    min-width: 280px;
+}
+
+.form-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.select-tipo-via {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    min-width: 100px;
+    background: #fff;
+}
+
+.select-documento {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 11px;
+    min-width: 260px;
+    background: #fff;
+}
+
+.select-small {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    min-width: 60px;
+    background: #fff;
+}
+
+.input-via {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    min-width: 150px;
+    background: #f5f5dc;
+}
+
+.input-text {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    min-width: 180px;
+    background: #fff;
+}
+
+.input-text.large {
+    min-width: 250px;
+}
+
+.input-documento {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    width: 100px;
+    background: #ffe0b2;
+    color: #e65100;
+    font-weight: 600;
+}
+
+.input-small {
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    width: 60px;
+    text-align: center;
+    background: #f5f5dc;
+}
+
+.input-date {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    width: 150px;
+}
+
+/* Grid para domicilio */
+.form-grid-domicilio {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 8px;
+}
+
+.grid-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.grid-label {
+    font-size: 11px;
+    color: #666;
+    white-space: nowrap;
+}
+
+/* =====================================================
+   BOTONES
+   ===================================================== */
+
+.btn-actualizar {
+    background: #c62828;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background 0.2s;
+}
+
+.btn-actualizar:hover {
+    background: #b71c1c;
+}
+
+.btn-validar {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-validar:hover {
+    background: #f57c00;
+}
+
+.required-mark {
+    color: #c62828;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.hint-text {
+    font-size: 10px;
+    color: #888;
+    font-style: italic;
+    margin-left: 5px;
+}
+
+.pdf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #c62828;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.pdf-link i {
+    font-size: 22px;
+}
+
+.pdf-link:hover {
+    color: #b71c1c;
+}
+
+/* =====================================================
+   MENSAJE DE VERIFICACIÓN
+   ===================================================== */
+
+.mensaje-verificacion {
+    background: transparent;
+    color: #c62828;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+}
+
+/* =====================================================
+   ACCIONES
+   ===================================================== */
+
+.acciones {
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+.btn-continuar {
+    background: linear-gradient(180deg, #4caf50 0%, #388e3c 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.2s;
+}
+
+.btn-continuar:hover {
+    background: linear-gradient(180deg, #43a047 0%, #2e7d32 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+.btn-continuar i {
+    font-size: 16px;
+}
+
+/* =====================================================
+   MODAL DE BIENVENIDA
+   ===================================================== */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 0;
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.2s;
+    z-index: 10;
+}
+
+.modal-close:hover {
+    color: #333;
+}
+
+.modal-header {
+    background: #f5f5f5;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-body {
+    padding: 25px 30px;
+    text-align: center;
+}
+
+.modal-step {
+    color: #c62828;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.modal-message {
+    color: #333;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+.modal-highlight {
+    color: #c62828;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.punto-rojo {
+    color: #c62828;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.modal-image {
+    margin: 15px 0 10px;
+}
+
+.edificio-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+    background: #e3f2fd;
+    border: 2px solid #90caf9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.edificio-icon i {
+    font-size: 40px;
+    color: #1976d2;
+}
+
+.btn-aceptar {
+    width: 60%;
+    margin: 0 auto 20px;
+    display: block;
+    background: linear-gradient(180deg, #4caf50 0%, #388e3c 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.btn-aceptar:hover {
+    background: linear-gradient(180deg, #43a047 0%, #2e7d32 100%);
+}
+
+/* =====================================================
+   MODAL SUNARP
+   ===================================================== */
+
+.modal-sunarp {
+    max-width: 500px;
+}
+
+.modal-sunarp .modal-body {
+    text-align: left;
+    padding: 20px 25px;
+}
+
+.sunarp-ejemplo {
+    background: #f5f5f5;
+    padding: 12px;
+    border-radius: 4px;
+    margin-top: 12px;
+}
+
+.sunarp-ejemplo ul {
+    margin-left: 18px;
+    margin-top: 8px;
+}
+
+.sunarp-ejemplo li {
+    margin-bottom: 6px;
+    font-size: 12px;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.footer-academico {
+    background: #0e2b6d;
+    color: #fff;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.footer-academico .disclaimer {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.footer-academico .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-academico .footer-links a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.9;
+}
+
+.footer-academico .footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1150px) {
+    .page-wrapper {
+        padding: 0 15px;
+    }
+    
+    .header-banner-container {
+        padding: 0 15px;
+    }
+}
+
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e0e0e0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    
+    .sidebar .btn-navegacion {
+        width: auto;
+    }
+    
+    .sidebar .nav-item {
+        border-bottom: none;
+        border-right: 1px solid #f0f0f0;
+    }
+    
+    .sidebar .btn-solicitud {
+        width: auto;
+        margin: 8px;
+    }
+    
+    .content {
+        padding: 15px;
+    }
+    
+    .form-row {
+        flex-wrap: wrap;
+    }
+    
+    .form-row label {
+        width: 100%;
+        text-align: left;
+        margin-bottom: 5px;
+    }
+    
+    .input-display.large {
+        min-width: 100%;
+    }
+    
+    .form-grid-domicilio {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .paso-numero .numero {
+        width: 45px;
+        height: 45px;
+        font-size: 22px;
+    }
+    
+    .paso-text {
+        font-size: 18px;
+    }
+    
+    .registro-text {
+        font-size: 20px;
+    }
+    
+    .select-documento {
+        min-width: 100%;
+    }
+    
+    .input-text.large {
+        min-width: 100%;
+    }
+    
+    .form-inline {
+        flex-wrap: wrap;
+    }
+    
+    .btn-continuar {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .form-grid-domicilio {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================================
+   BOTON DE AYUDA DNI
+   ===================================================== */
+
+.btn-ayuda-dni {
+    background: #2196F3;
+    color: #fff;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    font-size: 14px;
+}
+
+.btn-ayuda-dni:hover {
+    background: #1976D2;
+    transform: scale(1.1);
+}
+
+/* =====================================================
+   MODAL DE AYUDA DNI
+   ===================================================== */
+
+.modal-dni-ayuda {
+    max-width: 700px;
+    width: 95%;
+}
+
+.modal-dni-ayuda .modal-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-dni-ayuda .modal-header i {
+    font-size: 18px;
+}
+
+.modal-info-text {
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+    color: #1565c0;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-info-text i {
+    font-size: 16px;
+}
+
+.modal-warning-text {
+    background: #fff3e0;
+    border: 1px solid #ffcc80;
+    color: #e65100;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-size: 11px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.modal-warning-text i {
+    font-size: 14px;
+}
+
+/* Tabla de DNIs ficticios */
+.tabla-dni-ficticios {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.tabla-dni-ficticios thead {
+    background: #c62828;
+    color: #fff;
+}
+
+.tabla-dni-ficticios th {
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+    border: 1px solid #b71c1c;
+}
+
+.tabla-dni-ficticios td {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.tabla-dni-ficticios tbody tr:hover {
+    background: #e3f2fd;
+}
+
+.tabla-dni-ficticios code {
+    background: #fff3e0;
+    color: #e65100;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.btn-usar-dni {
+    background: linear-gradient(180deg, #4caf50 0%, #388e3c 100%);
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.2s;
+}
+
+.btn-usar-dni:hover {
+    background: linear-gradient(180deg, #43a047 0%, #2e7d32 100%);
+    transform: translateY(-1px);
+}
+
+.btn-usar-dni i {
+    font-size: 10px;
+}

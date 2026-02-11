@@ -1,0 +1,116 @@
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Resumen de Transacciones - SUNAT</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                font-size: 12px;
+                padding: 30px;
+                background: white;
+                position: relative;
+            }
+            .header-buttons {
+                display: flex;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+            .btn {
+                background: #1a5276;
+                color: white;
+                border: none;
+                padding: 8px 15px;
+                cursor: pointer;
+                font-size: 11px;
+            }
+            fieldset {
+                border: 1px solid #999;
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+            legend {
+                font-weight: bold;
+                padding: 0 10px;
+            }
+            fieldset p {
+                margin: 5px 0;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            table th, table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                text-align: left;
+            }
+            table th {
+                background: #f5f5f5;
+            }
+            tfoot td {
+                font-weight: bold;
+            }
+            /* Marca de agua en gris */
+            .watermark { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-35deg); font-size: 48px; font-weight: bold; color: rgba(100, 100, 100, 0.15); white-space: nowrap; pointer-events: none; z-index: 1000; letter-spacing: 3px; }
+            .warning-banner { background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%); border: 2px solid #666; border-radius: 5px; padding: 10px 15px; margin-bottom: 15px; text-align: center; font-size: 11px; color: #444; font-weight: bold; }
+            .footer-disclaimer { margin-top: 20px; font-size: 9px; color: #666; text-align: center; border-top: 1px dashed #999; padding-top: 10px; }
+            @media print { 
+                .watermark { color: rgba(100, 100, 100, 0.18) !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+                .warning-banner { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="watermark">SIMULADOR - DOCUMENTO NO VÁLIDO</div>
+        <div class="warning-banner">⚠️ DOCUMENTO GENERADO POR SIMULADOR - NO TIENE VALIDEZ LEGAL - SOLO PARA FINES EDUCATIVOS ⚠️</div>
+        <fieldset>
+            <legend>Datos de la Declaración</legend>
+            <p><strong>RUC:</strong> 20601234567</p>
+            <p><strong>Nombre o Razón Social:</strong> EMPRESA DEMO MYPE S.A.C.</p>
+            <p><strong>Período:</strong> 202512</p>
+            <p><strong>Semana:</strong> 0</p>
+            <p><strong>Tipo de Declaración:</strong> ORIGINAL</p>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Detalle de Tributos</legend>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tributos</th>
+                        <th>Total Deuda</th>
+                        <th>Monto Pago</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1011 IGV - OPER. INT. - CTA. PROPIA</td>
+                        <td>S/ 877</td>
+                        <td>S/ 0</td>
+                    </tr>
+                    <tr>
+                        <td>3121 RENTA - MYPE TRIBUTARIO</td>
+                        <td>S/ 443</td>
+                        <td>S/ 0</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>Total a pagar</td>
+                        <td>S/ 1,320</td>
+                        <td>S/ 0</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </fieldset>
+        <div class="footer-disclaimer">Este documento fue generado por un SIMULADOR con fines educativos y NO tiene validez legal ni tributaria.</div>
+    </body>
+    </html>
+    

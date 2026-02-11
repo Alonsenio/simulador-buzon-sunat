@@ -1,0 +1,403 @@
+/**
+ * CONSULTAS Y REPORTES DE DERECHOHABIENTES - Estilos CSS
+ * Módulo de Consultas y Reportes - Diseño SUNAT Oficial
+ */
+
+/* ========== TÍTULO PRINCIPAL ========== */
+.titulo-principal-sunat {
+    background: linear-gradient(to bottom, #5a9fd4, #4a8fc4);
+    color: #fff;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ========== SECCIONES SUNAT ========== */
+.seccion-sunat {
+    margin: 12px 15px;
+    border: 1px solid #99b3c1;
+    background: #fff;
+}
+
+.seccion-header-sunat {
+    background: linear-gradient(to bottom, #d6e6ef, #c4d9e6);
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 1px solid #99b3c1;
+}
+
+.seccion-body-sunat {
+    padding: 10px 15px;
+}
+
+/* ========== FORMULARIOS ========== */
+.form-row-sunat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.form-row-sunat label {
+    font-size: 11px;
+    color: #333;
+    min-width: 180px;
+}
+
+.select-sunat {
+    padding: 4px 8px;
+    border: 1px solid #7f9db9;
+    font-size: 11px;
+    background: #fff;
+    min-width: 220px;
+}
+
+.input-sunat {
+    padding: 4px 8px;
+    border: 1px solid #7f9db9;
+    font-size: 11px;
+    min-width: 180px;
+}
+
+.select-sunat:focus,
+.input-sunat:focus {
+    outline: none;
+    border-color: #4a90a4;
+}
+
+.select-mini-sunat {
+    padding: 3px 6px;
+    border: 1px solid #999;
+    font-size: 10px;
+    background: #fff;
+}
+
+.fecha-input {
+    width: 90px;
+    min-width: 90px;
+}
+
+/* ========== BOTONES ========== */
+.btn-buscar-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+    margin-left: auto;
+}
+
+.btn-buscar-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+.btn-registrar-pedido-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-registrar-pedido-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+.btn-limpiar-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-limpiar-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+.btn-accion-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-accion-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+.btn-retornar-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-retornar-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+.btn-imprimir-sunat {
+    padding: 5px 15px;
+    background: linear-gradient(to bottom, #e8e8e8, #d5d5d5);
+    border: 1px solid #999;
+    color: #333;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.btn-imprimir-sunat:hover {
+    background: linear-gradient(to bottom, #d5d5d5, #c5c5c5);
+}
+
+/* ========== SECCIÓN DESCARGAS ========== */
+.descargas-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.descargas-opciones-sunat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.opcion-radio-sunat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.opcion-radio-sunat input[type="radio"] {
+    cursor: pointer;
+}
+
+.descargas-acciones {
+    margin-top: 5px;
+}
+
+/* ========== TABLAS SUNAT ========== */
+.tabla-tickets-container,
+.tabla-resultados-container {
+    margin: 12px 15px;
+    background: #fff;
+    border: 1px solid #99b3c1;
+    padding: 10px;
+}
+
+.filas-pagina-sunat {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.tabla-sunat {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-sunat th {
+    background: linear-gradient(to bottom, #5a9fd4, #4a8fc4);
+    color: #fff;
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #3a7fb4;
+    font-weight: 600;
+}
+
+.tabla-sunat td {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+    text-align: center;
+}
+
+.tabla-sunat tbody tr:hover td {
+    background: #e8f4fc;
+}
+
+.tabla-sunat .fila-vacia td {
+    color: #999;
+    font-style: italic;
+    padding: 20px;
+}
+
+.tabla-sunat tbody tr.seleccionada td {
+    background: #cce5ff;
+}
+
+/* ========== ACCIONES INFERIOR ========== */
+.acciones-inferior-sunat {
+    padding: 10px 15px;
+    display: flex;
+    gap: 8px;
+}
+
+/* ========== VISTA DERECHOHABIENTES DEL TITULAR ========== */
+.identificacion-titular {
+    background: #f8f9fa;
+}
+
+.info-titular-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+    font-size: 11px;
+}
+
+.info-label {
+    color: #333;
+    font-weight: 500;
+}
+
+.info-value {
+    color: #0066cc;
+    font-weight: 600;
+}
+
+.checkbox-ver-baja {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.tabla-dh-titular th:first-child,
+.tabla-dh-titular td:first-child,
+.tabla-listado th:first-child,
+.tabla-listado td:first-child {
+    width: 30px;
+}
+
+/* ========== VISTA CONSULTA DH (DETALLE) ========== */
+.instruccion-texto {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.instruccion-texto a {
+    color: #0066cc;
+}
+
+.detalle-grid-sunat {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 30px;
+}
+
+.detalle-row {
+    display: flex;
+    font-size: 11px;
+}
+
+.det-label {
+    color: #0066cc;
+    min-width: 160px;
+}
+
+.det-value {
+    color: #333;
+    font-weight: 500;
+}
+
+.detalle-direccion {
+    font-size: 11px;
+}
+
+.direccion-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.link-detalle {
+    color: #0066cc;
+    font-size: 10px;
+    margin-left: auto;
+}
+
+.direccion-contacto {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contacto-item {
+    display: flex;
+    gap: 10px;
+}
+
+/* ========== ESTADOS ========== */
+.estado-procesando {
+    background: #fff3cd;
+    color: #856404;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 10px;
+}
+
+.estado-completado {
+    background: #d4edda;
+    color: #155724;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 10px;
+}
+
+.link-descarga {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.link-descarga:hover {
+    text-decoration: underline;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .form-row-sunat {
+        flex-wrap: wrap;
+    }
+
+    .form-row-sunat label {
+        min-width: 100%;
+    }
+
+    .detalle-grid-sunat {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+
+    .main-header,
+    .user-bar,
+    .sidebar,
+    .acciones-inferior-sunat {
+        display: none !important;
+    }
+
+    .main-content {
+        margin: 0 !important;
+        width: 100% !important;
+    }
+}

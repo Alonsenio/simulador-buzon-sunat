@@ -1,0 +1,104 @@
+
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Resumen de Transacciones - SUNAT</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                font-size: 12px;
+                padding: 30px;
+                background: white;
+            }
+            .header-buttons {
+                display: flex;
+                gap: 10px;
+                margin-bottom: 20px;
+            }
+            .btn {
+                background: #1a5276;
+                color: white;
+                border: none;
+                padding: 8px 15px;
+                cursor: pointer;
+                font-size: 11px;
+            }
+            fieldset {
+                border: 1px solid #999;
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+            legend {
+                font-weight: bold;
+                padding: 0 10px;
+            }
+            fieldset p {
+                margin: 5px 0;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+            }
+            table th, table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                text-align: left;
+            }
+            table th {
+                background: #f5f5f5;
+            }
+            tfoot td {
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <fieldset>
+            <legend>Datos de la Declaración</legend>
+            <p><strong>RUC:</strong> 20040349099</p>
+            <p><strong>Nombre o Razón Social:</strong> DISTRIBUIDORA DEMO S.R.L.</p>
+            <p><strong>Período:</strong> 202511</p>
+            <p><strong>Semana:</strong> 0</p>
+            <p><strong>Tipo de Declaración:</strong> ORIGINAL</p>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Detalle de Tributos</legend>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tributos</th>
+                        <th>Total Deuda</th>
+                        <th>Monto Pago</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1011 IGV - OPER. INT. - CTA. PROPIA</td>
+                        <td>S/ 796</td>
+                        <td>S/ 0</td>
+                    </tr>
+                    <tr>
+                        <td>3121 RENTA - REGIMEN MYPE TRIBUTARIO</td>
+                        <td>S/ 443</td>
+                        <td>S/ 0</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td>Total a pagar</td>
+                        <td>S/ 1,239</td>
+                        <td>S/ 0</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </fieldset>
+    </body>
+    </html>
+    

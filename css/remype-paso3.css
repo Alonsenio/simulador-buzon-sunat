@@ -1,0 +1,496 @@
+/* =====================================================
+   REMYPE PASO 3 - Estilos Adicionales
+   Registro de Socios
+   ===================================================== */
+
+/* =====================================================
+   MENSAJE DE ÉXITO
+   ===================================================== */
+
+.mensaje-exito {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+    color: #0c5460;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.mensaje-exito i {
+    font-size: 18px;
+    color: #0c5460;
+}
+
+.mensaje-exito button {
+    margin-left: auto;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #0c5460;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+}
+
+.mensaje-exito button:hover {
+    color: #062c33;
+}
+
+/* =====================================================
+   TABLA DE SOCIOS
+   ===================================================== */
+
+.tabla-socios-container {
+    overflow-x: auto;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.tabla-socios {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.tabla-socios thead {
+    background: #f5f5f5;
+    color: #333;
+}
+
+.tabla-socios th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    border: 1px solid #ddd;
+    font-size: 12px;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.tabla-socios th.sortable:hover {
+    background: #e8e8e8;
+}
+
+.tabla-socios th i {
+    margin-left: 5px;
+    font-size: 10px;
+    color: #999;
+}
+
+.tabla-socios td {
+    padding: 10px 15px;
+    text-align: left;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.tabla-socios tbody tr:hover {
+    background: #f5f5f5;
+}
+
+.tabla-socios .no-records {
+    background: #fff;
+    color: #666;
+    font-style: italic;
+}
+
+.tabla-socios .no-records td {
+    text-align: center;
+    padding: 20px;
+}
+
+.tabla-socios .btn-editar {
+    background: none;
+    border: none;
+    color: #1976d2;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+.tabla-socios .btn-editar:hover {
+    text-decoration: underline;
+    color: #1565c0;
+}
+
+.tabla-socios .btn-eliminar {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+
+.tabla-socios .btn-eliminar:hover {
+    text-decoration: underline;
+    color: #c62828;
+}
+
+/* =====================================================
+   BOTONES DE ACCIÓN
+   ===================================================== */
+
+.botones-accion {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    padding-top: 10px;
+}
+
+.btn-nuevo-socio {
+    background: #1565c0;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-nuevo-socio:hover {
+    background: #0d47a1;
+}
+
+.btn-nuevo-socio i {
+    font-size: 12px;
+}
+
+.btn-continuar-registro {
+    background: linear-gradient(180deg, #4caf50 0%, #388e3c 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: all 0.2s;
+}
+
+.btn-continuar-registro:hover {
+    background: linear-gradient(180deg, #43a047 0%, #2e7d32 100%);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+/* =====================================================
+   MODAL BIENVENIDA PASO 3
+   ===================================================== */
+
+.socios-icon {
+    width: 120px;
+    height: 80px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.socios-icon i:first-child {
+    font-size: 50px;
+    color: #2196f3;
+}
+
+.socios-icon i:last-child {
+    font-size: 30px;
+    color: #8d6e63;
+    position: relative;
+    top: 10px;
+}
+
+.modal-highlight-inline {
+    color: #c62828;
+    font-weight: 700;
+}
+
+/* =====================================================
+   MODAL FORMULARIO SOCIO
+   ===================================================== */
+
+.modal-formulario-socio .modal-content {
+    max-width: 800px;
+    width: 95%;
+}
+
+.modal-formulario-socio-content {
+    max-height: 90vh;
+}
+
+.modal-formulario-socio-body {
+    padding: 0;
+}
+
+/* =====================================================
+   FORMULARIO SOCIO - SECCIONES
+   ===================================================== */
+
+.form-section {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+}
+
+.form-section-header {
+    background: #c62828;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.form-section-content {
+    padding: 20px 25px;
+    background: #fff;
+}
+
+/* =====================================================
+   FORMULARIO SOCIO - CAMPOS
+   ===================================================== */
+
+.form-row-socio {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.form-row-socio label {
+    width: 180px;
+    flex-shrink: 0;
+    font-weight: 400;
+    color: #333;
+    text-align: left;
+    font-size: 12px;
+}
+
+.form-inline {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.select-socio {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    min-width: 200px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.select-documento-socio {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    font-size: 11px;
+    min-width: 250px;
+    background: #fff;
+}
+
+.input-documento-socio {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    width: 100px;
+    background: #fff;
+}
+
+.btn-validar-dni-socio {
+    background: #c62828;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-validar-dni-socio:hover {
+    background: #b71c1c;
+}
+
+.input-text-socio {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    flex: 1;
+    min-width: 200px;
+    background: #f5f5dc;
+}
+
+.input-text-socio:not([readonly]) {
+    background: #fff;
+}
+
+.required-mark {
+    color: #c62828;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.campos-requeridos-socio {
+    text-align: left;
+    padding: 10px 0 0 0;
+    font-size: 11px;
+    color: #c62828;
+    font-weight: 600;
+}
+
+/* =====================================================
+   MENSAJE VERIFICACIÓN SOCIO
+   ===================================================== */
+
+.mensaje-verificacion-socio {
+    background: #fff3cd;
+    color: #856404;
+    padding: 15px 20px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+/* =====================================================
+   BOTONES DEL FORMULARIO SOCIO
+   ===================================================== */
+
+.botones-formulario-socio {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.btn-guardar-socio {
+    background: #2e5a3a;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-guardar-socio:hover {
+    background: #1e3d28;
+}
+
+.btn-cancelar-socio {
+    background: #1a237e;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.btn-cancelar-socio:hover {
+    background: #0d1757;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 900px) {
+    .form-row-socio {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .form-row-socio label {
+        width: 100%;
+    }
+    
+    .form-inline {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    
+    .select-socio,
+    .select-documento-socio,
+    .input-text-socio {
+        min-width: 100%;
+    }
+    
+    .botones-accion {
+        flex-direction: column;
+    }
+    
+    .btn-nuevo-socio,
+    .btn-continuar-registro {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .modal-formulario-socio .modal-content {
+        max-width: 100%;
+        width: 100%;
+        height: 100vh;
+        max-height: 100vh;
+        border-radius: 0;
+    }
+    
+    .tabla-socios {
+        font-size: 10px;
+    }
+    
+    .tabla-socios th,
+    .tabla-socios td {
+        padding: 8px 10px;
+    }
+    
+    .botones-formulario-socio {
+        flex-direction: column;
+    }
+    
+    .btn-guardar-socio,
+    .btn-cancelar-socio {
+        width: 100%;
+        justify-content: center;
+    }
+}

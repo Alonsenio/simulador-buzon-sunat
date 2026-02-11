@@ -1,0 +1,1500 @@
+/**
+ * CARGA MASIVA - Estilos CSS
+ * Módulo de Carga Masiva de Prestadores de Servicios
+ * PVS T-Registro Validador - Estilos exactos SUNAT
+ * Simulador SUNAT - Uso Académico
+ */
+
+/* ========== CONTENEDOR PRINCIPAL ========== */
+.carga-masiva-container {
+    padding: 0;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 11px;
+}
+
+/* ========== TÍTULO ========== */
+.titulo-carga-masiva {
+    background: linear-gradient(to bottom, #5b9bd5, #4a8bc7);
+    color: #000;
+    text-align: center;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid #2e75b6;
+}
+
+/* ========== INSTRUCCIONES ========== */
+.instrucciones-carga {
+    padding: 10px 15px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.instrucciones-carga p {
+    margin: 0 0 8px 0;
+}
+
+.instrucciones-carga ol {
+    margin: 0 0 10px 20px;
+    padding: 0;
+}
+
+.instrucciones-carga li {
+    margin-bottom: 3px;
+}
+
+.nota-pvs {
+    font-size: 10px;
+    color: #333;
+    margin-top: 8px;
+}
+
+.btn-abrir-validador {
+    margin-top: 10px;
+    padding: 8px 20px;
+    background: linear-gradient(to bottom, #4a90c2, #2e6da4);
+    color: #fff;
+    border: 1px solid #2e5d8a;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-abrir-validador:hover {
+    background: linear-gradient(to bottom, #5a9fd2, #3e7db4);
+}
+
+.btn-abrir-validador i {
+    margin-right: 5px;
+}
+
+/* ========== SECCIÓN DE ARCHIVO ========== */
+.seccion-archivo {
+    padding: 10px 15px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.seccion-archivo label {
+    font-weight: normal;
+}
+
+.btn-seleccionar {
+    padding: 4px 12px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #888;
+    cursor: pointer;
+    font-size: 11px;
+    border-radius: 2px;
+}
+
+.btn-seleccionar:hover {
+    background: linear-gradient(#f5f5f5, #d5d5d5);
+}
+
+.archivo-nombre {
+    color: #666;
+    font-size: 11px;
+}
+
+.btn-cargar {
+    padding: 4px 15px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #888;
+    cursor: pointer;
+    font-size: 11px;
+    margin-left: 20px;
+    border-radius: 2px;
+}
+
+.btn-cargar:hover {
+    background: linear-gradient(#f5f5f5, #d5d5d5);
+}
+
+.nota-tamano {
+    color: #cc0000;
+    font-size: 10px;
+    margin-left: 10px;
+}
+
+/* ========== ESTADO DE LA CARGA ========== */
+.estado-carga {
+    padding: 8px 15px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.estado-carga span {
+    font-size: 11px;
+}
+
+.btn-cancelar {
+    padding: 4px 15px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #888;
+    cursor: pointer;
+    font-size: 11px;
+    color: #666;
+    border-radius: 2px;
+}
+
+.btn-cancelar:hover {
+    background: linear-gradient(#f5f5f5, #d5d5d5);
+}
+
+.btn-cancelar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ========== TABLA DE ARCHIVOS CARGADOS ========== */
+.tabla-archivos-container {
+    padding: 10px 15px;
+    background: #fff;
+}
+
+.tabla-archivos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-archivos th {
+    background: #f0f0f0;
+    padding: 8px 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    color: #0066cc;
+}
+
+.tabla-archivos td {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.tabla-archivos tbody tr:hover {
+    background: #f5f5f5;
+}
+
+/* ========== INFORMACIÓN DE LA CARGA ========== */
+.info-carga-container {
+    padding: 15px;
+    background: #fff;
+}
+
+.info-carga-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.info-carga-header h3 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.checkbox-ultima-carga {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.tabla-info-carga {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-info-carga td {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+}
+
+.tabla-info-carga td:first-child {
+    background: #f8f8f8;
+    font-weight: normal;
+    color: #0066cc;
+    width: 50%;
+}
+
+.tabla-info-carga td:last-child {
+    background: #fff;
+}
+
+/* ========== LISTA DE CARGAS ========== */
+.lista-cargas-container {
+    padding: 15px;
+    background: #fff;
+    margin-top: 15px;
+}
+
+.lista-cargas-header {
+    margin-bottom: 10px;
+}
+
+.lista-cargas-header h3 {
+    margin: 0;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.filas-pagina {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    font-size: 11px;
+}
+
+.filas-pagina select {
+    padding: 2px 5px;
+    font-size: 11px;
+    border: 1px solid #ccc;
+}
+
+.tabla-lista-cargas {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.tabla-lista-cargas th {
+    background: #0099cc;
+    color: #fff;
+    padding: 8px 10px;
+    text-align: center;
+    border: 1px solid #0088bb;
+    font-weight: bold;
+}
+
+.tabla-lista-cargas td {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+    text-align: center;
+}
+
+.tabla-lista-cargas tbody tr:hover {
+    background: #e8f4fc;
+}
+
+/* ========== LINKS DE ACCIÓN ========== */
+.link-accion {
+    color: #0066cc;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.link-accion:hover {
+    text-decoration: underline;
+}
+
+/* ========== PAGINACIÓN ========== */
+.paginacion-lista {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.paginacion-lista button {
+    padding: 3px 8px;
+    background: linear-gradient(#fff, #e0e0e0);
+    border: 1px solid #888;
+    cursor: pointer;
+    font-size: 10px;
+    border-radius: 2px;
+}
+
+.paginacion-lista button:hover {
+    background: linear-gradient(#f5f5f5, #d5d5d5);
+}
+
+/* ========== MODAL DE PROGRESO ========== */
+.modal-progreso {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-progreso-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+    min-width: 300px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.modal-progreso-content h3 {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.barra-progreso {
+    width: 100%;
+    height: 20px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.barra-progreso-fill {
+    height: 100%;
+    background: linear-gradient(to right, #5b9bd5, #2e75b6);
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 10px;
+}
+
+.modal-progreso-content p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+}
+
+
+/* ============================================================
+   PVS T-REGISTRO VALIDADOR - ESTILOS EXACTOS SUNAT
+   ============================================================ */
+
+.pvs-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+.pvs-window {
+    width: 700px;
+    max-width: 95%;
+    background: #e4e4e4;
+    border-radius: 6px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 1px solid #888;
+}
+
+/* ===== BARRA DE TÍTULO ESTILO WINDOWS ===== */
+.pvs-title-bar {
+    background: linear-gradient(to bottom, #4a7eba 0%, #3a6a9e 50%, #2a5a8e 100%);
+    color: #fff;
+    padding: 5px 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+}
+
+.pvs-title-left {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pvs-title-left i {
+    font-size: 14px;
+}
+
+.pvs-title-buttons {
+    display: flex;
+    gap: 1px;
+}
+
+.pvs-title-buttons button {
+    width: 26px;
+    height: 18px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 10px;
+    cursor: pointer;
+    border-radius: 2px;
+    line-height: 1;
+}
+
+.pvs-title-buttons button:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.pvs-btn-close:hover {
+    background: #c42b1c !important;
+}
+
+/* ===== BARRA DE MENÚ ===== */
+.pvs-menu-bar {
+    background: #f5f5f5;
+    border-bottom: 1px solid #bbb;
+    padding: 3px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+}
+
+.pvs-menu-item {
+    color: #333;
+}
+
+.pvs-help-link {
+    color: #0066cc;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.pvs-help-link:hover {
+    text-decoration: underline;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+.pvs-content {
+    display: flex;
+    min-height: 380px;
+    background: linear-gradient(145deg, #d8d8d8 0%, #c8c8c8 30%, #b8b8b8 70%, #a8a8a8 100%);
+}
+
+/* ===== PANEL IZQUIERDO (Gris degradado) ===== */
+.pvs-left-panel {
+    width: 60%;
+    padding: 20px 12px;
+    background: #f7f7f7;
+    border-right: 1px solid #999;
+}
+
+.pvs-card-validador {
+    background: #f7f7f7;
+  display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 3px;
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.15s;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.12);
+}
+
+.pvs-card-validador:hover {
+    background: linear-gradient(180deg, #fff 0%, #f0f0f0 100%);
+    border-color: #888;
+}
+
+.pvs-card-validador.selected {
+    background: #3a6b1f;
+    border-color: #3a6b1f;
+}
+
+.pvs-card-validador.selected .pvs-card-text h3,
+.pvs-card-validador.selected .pvs-card-text p {
+    color: #fff;
+}
+
+.pvs-card-validador.selected .pvs-card-icon i
+{
+    color: gray;
+}
+
+.pvs-card-icon {
+      width: 45px;
+    height: 45px;
+    background: #f7f7f7;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.pvs-card-icon i {
+    font-size: 20px;
+    color: #fff;
+}
+
+.pvs-card-text h3 {
+    margin: 0 0 4px 0;
+    font-size: 10px;
+    font-weight: bold;
+    color: #b8b8b8;
+    line-height: 1.25;
+}
+
+.pvs-card-text p {
+    margin: 0;
+    font-size: 9px;
+    color: #666;
+    line-height: 1.25;
+}
+
+/* ===== PANEL DERECHO (Blanco) ===== */
+.pvs-right-panel {
+    flex: 1;
+    padding: 18px 22px;
+    background: #b9d1ed;
+}
+
+.pvs-title {
+    color: #c00000;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 2px 0;
+    text-align: center;
+}
+
+.pvs-subtitle {
+    color: #11558c;
+    font-size: 12px;
+    margin: 0 0 2px 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+.pvs-anexo {
+    color: #11558c;
+    font-size: 10px;
+    margin: 0 0 15px 0;
+    text-align: center;
+     font-weight: 600;
+}
+
+/* ===== FORMULARIO DE LOGIN ===== */
+.pvs-form {
+    margin-top: 12px;
+}
+
+.pvs-form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.pvs-form-row label {
+    font-size: 11px;
+    font-weight: bold;
+    color: #333;
+    min-width: 75px;
+    text-align: right;
+}
+
+.pvs-input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #888;
+    background: #ffffcc;
+    border-radius: 2px;
+    overflow: hidden;
+    width: 160px;
+}
+
+.pvs-input-icon {
+    padding: 3px 5px;
+    background: #f0f0f0;
+    border-right: 1px solid #888;
+    color: #ff9800;
+    font-size: 11px;
+}
+
+.pvs-input-group input {
+    border: none;
+    padding: 4px 6px;
+    font-size: 11px;
+    width: 100%;
+    background: #fff;
+    outline: none;
+}
+
+.pvs-form-row select {
+    padding: 3px 6px;
+    font-size: 11px;
+    border: 1px solid #888;
+    border-radius: 2px;
+    background: #fff;
+    width: 160px;
+    cursor: pointer;
+}
+
+/* ===== SECCIÓN REMYPE ===== */
+.pvs-remype-section {
+    margin: 12px 0;
+    padding: 10px 12px;
+   
+    margin-left: auto;
+    max-width: 280px;
+}
+
+.pvs-remype-question {
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+    color: #333;
+    text-align: center;
+}
+
+.pvs-radio-group {
+    display: flex;
+    justify-content: end;
+    gap: 25px;
+    margin-bottom: 6px;
+}
+
+.pvs-radio-group label,
+.pvs-remype-options label {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+.pvs-radio-group input[type="radio"],
+.pvs-remype-options input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+    width: 12px;
+    height: 12px;
+}
+
+.pvs-remype-options {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 6px;
+    padding-left: 15px;
+}
+
+/* ===== BOTONES DEL FORMULARIO ===== */
+.pvs-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.pvs-btn-ingresar,
+.pvs-btn-salir {
+    padding: 5px 20px;
+    font-size: 11px;
+    border-radius: 2px;
+    cursor: pointer;
+    font-weight: normal;
+    min-width: 70px;
+}
+
+.pvs-btn-ingresar {
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    color: #333;
+}
+
+.pvs-btn-ingresar:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+.pvs-btn-salir {
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    color: #333;
+}
+
+.pvs-btn-salir:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* ===== SECCIÓN DE INFORMACIÓN ===== */
+.pvs-info-section {
+    margin-top: 18px;
+    padding-top: 12px;
+   
+}
+
+.pvs-info-title {
+    font-size: 10px;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 6px 0;
+}
+
+.pvs-info-link {
+    display: block;
+    color: #0066cc;
+    font-size: 10px;
+    text-decoration: underline;
+    margin-bottom: 2px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.pvs-info-link:hover {
+    color: #004499;
+}
+
+.pvs-info-central {
+    font-size: 10px;
+    margin-top: 6px;
+    color: #333;
+}
+
+.pvs-info-central a {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+/* ===== VISTA DE BIENVENIDA ===== */
+.pvs-welcome-box {
+   
+   
+    border-radius: 3px;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.pvs-welcome-text {
+    font-size: 13px;
+    font-weight: bold;
+    color: #0066cc;
+    margin: 0 0 8px 0;
+}
+
+.pvs-welcome-info {
+    font-size: 10px;
+    color: #000;
+    margin: 4px 0;
+}
+
+.pvs-welcome-ruc {
+    font-size: 10px;
+    color: #000;
+    margin: 4px 0;
+}
+
+.pvs-welcome-ruc i {
+    color: #ff9800;
+    margin-right: 2px;
+}
+
+.pvs-btn-cerrar-sesion {
+    display: block;
+    margin: 12px auto;
+    padding: 7px 20px;
+    background: #8c123f;
+    color: #fff;
+   
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pvs-btn-cerrar-sesion:hover {
+    background: linear-gradient(to bottom, #6cc76c, #5cb85c);
+}
+
+/* ===== VISTA DE VALIDACIÓN ===== */
+.pvs-validation-content {
+    margin-top: 12px;
+}
+
+.pvs-file-section {
+    margin-bottom: 10px;
+}
+
+.pvs-file-section label {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.pvs-file-input-group {
+    display: flex;
+    gap: 4px;
+}
+
+.pvs-file-input-group input[type="text"] {
+    flex: 1;
+    padding: 4px 6px;
+    border: 1px solid #888;
+    border-radius: 2px;
+    font-size: 10px;
+    background: #f9f9f9;
+}
+
+.pvs-file-input-group button {
+    padding: 4px 10px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 2px;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.pvs-file-input-group button:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+.pvs-tipo-archivo {
+    margin-bottom: 10px;
+}
+
+.pvs-tipo-archivo label {
+    font-size: 10px;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.pvs-tipo-archivo select {
+    padding: 3px 6px;
+    font-size: 10px;
+    border: 1px solid #888;
+    border-radius: 2px;
+}
+
+.pvs-validation-buttons {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.pvs-btn-validar,
+.pvs-btn-generar {
+    padding: 5px 12px;
+    font-size: 10px;
+    border-radius: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pvs-btn-validar {
+    background: linear-gradient(to bottom, #5cb85c, #449d44);
+    color: #fff;
+    border: 1px solid #398439;
+}
+
+.pvs-btn-validar:hover {
+    background: linear-gradient(to bottom, #6cc76c, #5cb85c);
+}
+
+.pvs-btn-generar {
+    background: linear-gradient(to bottom, #5bc0de, #31b0d5);
+    color: #fff;
+    border: 1px solid #269abc;
+}
+
+.pvs-btn-generar:hover:not(:disabled) {
+    background: linear-gradient(to bottom, #6bd0ee, #5bc0de);
+}
+
+.pvs-btn-generar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.pvs-resultado-validacion {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.pvs-resultado-validacion h4 {
+    margin: 0 0 6px 0;
+    font-size: 10px;
+    color: #333;
+}
+
+.pvs-resultado-content {
+    font-size: 10px;
+}
+
+.pvs-resultado-content.success {
+    color: #28a745;
+}
+
+.pvs-resultado-content.error {
+    color: #dc3545;
+}
+
+.pvs-log-section {
+    margin-bottom: 10px;
+}
+
+.pvs-log-section h4 {
+    margin: 0 0 4px 0;
+    font-size: 10px;
+    color: #333;
+}
+
+.pvs-log-section textarea {
+    width: 100%;
+    height: 70px;
+    padding: 5px;
+    font-size: 9px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    border: 1px solid #888;
+    border-radius: 2px;
+    resize: none;
+    background: #1e1e1e;
+    color: #d4d4d4;
+}
+
+.pvs-btn-volver {
+    padding: 5px 12px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 2px;
+    font-size: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pvs-btn-volver:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* ===== BARRA DE ESTADO ===== */
+.pvs-status-bar {
+    background: #f0f9fc;
+    border-top: 1px solid #bbb;
+    padding: 3px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+}
+
+.pvs-status-left {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #333;
+}
+
+.pvs-status-left i {
+    color: #8bc34a;
+}
+
+.pvs-status-right {
+    display: flex;
+    align-items: center;
+}
+
+.pvs-sunat-logo {
+    height: 18px;
+}
+
+.pvs-sunat-text {
+    font-weight: bold;
+    color: #0e2b6d;
+    font-size: 13px;
+}
+
+
+/* ===== VALIDADOR FULLSCREEN ===== */
+.pvs-validador-fullscreen,
+.pvs-resultados-fullscreen {
+    display: none;
+    background: #fff;
+    padding: 15px 20px;
+    min-height: 380px;
+}
+
+.pvs-validador-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pvs-ruc-display {
+   display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #000;
+    font-weight: 600;
+}
+
+.pvs-user-icon-fa {
+    font-size: 45px;
+    color: #ffd54f;
+}
+
+.pvs-title-validador {
+    color: #c00000;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Toolbar */
+.pvs-validador-toolbar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    justify-content: flex-end;
+}
+
+.pvs-btn-add,
+.pvs-btn-remove {
+    padding: 5px 12px;
+    font-size: 11px;
+    border: 1px solid #888;
+    border-radius: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+}
+
+.pvs-btn-add {
+    color: #006600;
+}
+
+.pvs-btn-add i {
+    color: #006600;
+}
+
+.pvs-btn-remove {
+    color: #cc0000;
+}
+
+.pvs-btn-remove i {
+    color: #cc0000;
+}
+
+.pvs-btn-add:hover,
+.pvs-btn-remove:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* Tabla archivos PVS */
+.pvs-tabla-archivos-container {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    max-height: 220px;
+    overflow-y: auto;
+    background: #fff;
+}
+
+.pvs-tabla-archivos,
+.pvs-tabla-resultados {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.pvs-tabla-archivos th,
+.pvs-tabla-resultados th {
+    background: #f0f0f0;
+    padding: 8px 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+}
+
+.pvs-tabla-archivos td,
+.pvs-tabla-resultados td {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+.pvs-tabla-archivos .col-estructura,
+.pvs-tabla-resultados .col-estructura {
+    width: 70%;
+}
+
+.pvs-tabla-archivos .col-archivo {
+    width: 30%;
+}
+
+.pvs-tabla-resultados .col-estado {
+    width: 30%;
+    text-align: center;
+}
+
+.pvs-tabla-archivos tbody tr:hover,
+.pvs-tabla-resultados tbody tr:hover {
+    background: #f5f5f5;
+}
+
+.pvs-tabla-archivos tbody tr.selected {
+    background: #cce5ff;
+}
+
+/* Estructura tree */
+.pvs-estructura-parent {
+    font-weight: bold;
+    color: #333;
+}
+
+.pvs-estructura-parent i {
+    color: #ffd54f;
+    margin-right: 5px;
+}
+
+.pvs-estructura-child {
+    padding-left: 20px;
+}
+
+.pvs-estructura-child i {
+    color: #90caf9;
+    margin-right: 5px;
+}
+
+/* Estados */
+.pvs-estado-completo {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.pvs-estado-completo i {
+    color: #28a745;
+}
+
+.pvs-estado-sin-errores {
+    color: #28a745;
+}
+
+.pvs-estado-sin-errores i {
+    color: #28a745;
+    margin-right: 3px;
+}
+
+.pvs-link-errores {
+    color: #0066cc;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* Footer y acciones */
+.pvs-validador-footer {
+    text-align: right;
+    margin: 10px 0;
+    font-size: 11px;
+}
+
+.pvs-validador-actions,
+.pvs-resultados-actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.pvs-btn-validar-main {
+    padding: 8px 25px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 3px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.pvs-btn-validar-main i {
+    color: #28a745;
+}
+
+.pvs-btn-validar-main:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+.pvs-btn-generar-main {
+    padding: 8px 20px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pvs-btn-generar-main i {
+    color: #28a745;
+}
+
+.pvs-btn-generar-main:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+.pvs-btn-descargar-errores {
+    padding: 8px 15px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pvs-btn-descargar-errores i {
+    color: #0066cc;
+}
+
+.pvs-btn-descargar-errores:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* Directorio */
+.pvs-directorio-section {
+    margin: 10px 0;
+    font-size: 11px;
+}
+
+.pvs-directorio-section label {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.pvs-directorio-input {
+    display: flex;
+    gap: 5px;
+}
+
+.pvs-directorio-input input {
+    flex: 1;
+    padding: 4px 8px;
+    border: 1px solid #888;
+    font-size: 11px;
+    background: #f9f9f9;
+}
+
+.pvs-directorio-input button {
+    padding: 4px 12px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    cursor: pointer;
+}
+
+.pvs-directorio-input button:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* Menu regresar */
+.pvs-menu-regresar {
+    color: #000;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pvs-menu-regresar:hover {
+    text-decoration: underline;
+}
+
+/* ===== DIALOGS ===== */
+.pvs-dialog-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+}
+
+.pvs-dialog {
+    background: #f0f0f0;
+    border: 1px solid #888;
+    border-radius: 4px;
+    min-width: 300px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.pvs-dialog-header {
+    background: linear-gradient(to bottom, #4a7eba, #2a5a8e);
+    color: #fff;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pvs-dialog-content {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 12px;
+}
+
+.pvs-dialog-icon {
+    font-size: 32px;
+    color: #0066cc;
+}
+
+.pvs-dialog-buttons {
+    padding: 10px 20px;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+.pvs-dialog-buttons button {
+    padding: 5px 25px;
+    background: linear-gradient(to bottom, #f5f5f5, #ddd);
+    border: 1px solid #888;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.pvs-dialog-buttons button:hover {
+    background: linear-gradient(to bottom, #fff, #e8e8e8);
+}
+
+/* Dialog progreso */
+.pvs-dialog-progress {
+    min-width: 350px;
+}
+
+.pvs-dialog-header-progress {
+    background: linear-gradient(to bottom, #4a7eba 0%, #3a6a9e 50%, #2a5a8e 100%);
+    color: #fff;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pvs-dialog-content-progress {
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.pvs-tiempo {
+    margin: 0 0 15px 0;
+    color: #666;
+}
+
+.pvs-actividad {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+.pvs-actividad-texto {
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.pvs-espere {
+    margin: 15px 0 0 0;
+    color: #666;
+    font-style: italic;
+}
+
+.pvs-actividad-exito {
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0066cc;
+}
+
+.pvs-actividad-exito i {
+    margin-right: 5px;
+}
+
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 750px) {
+    .pvs-window {
+        width: 98%;
+        max-height: 95vh;
+        overflow-y: auto;
+    }
+    
+    .pvs-content {
+        flex-direction: column;
+    }
+    
+    .pvs-left-panel {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #999;
+        padding: 12px;
+    }
+    
+    .pvs-card-validador {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .pvs-card-icon {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .seccion-archivo {
+        flex-wrap: wrap;
+    }
+
+    .tabla-archivos-container,
+    .lista-cargas-container {
+        overflow-x: auto;
+    }
+
+    .info-carga-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

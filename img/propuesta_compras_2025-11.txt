@@ -1,0 +1,5 @@
+2025-11|||undefined||undefined|undefined||undefined||6|20100047218|PROVEEDORES UNIDOS SAC|12711.86|2288.14|0|0|0|0|0|0|0|0|0|PEN|1.000|||||||1||0|0|0101|||
+2025-11|||undefined||undefined|undefined||undefined||6|20604319600|SOLUXIOMEL S.R.L.|2542.37|457.63|0|0|0|0|0|0|0|0|0|PEN|1.000|||||||1||0|0|0101|||
+2025-11|||undefined||undefined|undefined||undefined||6|20492574067|CORPORACION VISTA ALEGRE S.A.C.|42.37|7.63|0|0|0|0|0|0|0|0|0|PEN|1.000|||||||1||0|0|0101|||
+2025-11|||undefined||undefined|undefined||undefined||6|20600508548|SKECHERS PERU S.R.L.|194.07|34.93|0|0|0|0|0|0|0|0|0|PEN|1.000|||||||1||0|0|0101|||
+2025-11|||undefined||undefined|undefined||undefined||6|20100053455|BANCO INTERNACIONAL DEL PERU - INTERBANK|8474.58|1525.42|0|0|0|0|0|0|0|0|0|PEN|1.000|||||||1||0|0|0101|||

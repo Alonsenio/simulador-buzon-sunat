@@ -1,0 +1,360 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Constancia 0621 - IGV Renta Mensual</title>
+            <style>
+                body { font-family: Arial, sans-serif; font-size: 12px; padding: 20px; }
+                table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+                th, td { border: 1px solid #ddd; padding: 5px; }
+                .constancia-header-box { display: flex; border: 2px solid #333; margin-bottom: 20px; }
+                h3 { background: #f0f0f0; padding: 5px 10px; border-left: 3px solid #333; }
+            </style>
+        </head>
+        <body>
+                            <!-- Encabezado del formulario -->
+                            <div class="constancia-header-box">
+                                <div class="constancia-logo-section">
+                                    <div class="sunat-title">SUNAT</div>
+                                    <div class="sunat-subtitle">DECLARACIÓN PAGO</div>
+                                    <div class="sunat-form-number">0621</div>
+                                </div>
+                                <div class="constancia-title-section">
+                                    <h2>IGV RENTA MENSUAL</h2>
+                                </div>
+                                <div class="constancia-copia-section">
+                                    <p>Copia para el Contribuyente (Pag. 1)</p>
+                                </div>
+                            </div>
+
+                            <!-- Datos del contribuyente -->
+                            <table class="constancia-datos-table">
+                                <tbody><tr>
+                                    <td class="label-cell">RUC</td>
+                                    <td class="value-cell" id="constanciaRuc">29389049034</td>
+                                    <td class="label-cell"></td>
+                                    <td class="value-cell"></td>
+                                </tr>
+                                <tr>
+                                    <td class="label-cell">Razón Social</td>
+                                    <td class="value-cell" id="constanciaRazonSocial">SERVICIOS DEMO S.A.C.</td>
+                                    <td class="label-cell">Período</td>
+                                    <td class="value-cell" id="constanciaPeriodo">202512</td>
+                                </tr>
+                                <tr>
+                                    <td class="label-cell">Número de Orden</td>
+                                    <td class="value-cell" id="constanciaNumOrden">512384276897</td>
+                                    <td class="label-cell">Fecha de Presentación</td>
+                                    <td class="value-cell" id="constanciaFechaPres">16/12/2025</td>
+                                </tr>
+                                <tr>
+                                    <td class="label-cell">Tipo de Declaración</td>
+                                    <td class="value-cell" id="constanciaTipoDecl">Original</td>
+                                    <td class="label-cell">Tipo de Moneda</td>
+                                    <td class="value-cell">Soles</td>
+                                </tr>
+                            </tbody></table>
+
+                            <!-- IGV VENTAS -->
+                            <div class="constancia-seccion">
+                                <h3>IGV VENTAS</h3>
+                                <table class="constancia-casillas-table">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th colspan="2" class="header-grupo">IGV CUENTA PROPIA</th>
+                                        </tr>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th>BASE</th>
+                                            <th>TRIBUTO</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="2">Ventas Netas</td>
+                                            <td class="cas-num">100</td>
+                                            <td class="cas-valor" id="const100">42,436</td>
+                                            <td class="cas-num">101</td>
+                                            <td class="cas-valor" id="const101">7,638</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Descuentos concedidos y/o devoluciones de ventas</td>
+                                            <td class="cas-num">102</td>
+                                            <td class="cas-valor" id="const102">0.00</td>
+                                            <td class="cas-num">103</td>
+                                            <td class="cas-valor" id="const103">0.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Exportaciones Facturadas en el período</td>
+                                            <td class="cas-num">106</td>
+                                            <td class="cas-valor" id="const106">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Exportaciones Embarcadas en el período</td>
+                                            <td class="cas-num">127</td>
+                                            <td class="cas-valor" id="const127">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Ventas no Gravadas (Sin considerar exportaciones)</td>
+                                            <td class="cas-num">105</td>
+                                            <td class="cas-valor" id="const105">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Otras ventas (inciso ii), numeral 6.2. - art. 6 del Reglamento</td>
+                                            <td class="cas-num">112</td>
+                                            <td class="cas-valor" id="const112">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr class="fila-total">
+                                            <td colspan="2"><strong>Total</strong></td>
+                                            <td class="cas-num">131</td>
+                                            <td class="cas-valor" id="const131">7,638</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- IGV COMPRAS -->
+                            <div class="constancia-seccion">
+                                <h3>IGV COMPRAS</h3>
+                                <table class="constancia-casillas-table">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th colspan="2" class="header-grupo">IGV CUENTA PROPIA</th>
+                                        </tr>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th>BASE</th>
+                                            <th>TRIBUTO</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="2">Compras netas destinadas a ventas gravadas exclusivamente</td>
+                                            <td class="cas-num">107</td>
+                                            <td class="cas-valor" id="const107">37,560</td>
+                                            <td class="cas-num">108</td>
+                                            <td class="cas-valor" id="const108">6,761</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Compras netas destinadas a ventas gravadas y no gravadas</td>
+                                            <td class="cas-num">110</td>
+                                            <td class="cas-valor" id="const110">0.00</td>
+                                            <td class="cas-num">111</td>
+                                            <td class="cas-valor" id="const111">0.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Compras netas destinadas a ventas no gravadas exclusivamente</td>
+                                            <td class="cas-num">113</td>
+                                            <td class="cas-valor" id="const113">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Compras internas no gravadas</td>
+                                            <td class="cas-num">120</td>
+                                            <td class="cas-valor" id="const120">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Compras importadas no gravadas</td>
+                                            <td class="cas-num">122</td>
+                                            <td class="cas-valor" id="const122">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr class="fila-total">
+                                            <td colspan="2"><strong>Total</strong></td>
+                                            <td class="cas-num">178</td>
+                                            <td class="cas-valor" id="const178">6,761</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- RENTA -->
+                            <div class="constancia-seccion">
+                                <h3>RENTA</h3>
+                                <table class="constancia-casillas-table">
+                                    <thead>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th colspan="2" class="header-grupo">RENTA</th>
+                                        </tr>
+                                        <tr>
+                                            <th colspan="2"></th>
+                                            <th>BASE</th>
+                                            <th>TRIBUTO</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td colspan="2">Ingresos Netos</td>
+                                            <td class="cas-num">301</td>
+                                            <td class="cas-valor" id="const301">44,326</td>
+                                            <td class="cas-num">312</td>
+                                            <td class="cas-valor" id="const312">443</td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Coeficiente</td>
+                                            <td class="cas-num">380</td>
+                                            <td class="cas-valor" id="const380"></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Porcentaje</td>
+                                            <td class="cas-num">315</td>
+                                            <td class="cas-valor" id="const315">1.0</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td colspan="2">Pagos a cuenta en exceso</td>
+                                            <td></td>
+                                            <td></td>
+                                            <td class="cas-num">336</td>
+                                            <td class="cas-valor" id="const336">0.00</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- DETERMINACION DE LA DEUDA -->
+                            <div class="constancia-seccion">
+                                <h3>DETERMINACION DE LA DEUDA</h3>
+                                <table class="constancia-casillas-table determinacion-table">
+                                    <thead>
+                                        <tr>
+                                            <th></th>
+                                            <th colspan="2">IGV</th>
+                                            <th colspan="2">RENTA</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Impuesto Resultante o Saldo a Favor</td>
+                                            <td class="cas-num">140</td>
+                                            <td class="cas-valor" id="const140">877</td>
+                                            <td class="cas-num">302</td>
+                                            <td class="cas-valor" id="const302">443</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Saldo a Favor del Período anterior</td>
+                                            <td class="cas-num">145</td>
+                                            <td class="cas-valor" id="const145">0.00</td>
+                                            <td class="cas-num">303</td>
+                                            <td class="cas-valor" id="const303">0.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Tributo a Pagar o Saldo a Favor</td>
+                                            <td class="cas-num">184</td>
+                                            <td class="cas-valor" id="const184">877</td>
+                                            <td class="cas-num">304</td>
+                                            <td class="cas-valor" id="const304">443</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Percepciones declaradas en el período</td>
+                                            <td class="cas-num">171</td>
+                                            <td class="cas-valor" id="const171">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Saldo de percepciones de períodos anteriores</td>
+                                            <td class="cas-num">168</td>
+                                            <td class="cas-valor" id="const168">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Saldo de Percepciones no aplicadas</td>
+                                            <td class="cas-num">164</td>
+                                            <td class="cas-valor" id="const164">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Retenciones declaradas en el período</td>
+                                            <td class="cas-num">179</td>
+                                            <td class="cas-valor" id="const179">0.00</td>
+                                            <td class="cas-num">326</td>
+                                            <td class="cas-valor" id="const326">0.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Saldo de retenciones de períodos anteriores</td>
+                                            <td class="cas-num">176</td>
+                                            <td class="cas-valor" id="const176">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Saldo de Retenciones no aplicadas</td>
+                                            <td class="cas-num">165</td>
+                                            <td class="cas-valor" id="const165">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Compensación Saldo a Favor del Exportador</td>
+                                            <td class="cas-num">305</td>
+                                            <td class="cas-valor" id="const305">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr>
+                                            <td>Impuesto Temporal a los Activos Netos</td>
+                                            <td class="cas-num">328</td>
+                                            <td class="cas-valor" id="const328">0.00</td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>
+                                        <tr class="fila-subtotal">
+                                            <td><strong>Sub Total</strong></td>
+                                            <td class="cas-num">681</td>
+                                            <td class="cas-valor" id="const681">877</td>
+                                            <td class="cas-num">682</td>
+                                            <td class="cas-valor" id="const682">443</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Pagos previos</td>
+                                            <td class="cas-num">185</td>
+                                            <td class="cas-valor" id="const185">0.00</td>
+                                            <td class="cas-num">317</td>
+                                            <td class="cas-valor" id="const317">0.00</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Interés moratorio</td>
+                                            <td class="cas-num">187</td>
+                                            <td class="cas-valor" id="const187">0.00</td>
+                                            <td class="cas-num">319</td>
+                                            <td class="cas-valor" id="const319">0.00</td>
+                                        </tr>
+                                        <tr class="fila-total-deuda">
+                                            <td><strong>Total deuda tributaria</strong></td>
+                                            <td class="cas-num">188</td>
+                                            <td class="cas-valor" id="const188">877</td>
+                                            <td class="cas-num">324</td>
+                                            <td class="cas-valor" id="const324">443</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </body>
+        </html>
+    
